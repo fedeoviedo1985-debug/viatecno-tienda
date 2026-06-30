@@ -1,0 +1,5 @@
+# Config del agente LAN (copiar a agente-sync.config.ps1, que está gitignored).
+# Apunta al web (VPS en prod, o http://127.0.0.1:8080 en local) y el token compartido
+# (mismo valor que AGENTE_LAN_TOKEN en el .env de la web).
+$AgenteWebUrl = "https://www.tecnocel.com.ar"
+$AgenteToken  = "PEGAR_AQUI_EL_MISMO_AGENTE_LAN_TOKEN_DE_LA_WEB"

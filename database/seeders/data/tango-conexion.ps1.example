@@ -1,0 +1,7 @@
+# Plantilla de credenciales de Tango (SQL Server).
+# Copiá este archivo a `tango-conexion.ps1` (que está gitignored) y completá los
+# datos reales. Los scripts export-*.ps1 lo cargan con dot-source para no llevar
+# la contraseña en el código versionado.
+$TangoServer = "SERVIDOR\AXSQLEXPRESS"
+$TangoUser   = "sa"
+$TangoPass   = "REEMPLAZAR_POR_LA_CLAVE_REAL"

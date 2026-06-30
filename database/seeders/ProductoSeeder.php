@@ -1,0 +1,108 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\Producto;
+use App\Support\Atributos;
+use Illuminate\Database\Seeder;
+
+// Carga el catalogo desde productos.json (GENERADOR + stock de Tango).
+// Re-ejecutable: upsert por codigo. Respeta 'activo'/'destacado'/'orden' ya
+// editados en la web (no los pisa en productos existentes).
+class ProductoSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $ruta = database_path('seeders/data/productos.json');
+        if (! is_file($ruta)) {
+            $this->command->error("No existe {$ruta}. Corre export-productos.ps1 primero.");
+            return;
+        }
+
+        $crudo = preg_replace('/^\xEF\xBB\xBF/', '', file_get_contents($ruta));
+        $productos = json_decode($crudo, true);
+        if (! is_array($productos)) {
+            $this->command->error('productos.json invalido.');
+            return;
+        }
+
+        $this->sincronizar($productos);
+    }
+
+    /**
+     * Sincroniza el catálogo con lo que vino de Tango (upsert por código + barrido de
+     * ausentes). Separado de run() para poder testearlo con datos en memoria.
+     *
+     * Reglas (decisión Lucas 2026-06-19): **Tango MANDA sobre el stock/disponibilidad**
+     * (la web es maestra SOLO del precio). Lo que ya no viene de Tango se marca sin_stock
+     * ("fantasma"), salvo los productos web_only. Red de seguridad: si el export viene
+     * sospechosamente chico (parcial/truncado) NO se barre nada, para no vaciar el catálogo.
+     */
+    public function sincronizar(array $productos): void
+    {
+        $nuevos = 0;
+        $actualizados = 0;
+        $presentes = [];
+        // Tamaño actual del catálogo de Tango (sin los web_only) para el cortacircuitos.
+        $activosPrevios = Producto::where('web_only', false)->where('activo', true)->count();
+
+        foreach ($productos as $p) {
+            $codigo = trim($p['codigo'] ?? '');
+            if ($codigo === '') {
+                continue;
+            }
+            $presentes[] = $codigo;
+
+            $existente = Producto::where('codigo', $codigo)->first();
+
+            $rubro = $p['rubro'] ?? '';
+            $datos = Atributos::derivar($rubro, $p['descripcion'] ?? '', $codigo) + [
+                'descripcion'    => $p['descripcion'] ?? '',
+                'rubro'          => $rubro,
+                'precio_usd'     => $p['precio_usd'] ?? 0,
+                'stock'          => $p['stock'] ?? 0,
+                'disponibilidad' => Producto::disponibilidadDesdeFlag($p['flag'] ?? ''),
+                'ingresado_at'   => ($p['ingresado_at'] ?? null) ?: null,
+            ];
+
+            if ($existente) {
+                // Precio: la WEB es maestra (edición / modificador). Tango NO lo pisa.
+                if ($existente->precio_fijado) {
+                    unset($datos['precio_usd']);
+                }
+                // Stock/disponibilidad: SIEMPRE desde Tango (ya NO se respeta disp_fijada).
+                $existente->fill($datos)->save();
+                $actualizados++;
+            } else {
+                Producto::create($datos + ['codigo' => $codigo, 'activo' => true]);
+                $nuevos++;
+            }
+        }
+
+        $this->barrerFantasma($presentes, $activosPrevios);
+
+        $this->command?->info("Productos: {$nuevos} nuevos, {$actualizados} actualizados.");
+    }
+
+    /**
+     * Marca sin_stock los productos de Tango que ya NO vinieron en el export (descontinuados),
+     * para no vender lo que no hay. NO toca los web_only. Cortacircuitos: si el export trae
+     * menos de la mitad del catálogo previo, asume export parcial y NO desactiva nada.
+     */
+    private function barrerFantasma(array $presentes, int $activosPrevios): void
+    {
+        if ($presentes === [] || count($presentes) < (int) ($activosPrevios * 0.5)) {
+            $this->command?->warn('Barrido fantasma OMITIDO: el export trae menos de la mitad del catálogo previo (posible export parcial). No se desactivó nada.');
+            return;
+        }
+
+        $apagados = Producto::where('web_only', false)
+            ->whereNotIn('codigo', $presentes)
+            ->where('disponibilidad', '!=', 'sin_stock')
+            ->update(['disponibilidad' => 'sin_stock', 'stock' => 0]);
+
+        if ($apagados > 0) {
+            $this->command?->info("Fantasma: {$apagados} artículos ausentes en Tango → sin stock.");
+        }
+    }
+}

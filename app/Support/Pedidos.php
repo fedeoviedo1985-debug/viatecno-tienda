@@ -1,0 +1,159 @@
+<?php
+
+namespace App\Support;
+
+use App\Exceptions\StockInsuficiente;
+use App\Models\Cliente;
+use App\Models\Cupon;
+use App\Models\Pedido;
+use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\DB;
+
+// Confirma el carrito en un Pedido persistente (Fase C). Congela el precio y el
+// dólar del momento: una "solicitud sujeta a confirmación", la web NO toca Tango.
+class Pedidos
+{
+    /**
+     * Crea el pedido desde el carrito de sesión del cliente y vacía el carrito.
+     *
+     * Con las RESERVAS activas: reserva el stock de cada renglón de forma ATÓMICA al enviar
+     * (el primero que llega se lo queda); si a alguno no le alcanza, NO se crea el pedido y se
+     * lanza StockInsuficiente con los nombres agotados. Además exige la aceptación del cartel
+     * de condiciones (defensa: la UI ya lo valida).
+     *
+     * @throws StockInsuficiente
+     */
+    public static function confirmar(Cliente $cliente, string $metodoPago = 'transferencia', string $nota = '', bool $aceptaCondiciones = false): ?Pedido
+    {
+        $lineas = Carrito::lineas();
+        if ($lineas->isEmpty()) {
+            return null;
+        }
+
+        $reservasOn = Reservas::activo();
+
+        // Con reservas activas, el cliente DEBE aceptar las condiciones (no confiar solo en el front).
+        if ($reservasOn && ! $aceptaCondiciones) {
+            return null;
+        }
+
+        // Método de pago: validado contra los permitidos (cuenta corriente solo si el cliente la tiene).
+        $metodoPago = array_key_exists($metodoPago, Pedido::METODOS_PAGO)
+            && ($metodoPago !== 'cuenta_corriente' || $cliente->tieneCuentaCorriente())
+            ? $metodoPago : 'transferencia';
+        $nota = trim($nota) !== '' ? mb_substr(trim($nota), 0, 1000) : null;
+
+        $dolar = Dolar::venta();
+        $resumen = Carrito::resumen();   // cupón ya validado contra el subtotal
+
+        // Versión del texto de condiciones aceptado (respaldo: si cambian el texto, cambia el hash).
+        $condVersion = $reservasOn ? substr(md5((string) Ajustes::get('condiciones_texto', '')), 0, 12) : null;
+
+        // Candado anti-doble-click: si ya hay una confirmación en curso para este
+        // cliente (doble click / doble request), no creamos un segundo pedido.
+        $lock = Cache::lock("pedido-confirmar-{$cliente->id}", 10);
+        if (! $lock->get()) {
+            return null;
+        }
+
+        try {
+            $pedido = DB::transaction(function () use ($cliente, $lineas, $dolar, $resumen, $metodoPago, $nota, $reservasOn, $condVersion) {
+                // Reserva ATÓMICA del stock al ENVIAR (el lock de fila serializa a los clientes
+                // concurrentes: gana el rápido). Orden por código → sin deadlocks entre pedidos
+                // que comparten artículos. Si a algún renglón no le alcanza, abortamos el pedido
+                // entero (rollback revierte las reservas ya hechas) e informamos qué se agotó.
+                if ($reservasOn) {
+                    $agotados = [];
+                    foreach ($lineas->sortBy(fn ($l) => $l['producto']->codigo) as $l) {
+                        if (! $l['producto']->reservar((int) $l['cantidad'])) {
+                            $agotados[] = $l['producto']->nombreCompleto();
+                        }
+                    }
+                    if ($agotados !== []) {
+                        throw new StockInsuficiente($agotados);
+                    }
+                }
+
+                // Cupón: consumir el uso de forma ATÓMICA y condicional ANTES de armar el
+                // pedido. Si justo se agotó (carrera entre validar y confirmar), seguimos
+                // SIN cupón en vez de fallar el pedido o pasar el usos_max.
+                $cupon = $resumen['cupon'];
+                if ($cupon) {
+                    $afectadas = Cupon::where('id', $cupon->id)
+                        ->where(fn ($q) => $q->whereNull('usos_max')->orWhereColumn('usos', '<', 'usos_max'))
+                        ->increment('usos');
+                    if ($afectadas === 0) {
+                        $cupon = null;   // se agotó: el pedido va sin descuento
+                    }
+                }
+                $descuento = $cupon ? (int) $resumen['descuento'] : 0;
+
+                $pedido = Pedido::create([
+                    'numero'       => Pedido::proximoNumero(),
+                    'cliente_id'   => $cliente->id,
+                    'cod_client'   => $cliente->cod_client,
+                    'razon_social' => $cliente->razon_social,
+                    'localidad'    => $cliente->localidad,
+                    'dolar'        => $dolar,
+                    'total'        => 0,
+                    'unidades'     => 0,
+                    'estado'       => 'en_espera',
+                    'metodo_pago'  => $metodoPago,
+                    'nota'         => $nota,
+                    'condiciones_aceptadas_at' => $reservasOn ? now() : null,
+                    'condiciones_version'      => $condVersion,
+                ]);
+
+                $total = 0;
+                $unidades = 0;
+                foreach ($lineas as $l) {
+                    $p = $l['producto'];
+                    $cant = (int) $l['cantidad'];
+                    $precio = $p->precioVigentePesos($dolar);   // congelado a este dólar (oferta si aplica)
+                    $subtotal = $precio * $cant;
+
+                    $pedido->lineas()->create([
+                        // Se congela el código de FACTURACIÓN (normalmente el propio; para el
+                        // celeste de un bumper, el del azul) → Excel/Tango facturan bien, el
+                        // pedido igual guarda color/descrip. del color real elegido.
+                        'codigo'       => $p->codigoFactura(),
+                        // Código del PRODUCTO real reservado (para liberar simétrico el hold).
+                        // web_only no reservan → queda null y no se libera.
+                        'codigo_stock' => ($reservasOn && ! $p->web_only) ? $p->codigo : null,
+                        'descripcion'  => $p->descripcion,       // crudo, espeja el GENERADOR
+                        'rubro'        => $p->rubro,
+                        'color'        => $p->color,
+                        'cantidad'     => $cant,
+                        'precio_usd'   => $p->precioVigenteUsd(),
+                        'precio_pesos' => $precio,
+                        'subtotal'     => $subtotal,
+                    ]);
+                    $total += $subtotal;
+                    $unidades += $cant;
+                }
+
+                $pedido->update([
+                    'total'                 => max(0, $total - $descuento),
+                    'unidades'              => $unidades,
+                    'cupon_codigo'          => $cupon?->codigo,
+                    'descuento'             => $descuento,
+                    'descuento_porcentaje'  => $cupon ? (float) $cupon->porcentaje : 0,   // se escribe como PORC_DESC en Tango
+                    'envio_gratis'          => $cupon ? (bool) $resumen['envio_gratis'] : false,
+                ]);
+
+                Carrito::vaciar();
+                Carrito::quitarCupon();
+
+                return $pedido;
+            });
+        } finally {
+            $lock->release();
+        }
+
+        // Aviso al equipo (email/Telegram). Va FUERA de la transacción y es tolerante
+        // a fallos: si un canal no está configurado o falla, el pedido igual queda hecho.
+        AvisoPedido::nuevo($pedido);
+
+        return $pedido;
+    }
+}
