@@ -42,7 +42,8 @@ class Colecciones
     public static function variantesBase(string $clave): Builder
     {
         if ($clave === 'futuros') {
-            return Producto::where('activo', true)->where('precio_usd', '>', 0)
+            return Producto::where('activo', true)
+                ->where(fn ($w) => $w->where('precio_usd', '>', 0)->orWhere('precio_pesos', '>', 0))
                 ->where('disponibilidad', 'en_camino');
         }
 
@@ -77,9 +78,14 @@ class Colecciones
         // Producto::enOferta y que lo que se cobra). El flag `oferta` solo no alcanza:
         // mostraría en el carrusel "Ofertas" un producto que se cobra al precio normal.
         return Producto::publicable()
-            ->whereNotNull('precio_oferta_usd')
-            ->where('precio_oferta_usd', '>', 0)
-            ->whereColumn('precio_oferta_usd', '<', 'precio_usd')
+            ->where(fn ($w) => $w
+                ->where(fn ($u) => $u->whereNotNull('precio_oferta_usd')
+                    ->where('precio_oferta_usd', '>', 0)
+                    ->whereColumn('precio_oferta_usd', '<', 'precio_usd'))
+                // Oferta NATIVA en pesos (Tango Via Tecno, mismo criterio que enOferta).
+                ->orWhere(fn ($p) => $p->whereNotNull('precio_oferta_pesos')
+                    ->where('precio_oferta_pesos', '>', 0)
+                    ->whereColumn('precio_oferta_pesos', '<', 'precio_pesos')))
             ->distinct()->orderBy('grupo')->pluck('grupo');
     }
 
@@ -100,14 +106,14 @@ class Colecciones
                 ->join('productos', 'productos.codigo', '=', 'pedido_lineas.codigo')
                 ->join('pedidos', 'pedidos.id', '=', 'pedido_lineas.pedido_id')
                 ->whereNull('pedidos.cancelado_at')->whereNull('pedidos.deleted_at')   // los cancelados/eliminados no cuentan
-                ->where('productos.activo', true)->where('productos.disponibilidad', 'disponible')->where('productos.precio_usd', '>', 0)
+                ->where('productos.activo', true)->where('productos.disponibilidad', 'disponible')->where(fn ($w) => $w->where('productos.precio_usd', '>', 0)->orWhere('productos.precio_pesos', '>', 0))
                 ->groupBy('productos.grupo')->get());
         }
         if ($origen === 'tango' || $origen === 'ambos') {
             $sumar(VentaLinea::query()
                 ->selectRaw('productos.grupo as g, SUM(venta_lineas.cantidad) as c')
                 ->join('productos', 'productos.codigo', '=', 'venta_lineas.cod_articu')
-                ->where('productos.activo', true)->where('productos.disponibilidad', 'disponible')->where('productos.precio_usd', '>', 0)
+                ->where('productos.activo', true)->where('productos.disponibilidad', 'disponible')->where(fn ($w) => $w->where('productos.precio_usd', '>', 0)->orWhere('productos.precio_pesos', '>', 0))
                 ->groupBy('productos.grupo')->get());
         }
 

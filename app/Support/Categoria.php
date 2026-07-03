@@ -8,17 +8,28 @@ namespace App\Support;
 // Federico puede reordenar/renombrar acá; es la fuente unica de categorias.
 class Categoria
 {
-    /** Orden importa: gana el primer patron que matchea. Fallback = 'accesorios'. */
+    /** Orden importa: gana el primer patron que matchea. Fallback = 'accesorios'.
+     *  Los patrones cubren los DOS arboles del Tango de Via Tecno: VIATECNO/RUBRO
+     *  (retail: MOUSE, TECLADOS, PENDRIVE…) y MOBOSHOP (fundas/vidrios de celular).
+     *  Notas de orden: vidrios ANTES que smartwatch/camaras (los vidrios de camara/reloj
+     *  son vidrios); agendas ANTES que fundas (el path MOBOSHOP es FUNDAS/AGENDAS/…);
+     *  cargadores ANTES que gaming/computacion (CARGADORES/FUENTES/NOTEBOOKS/PC/CONSOLAS). */
     public const DEFINICIONES = [
-        'fundas'     => ['label' => 'Fundas y Covers',     'icono' => '📱', 'patrones' => ['CASE', 'COVER', 'MAGSAFE', 'PANAL', 'ARMOR', 'TPU', 'FUNDA', 'BUMPER']],
         'vidrios'    => ['label' => 'Vidrios y Protección', 'icono' => '🛡️', 'patrones' => ['VIDRIO', 'HIDROGEL', 'PROTECTOR', 'LAMINA', 'TEMPLADO']],
+        'smartwatch' => ['label' => 'Smartwatch',           'icono' => '⌚', 'patrones' => ['SMART WATCH', 'SMARTWATCH']],
         'agendas_tablet' => ['label' => 'Agendas Tablet',  'icono' => '📲', 'patrones' => []], // asignada por regla especial (AGENDA + TABLET)
         'agendas'    => ['label' => 'Agendas',              'icono' => '📒', 'patrones' => ['AGENDA']],
+        'fundas'     => ['label' => 'Fundas y Covers',     'icono' => '📱', 'patrones' => ['CASE', 'COVER', 'MAGSAFE', 'PANAL', 'ARMOR', 'TPU', 'FUNDA', 'BUMPER']],
         'cables'     => ['label' => 'Cables',                'icono' => '🔌', 'patrones' => ['CABLE']],
         'adaptadores' => ['label' => 'Adaptadores',          'icono' => '🔗', 'patrones' => ['CONECTOR', 'OTG', 'ADAPTADOR', 'ADAPT', 'DIVISOR']],
-        'cargadores' => ['label' => 'Cargadores',           'icono' => '⚡', 'patrones' => ['CARGADOR', 'WALLBOX']],
-        'audio'      => ['label' => 'Audio',                'icono' => '🎧', 'patrones' => ['AURICULAR', 'MANOS LIBRES', 'MICROFONO', 'AURIS', 'HEADPHONE', 'AURI']],
-        'soportes'   => ['label' => 'Soportes',             'icono' => '📐', 'patrones' => ['SOPORTE', 'TRIPODE']],
+        'cargadores' => ['label' => 'Cargadores',           'icono' => '⚡', 'patrones' => ['CARGADOR', 'WALLBOX', 'POWER BANK']],
+        'energia'    => ['label' => 'Baterías y Pilas',     'icono' => '🔋', 'patrones' => ['BATERIA', 'PILA']],
+        'audio'      => ['label' => 'Audio',                'icono' => '🎧', 'patrones' => ['AURICULAR', 'MANOS LIBRES', 'MICROFONO', 'AURIS', 'HEADPHONE', 'AURI', 'PARLANTE', 'RADIO', 'GRABADOR']],
+        'gaming'     => ['label' => 'Gaming',               'icono' => '🎮', 'patrones' => ['GAMEPAD', 'CONSOLA', 'JOYSTICK', 'GAMER']],
+        'redes'      => ['label' => 'Conectividad y Redes', 'icono' => '📶', 'patrones' => ['CONECTIVIDAD', 'ROUTER', 'REPETIDOR', 'SWITCH', 'ANTENA', 'WIFI']],
+        'camaras'    => ['label' => 'Cámaras y Foto',       'icono' => '📷', 'patrones' => ['CAMARA', 'GOPRO']],
+        'computacion' => ['label' => 'Computación',         'icono' => '💻', 'patrones' => ['MOUSE', 'TECLADO', 'PENDRIVE', 'MEMORIA', 'DISCO', 'NOTEBOOK', 'HUB', 'LECTOR', 'TABLET', 'CALCULADORA', 'CARTUCHO', 'TINTA', 'CONSUMIBLE', 'IMPRESOR', 'PAPEL', 'LAPIZ', 'LAPICES']],
+        'soportes'   => ['label' => 'Soportes',             'icono' => '📐', 'patrones' => ['SOPORTE', 'TRIPODE', 'BASES']],
         'accesorios' => ['label' => 'Accesorios',           'icono' => '✨', 'patrones' => []],
     ];
 

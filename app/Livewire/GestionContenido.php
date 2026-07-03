@@ -66,17 +66,31 @@ class GestionContenido extends Component
 
     public function render()
     {
-        // Agrupados y ordenados para mostrarlos por sección.
-        $grupos = Ajuste::where('grupo', '!=', 'carruseles')->orderBy('grupo')->orderBy('orden')->get()->groupBy('grupo');
+        // Orden de las secciones en el panel (lo no listado va al final).
+        $ordenGrupos = [
+            'empresa', 'redes', 'institucional', 'popup',
+            'pagos', 'fiscal', 'envios', 'devoluciones', 'reservas', 'personalizacion',
+        ];
+
+        $grupos = Ajuste::where('grupo', '!=', 'carruseles')
+            ->orderBy('orden')->get()
+            ->groupBy('grupo')
+            ->sortBy(fn ($items, $grupo) => ($i = array_search($grupo, $ordenGrupos, true)) === false ? 999 : $i);
 
         return view('livewire.gestion-contenido', [
             'grupos' => $grupos,
             'titulosGrupo' => [
-                'empresa'       => 'Datos de la empresa',
-                'institucional' => 'Sobre nosotros',
-                'barra'         => 'Barra superior',
-                'popup'         => 'Popup / aviso',
-                'modulos'       => 'Módulos',
+                'empresa'         => 'Datos de la empresa',
+                'redes'           => 'Redes sociales',
+                'institucional'   => 'Sobre nosotros',
+                'popup'           => 'Popup / aviso',
+                'pagos'           => 'Medios de pago y Mercado Pago',
+                'fiscal'          => 'Facturación electrónica (Arca/AFIP)',
+                'envios'          => 'Envíos',
+                'devoluciones'    => 'Devoluciones',
+                'reservas'        => 'Reservas de stock',
+                'personalizacion' => 'Personalización del sitio',
+                'modulos'         => 'Módulos',
             ],
         ]);
     }

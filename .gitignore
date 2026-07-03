@@ -27,6 +27,9 @@ Thumbs.db
 # Se regeneran con los scripts .ps1 de database/seeders/data/
 /database/seeders/data/*.json
 /database/seeders/data/*.ndjson
+# EXCEPCIÓN: las fichas técnicas son investigación CURADA (no se regeneran de
+# Tango; rehacerlas cuesta horas de búsqueda) y no tienen PII → SÍ se versionan.
+!/database/seeders/data/specs.json
 /check_clientes.php
 
 # Credenciales de Tango (clave del sa) — NO versionar. Hay un .example commiteado.

@@ -13,20 +13,47 @@ class AjusteSeeder extends Seeder
     /** [clave, tipo, grupo, etiqueta, valor inicial, ayuda] */
     private const DEFINICIONES = [
         // --- Datos de la empresa ---
+        ['empresa_razon_social', 'text', 'empresa', 'Razón social', 'VIA MI FLOR NATAL SRL', 'Aparece en el pie y los comprobantes.'],
+        ['empresa_cuit', 'text', 'empresa', 'CUIT', '', 'CUIT de la razón social (para pie / Data Fiscal).'],
         ['empresa_direccion', 'text', 'empresa', 'Dirección', 'Mar del Plata, Bs. As. (completar)', null],
+        ['empresa_horarios', 'textarea', 'empresa', 'Horarios de atención', '', 'Ej.: Lun a Vie 9 a 18 hs · Sáb 9 a 13 hs.'],
         ['empresa_telefono', 'text', 'empresa', 'Teléfono fijo', '', null],
         ['empresa_whatsapp', 'text', 'empresa', 'WhatsApp (mostrado)', '223 530-0130', 'Cómo se ve el número en pantalla.'],
         ['empresa_whatsapp_link', 'text', 'empresa', 'WhatsApp (link)', '5492235300130', 'Solo números, con código de país (54 9...).'],
         ['empresa_email', 'text', 'empresa', 'E-mail', 'viatecno@hotmail.com.ar', null],
         ['empresa_tagline', 'textarea', 'empresa', 'Frase institucional', 'Tecnología y accesorios. Venta minorista en Mar del Plata, con envíos a todo el país.', 'Aparece en el pie de página.'],
 
-        // --- Barra superior (anuncio editable + on/off) ---
-        ['barra_texto', 'text', 'barra', 'Texto del anuncio', 'Tecnología y accesorios · Mar del Plata, Argentina', 'Aparece a la izquierda de la barra superior.'],
-        ['barra_activa', 'bool', 'barra', 'Mostrar anuncio', '1', 'El dólar y el WhatsApp siguen visibles igual.'],
+        // --- Medios de pago + Mercado Pago (credenciales que carga Federico a mano) ---
+        ['pago_efectivo_activo', 'bool', 'pagos', 'Efectivo / retiro en local', '1', 'Pago en efectivo al retirar el pedido.'],
+        ['pago_transferencia_activo', 'bool', 'pagos', 'Transferencia bancaria', '1', 'Mostrar datos de cuenta para transferir (se cargan en Transferencias).'],
+        ['modulo_mercadopago', 'bool', 'pagos', 'Mercado Pago (checkout online)', '0', 'Prendelo cuando estén cargadas las credenciales de abajo.'],
+        ['mercadopago_public_key', 'text', 'pagos', 'Mercado Pago · Public Key', '', 'Mercado Pago → Tu negocio → Credenciales.'],
+        ['mercadopago_access_token', 'secret', 'pagos', 'Mercado Pago · Access Token', '', 'Credencial PRIVADA. No la compartas.'],
+        ['mercadopago_produccion', 'bool', 'pagos', 'Mercado Pago en producción', '0', 'Apagado = modo prueba (sandbox).'],
 
-        // --- Módulos (se prenden cuando estén listos) ---
-        ['modulo_mercadopago', 'bool', 'modulos', 'Pago con Mercado Pago', '0', 'Próximamente. Dejar apagado hasta integrarlo.'],
-        ['modulo_arca', 'bool', 'modulos', 'Pago con Arca', '0', 'Próximamente. Dejar apagado hasta integrarlo.'],
+        // --- Facturación electrónica (Arca / AFIP) — definir con el contador ---
+        ['modulo_arca', 'bool', 'fiscal', 'Facturación electrónica (Arca/AFIP)', '0', 'Prendela cuando esté todo configurado con el contador.'],
+        ['arca_cuit', 'text', 'fiscal', 'Arca · CUIT emisor', '', 'CUIT de VIA MI FLOR NATAL SRL.'],
+        ['arca_punto_venta', 'text', 'fiscal', 'Arca · Punto de venta', '', 'N° de punto de venta habilitado para web service.'],
+        ['arca_tipo_comprobante', 'text', 'fiscal', 'Arca · Comprobante por defecto', 'Factura B', 'Ej.: Factura B, Ticket. Definir con el contador.'],
+        ['arca_certificado', 'secret', 'fiscal', 'Arca · Certificado (.crt/.pem)', '', 'Contenido o ruta del certificado. Definir con el contador.'],
+        ['arca_clave_privada', 'secret', 'fiscal', 'Arca · Clave privada (.key)', '', 'Credencial PRIVADA.'],
+        ['arca_produccion', 'bool', 'fiscal', 'Arca en producción', '0', 'Apagado = homologación (pruebas).'],
+
+        // --- Envíos ---
+        ['envio_domicilio_activo', 'bool', 'envios', 'Envío a domicilio', '1', 'Con costo según zona / código postal.'],
+        ['envio_retiro_activo', 'bool', 'envios', 'Retiro en local', '1', 'El cliente retira en el local.'],
+        ['envio_gratis_activo', 'bool', 'envios', 'Envío gratis desde un monto', '0', 'Activá y completá el monto de abajo.'],
+        ['envio_gratis_monto', 'text', 'envios', 'Monto para envío gratis ($)', '', 'Desde este total de compra el envío es gratis.'],
+        ['envio_cadeteria_activo', 'bool', 'envios', 'Cadetería propia (zona limitada)', '0', 'Entrega con cadete en zona acotada.'],
+
+        // --- Redes sociales ---
+        ['redes_instagram', 'text', 'redes', 'Instagram (link)', 'https://instagram.com/via.tecno', null],
+        ['redes_facebook', 'text', 'redes', 'Facebook (link)', '', null],
+
+        // --- Personalización (mostrar/ocultar secciones de la web) ---
+        ['mostrar_menu_categorias', 'bool', 'personalizacion', 'Mostrar menú de categorías', '1', 'La barra de categorías debajo del header.'],
+        ['mostrar_categorias_home', 'bool', 'personalizacion', 'Mostrar grilla de categorías en la home', '1', null],
 
         // --- Sobre nosotros (sección institucional en la home) ---
         ['institucional_activo', 'bool', 'institucional', 'Mostrar sección', '1', 'Bloque "Sobre nosotros" en la página de inicio.'],
@@ -36,7 +63,7 @@ class AjusteSeeder extends Seeder
         // --- Popup / aviso (promos, envío bonificado, novedades). Se muestra una vez por visita. ---
         ['popup_activo', 'bool', 'popup', 'Mostrar popup', '0', 'Aviso emergente en la página de inicio.'],
         ['popup_titulo', 'text', 'popup', 'Título', '¡Envío bonificado!', null],
-        ['popup_mensaje', 'textarea', 'popup', 'Mensaje', 'Por compras mayores a cierto monto, el envío corre por nuestra cuenta. Consultá con tu vendedor.', null],
+        ['popup_mensaje', 'textarea', 'popup', 'Mensaje', 'Por compras mayores a cierto monto, el envío corre por nuestra cuenta. Consultá por WhatsApp.', null],
         ['popup_imagen', 'imagen', 'popup', 'Imagen (opcional)', null, 'Se muestra arriba del texto. Se optimiza sola.'],
         ['popup_boton_texto', 'text', 'popup', 'Texto del botón', 'Ver productos', 'Dejalo vacío para no mostrar botón.'],
         ['popup_boton_link', 'text', 'popup', 'Link del botón', '/productos', 'A dónde lleva el botón (ej. /productos).'],

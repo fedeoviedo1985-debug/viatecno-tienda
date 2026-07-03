@@ -19,9 +19,11 @@
         // Fotos EXTRA del modelo (compartidas por todos los colores del grupo).
         $extras = $rep->fotosExtra()->map(fn ($f) => asset('storage/' . $f->ruta))->values()->all();
     @endphp
+    @php $specs = trim((string) $rep->descripcion_tecnica); @endphp
     <div wire:key="grupo-{{ $rep->id }}"
          x-data="{
              open: false,
+             ficha: false,
              v: {{ \Illuminate\Support\Js::from($data) }},
              extras: {{ \Illuminate\Support\Js::from($extras) }},
              qty: {},
@@ -85,9 +87,17 @@
                 </template>
             </div>
 
-            <span class="mt-2 inline-flex items-center gap-1 self-start rounded-full bg-lima-50 text-lima-700 text-[10px] font-bold px-2 py-0.5">
-                <span class="h-1.5 w-1.5 rounded-full bg-lima-500"></span> Disponible
-            </span>
+            <div class="mt-2 flex items-center gap-1.5 flex-wrap">
+                <span class="inline-flex items-center gap-1 rounded-full bg-lima-50 text-lima-700 text-[10px] font-bold px-2 py-0.5">
+                    <span class="h-1.5 w-1.5 rounded-full bg-lima-500"></span> Disponible
+                </span>
+                @if ($specs !== '')
+                    <button @click="ficha = true"
+                            class="inline-flex items-center gap-1 rounded-full bg-marca-50 text-marca-700 hover:bg-marca-100 text-[10px] font-bold px-2 py-0.5 transition">
+                        📋 Ficha técnica
+                    </button>
+                @endif
+            </div>
 
             <div class="mt-auto pt-3">
                 @auth
@@ -108,6 +118,26 @@
                 @endauth
             </div>
         </div>
+
+        {{-- Ficha técnica (specs del grupo, compartidas por todas las variantes) --}}
+        @if ($specs !== '')
+        <div x-show="ficha" x-cloak class="fixed inset-0 z-[60] flex items-end sm:items-center justify-center" x-transition.opacity>
+            <div @click="ficha = false" class="absolute inset-0 bg-tinta/50"></div>
+            <div class="relative w-full sm:max-w-md bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl max-h-[85vh] flex flex-col"
+                 x-transition:enter="transition ease-out duration-200" x-transition:enter-start="translate-y-8 opacity-0" x-transition:enter-end="translate-y-0 opacity-100">
+                <div class="flex items-start justify-between p-4 border-b border-gray-100">
+                    <div class="min-w-0">
+                        <h3 class="font-semibold text-tinta leading-tight truncate">{{ $rep->nombreComercial() }}</h3>
+                        <p class="text-xs text-gray-400">Ficha técnica</p>
+                    </div>
+                    <button @click="ficha = false" class="h-8 w-8 grid place-items-center rounded-full hover:bg-gray-100 text-gray-500 shrink-0">✕</button>
+                </div>
+                <div class="overflow-y-auto p-4">
+                    <p class="text-sm text-gray-600 leading-relaxed whitespace-pre-line">{{ $specs }}</p>
+                </div>
+            </div>
+        </div>
+        @endif
 
         {{-- Panel de cantidades por color --}}
         @auth

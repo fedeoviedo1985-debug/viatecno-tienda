@@ -17,8 +17,8 @@ class Producto extends Model
     protected $table = 'productos';
 
     protected $fillable = [
-        'codigo', 'codigo_facturacion', 'descripcion', 'nombre_comercial', 'rubro', 'categoria', 'subcategoria', 'marca', 'grupo', 'color', 'foto',
-        'precio_usd', 'precio_oferta_usd', 'precio_fijado', 'costo_usd', 'stock', 'reservado', 'disponibilidad', 'disp_fijada', 'activo', 'web_only', 'destacado', 'nuevo', 'oferta', 'ingresado_at', 'orden',
+        'codigo', 'codigo_facturacion', 'descripcion', 'nombre_comercial', 'descripcion_tecnica', 'spec_fuente', 'rubro', 'categoria', 'subcategoria', 'marca', 'grupo', 'color', 'foto',
+        'precio_usd', 'precio_pesos', 'precio_oferta_usd', 'precio_oferta_pesos', 'precio_fijado', 'costo_usd', 'stock', 'reservado', 'disponibilidad', 'disp_fijada', 'activo', 'web_only', 'destacado', 'nuevo', 'oferta', 'ingresado_at', 'orden',
     ];
 
     /**
@@ -45,7 +45,9 @@ class Producto extends Model
     {
         return [
             'precio_usd' => 'decimal:4',
+            'precio_pesos' => 'decimal:2',
             'precio_oferta_usd' => 'decimal:4',
+            'precio_oferta_pesos' => 'decimal:2',
             'ingresado_at' => 'date',
             'costo_usd'  => 'decimal:4',
             'stock'      => 'integer',
@@ -60,17 +62,35 @@ class Producto extends Model
         ];
     }
 
-    /** Precio de venta en pesos = USD x dolar BNA del momento (redondeado). */
+    /** ¿El precio de este artículo vive en pesos (Tango Via Tecno, lista 1)? */
+    public function precioNativoEnPesos(): bool
+    {
+        return $this->precio_pesos !== null && (float) $this->precio_pesos > 0;
+    }
+
+    /**
+     * Precio de venta en pesos, IVA incluido. Si el artículo tiene precio NATIVO
+     * en pesos (Tango minorista), manda ese; si no, camino heredado USD x dólar BNA.
+     */
     public function precioPesos(?int $dolar = null): int
     {
+        if ($this->precioNativoEnPesos()) {
+            return (int) round((float) $this->precio_pesos);
+        }
         $dolar ??= Dolar::venta();
 
         return (int) round($this->precio_usd * $dolar);
     }
 
-    /** ¿Tiene un precio de oferta válido (menor al normal)? */
+    /** ¿Tiene un precio de oferta válido (menor al normal)? Compara en la moneda nativa. */
     public function enOferta(): bool
     {
+        if ($this->precioNativoEnPesos()) {
+            return $this->precio_oferta_pesos !== null
+                && (float) $this->precio_oferta_pesos > 0
+                && (float) $this->precio_oferta_pesos < (float) $this->precio_pesos;
+        }
+
         return $this->precio_oferta_usd !== null
             && (float) $this->precio_oferta_usd > 0
             && (float) $this->precio_oferta_usd < (float) $this->precio_usd;
@@ -79,6 +99,9 @@ class Producto extends Model
     /** Precio de OFERTA en pesos (si está en oferta), igual que precioPesos. */
     public function precioOfertaPesos(?int $dolar = null): int
     {
+        if ($this->precioNativoEnPesos()) {
+            return (int) round((float) $this->precio_oferta_pesos);
+        }
         $dolar ??= Dolar::venta();
 
         return (int) round((float) $this->precio_oferta_usd * $dolar);
@@ -212,7 +235,7 @@ class Producto extends Model
     public function scopePublicable(Builder $q): Builder
     {
         $q->where('activo', true)
-          ->where('precio_usd', '>', 0)
+          ->where(fn ($w) => $w->where('precio_usd', '>', 0)->orWhere('precio_pesos', '>', 0))
           ->where('disponibilidad', 'disponible');
 
         if (\App\Support\Reservas::activo()) {

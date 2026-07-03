@@ -60,15 +60,22 @@ class ProductoSeeder extends Seeder
                 'descripcion'    => $p['descripcion'] ?? '',
                 'rubro'          => $rubro,
                 'precio_usd'     => $p['precio_usd'] ?? 0,
+                'precio_pesos'   => $p['precio_pesos'] ?? null,   // Via Tecno: pesos IVA inc. (lista 1)
                 'stock'          => $p['stock'] ?? 0,
                 'disponibilidad' => Producto::disponibilidadDesdeFlag($p['flag'] ?? ''),
                 'ingresado_at'   => ($p['ingresado_at'] ?? null) ?: null,
             ];
 
+            // Marca del PRODUCTO clasificada en Tango (JBL, LOGITECH…): gana sobre la
+            // heurística por descripción, pensada para marcas de teléfono en fundas.
+            if (! empty($p['marca'])) {
+                $datos['marca'] = $p['marca'];
+            }
+
             if ($existente) {
                 // Precio: la WEB es maestra (edición / modificador). Tango NO lo pisa.
                 if ($existente->precio_fijado) {
-                    unset($datos['precio_usd']);
+                    unset($datos['precio_usd'], $datos['precio_pesos']);
                 }
                 // Stock/disponibilidad: SIEMPRE desde Tango (ya NO se respeta disp_fijada).
                 $existente->fill($datos)->save();

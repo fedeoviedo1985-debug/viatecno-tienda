@@ -44,6 +44,16 @@
                                     </div>
                                 </div>
                                 @error('fotos.' . $a->clave) <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror
+                            @elseif ($a->tipo === 'secret')
+                                <label for="aj-{{ $a->clave }}" class="block text-sm font-semibold text-tinta">{{ $a->etiqueta }}</label>
+                                @if ($a->ayuda)<p class="text-xs text-gray-400 mb-1">{{ $a->ayuda }}</p>@endif
+                                <div x-data="{ show: false }" class="mt-1 relative">
+                                    <input :type="show ? 'text' : 'password'" id="aj-{{ $a->clave }}" wire:model="valores.{{ $a->clave }}" autocomplete="off"
+                                           class="w-full rounded-xl border-2 border-gray-200 focus:border-marca-500 pl-3 pr-16 py-2 text-sm outline-none transition font-mono">
+                                    <button type="button" @click="show = !show"
+                                            class="absolute right-2 top-1/2 -translate-y-1/2 text-xs font-semibold text-gray-400 hover:text-marca-600"
+                                            x-text="show ? 'Ocultar' : 'Ver'"></button>
+                                </div>
                             @else
                                 <label for="aj-{{ $a->clave }}" class="block text-sm font-semibold text-tinta">{{ $a->etiqueta }}</label>
                                 @if ($a->ayuda)<p class="text-xs text-gray-400 mb-1">{{ $a->ayuda }}</p>@endif

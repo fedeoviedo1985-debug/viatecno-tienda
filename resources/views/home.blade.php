@@ -10,12 +10,12 @@
         <div class="relative mx-auto max-w-7xl px-4 py-16 sm:py-20 grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
             {{-- Texto --}}
             <div>
-                <span class="inline-flex items-center gap-2 rounded-full bg-lima-500/15 text-lima-300 px-3 py-1 text-sm font-semibold ring-1 ring-lima-500/30">+20 años abasteciendo al rubro</span>
+                <span class="inline-flex items-center gap-2 rounded-full bg-lima-500/15 text-lima-300 px-3 py-1 text-sm font-semibold ring-1 ring-lima-500/30">Envíos a todo el país · Retiro en local</span>
                 <h1 class="mt-5 font-display text-4xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.05]">
-                    Tu proveedor mayorista de <span class="text-lima-400">accesorios</span> para celulares
+                    Tu tienda de <span class="text-lima-400">tecnología</span> y accesorios
                 </h1>
                 <p class="mt-5 text-lg text-marca-100/90">
-                    Fundas, cables, cargadores, auriculares, vidrios y mucho más. Precios mayoristas, stock permanente y envíos a todo el país.
+                    Accesorios para celular, computación, audio, gaming y mucho más. Comprá online al mejor precio, con envíos a todo el país o retiralo en nuestro local de Mar del Plata.
                 </p>
                 <div class="mt-8 flex flex-wrap gap-3">
                     <a href="/productos" class="inline-flex items-center gap-2 rounded-full bg-lima-500 hover:bg-lima-600 text-white font-bold px-6 py-3.5 text-lg shadow-lg shadow-lima-500/30 transition">
@@ -24,7 +24,7 @@
                     </a>
                     @guest
                         <a href="/login" class="inline-flex items-center gap-2 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3.5 text-lg ring-1 ring-white/30 transition">
-                            Iniciá sesión para ver precios
+                            Ingresar
                         </a>
                     @endguest
                 </div>
@@ -113,9 +113,9 @@
     <section class="border-b border-gray-100 bg-gray-50/50">
         <div class="mx-auto max-w-7xl px-4 py-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
             @foreach ([
-                ['M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z', 'Precios mayoristas', 'Lista exclusiva para clientes registrados.'],
-                ['M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-6.75', 'Envíos a todo el país', 'Despachos diarios con seguimiento.'],
-                ['M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z', 'Atención personalizada', 'Tu vendedor te acompaña en cada pedido.'],
+                ['M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z', 'Precios finales', 'Lo que ves es lo que pagás, con IVA incluido.'],
+                ['M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-6.75', 'Envíos y retiro', 'A todo el país, o retiralo en nuestro local.'],
+                ['M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z', 'Atención personalizada', 'Te asesoramos por WhatsApp en cada compra.'],
             ] as [$icon, $titulo, $texto])
                 <div class="flex items-start gap-4">
                     <div class="shrink-0 grid place-items-center h-12 w-12 rounded-xl bg-marca-50 text-marca-600">
@@ -139,6 +139,7 @@
     <livewire:carruseles-home />
 
     {{-- CATEGORÍAS --}}
+    @if (\App\Support\Ajustes::bool('mostrar_categorias_home', true))
     <section class="mx-auto max-w-7xl px-4 py-14">
         <div class="flex items-end justify-between">
             <div>
@@ -150,11 +151,11 @@
         <div class="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
             @foreach ([
                 ['fundas','📱','Fundas','from-lima-400 to-lima-600'],
-                ['vidrios','🛡️','Vidrios','from-marca-400 to-marca-600'],
+                ['computacion','💻','Computación','from-marca-400 to-marca-600'],
                 ['cables','🔌','Cables','from-lima-500 to-marca-600'],
                 ['cargadores','⚡','Cargadores','from-amber-400 to-lima-600'],
                 ['audio','🎧','Audio','from-marca-500 to-lima-600'],
-                ['agendas','📒','Agendas','from-marca-400 to-lima-500'],
+                ['gaming','🎮','Gaming','from-marca-400 to-lima-500'],
             ] as [$clave, $emoji, $nombre, $grad])
                 @php($catFoto = \App\Support\FotoCategoria::deCategoria($clave))
                 <a href="{{ route('productos') }}?categoria={{ $clave }}" wire:navigate
@@ -178,10 +179,11 @@
             @endforeach
         </div>
     </section>
+    @endif
 
     {{-- SOBRE NOSOTROS (editable desde el panel: grupo "institucional") --}}
     @if (\App\Support\Ajustes::bool('institucional_activo') && trim(\App\Support\Ajustes::get('institucional_texto', '')) !== '')
-        <section class="mx-auto max-w-4xl px-4 py-14 text-center">
+        <section id="sobre-nosotros" class="mx-auto max-w-4xl px-4 py-14 text-center scroll-mt-24">
             <h2 class="font-display text-2xl sm:text-3xl font-bold text-tinta">{{ \App\Support\Ajustes::get('institucional_titulo', 'Sobre nosotros') }}</h2>
             <p class="mt-4 text-gray-600 leading-relaxed whitespace-pre-line">{{ \App\Support\Ajustes::get('institucional_texto', '') }}</p>
         </section>
@@ -192,9 +194,9 @@
     <section class="mx-auto max-w-7xl px-4 pb-16">
         <div class="rounded-3xl bg-gradient-to-r from-marca-600 to-marca-800 px-6 sm:px-12 py-12 text-center relative overflow-hidden">
             <div class="absolute -top-16 -right-10 h-64 w-64 rounded-full bg-lima-500/20 blur-3xl"></div>
-            <h2 class="relative font-display text-2xl sm:text-3xl font-bold text-white">¿Ya sos cliente mayorista?</h2>
-            <p class="relative mt-2 text-marca-100">Iniciá sesión con tu número de cliente para ver precios y armar tu pedido.</p>
-            <a href="/login" class="relative mt-6 inline-flex items-center gap-2 rounded-full bg-lima-500 hover:bg-lima-600 text-white font-bold px-8 py-3.5 text-lg shadow-lg shadow-lima-500/30 transition">Iniciar sesión</a>
+            <h2 class="relative font-display text-2xl sm:text-3xl font-bold text-white">Creá tu cuenta y comprá online</h2>
+            <p class="relative mt-2 text-marca-100">Registrate para hacer tus pedidos, seguir su estado y enterarte de las promos.</p>
+            <a href="/login" class="relative mt-6 inline-flex items-center gap-2 rounded-full bg-lima-500 hover:bg-lima-600 text-white font-bold px-8 py-3.5 text-lg shadow-lg shadow-lima-500/30 transition">Ingresar</a>
         </div>
     </section>
     @endguest

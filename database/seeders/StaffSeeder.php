@@ -6,7 +6,9 @@ use App\Models\User;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
 
-// Personal de Via Tecno. Arranca con UN solo admin (dev) para poder entrar al panel.
+// Personal de Via Tecno. Arranca con UN solo usuario: Federico, el DEV con acceso
+// total. Desde /gestion/personal él crea al resto del personal y les asigna rol
+// (dev/ceo/vendedor) y permisos puntuales (productos/pedidos/devoluciones).
 // Re-ejecutable (firstOrCreate por email): NO pisa la clave/datos si el usuario ya
 // existe → la web es el maestro (se administra desde /gestion/personal).
 //
@@ -18,9 +20,9 @@ class StaffSeeder extends Seeder
     public function run(): void
     {
         User::firstOrCreate(
-            ['email' => 'admin@viatecno.com.ar'],
+            ['email' => 'federico@viatecno.com.ar'],
             [
-                'name' => 'Via Tecno Admin',
+                'name' => 'Federico',
                 'rol' => 'dev',
                 'password' => Hash::make('viatecno'),
                 'debe_cambiar_clave' => true,

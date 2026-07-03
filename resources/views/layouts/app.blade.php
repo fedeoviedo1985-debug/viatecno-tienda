@@ -14,20 +14,6 @@
 </head>
 <body class="min-h-screen flex flex-col bg-white text-tinta font-sans antialiased">
 
-    {{-- Barra superior --}}
-    <div class="bg-marca-600 text-white text-xs sm:text-sm">
-        <div class="mx-auto max-w-7xl px-4 py-1.5 flex items-center justify-between gap-3">
-            <span class="hidden md:block flex-1 truncate">@if (\App\Support\Ajustes::bool('barra_activa', true)){{ \App\Support\Ajustes::get('barra_texto', '') }}@endif</span>
-            <livewire:cotizacion-dolar />
-            <div class="flex-1 flex justify-end">
-            <a href="https://wa.me/{{ \App\Support\Ajustes::get('empresa_whatsapp_link', '5492235300130') }}" target="_blank" class="inline-flex items-center gap-1.5 font-semibold hover:text-lima-300 transition">
-                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.738-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-                {{ \App\Support\Ajustes::get('empresa_whatsapp', '223 530-0130') }}
-            </a>
-            </div>
-        </div>
-    </div>
-
     {{-- Header --}}
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-200">
         <div class="mx-auto max-w-7xl px-4 py-3 flex items-center gap-3 sm:gap-5">
@@ -41,6 +27,13 @@
 
             {{-- Acciones --}}
             <div class="flex items-center gap-2 shrink-0">
+                {{-- WhatsApp (reemplaza al teléfono) --}}
+                <a href="https://wa.me/{{ \App\Support\Ajustes::get('empresa_whatsapp_link', '5492235300130') }}" target="_blank" rel="noopener"
+                   aria-label="Escribinos por WhatsApp"
+                   class="inline-flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white font-bold px-3 sm:px-4 py-2 text-sm shadow-sm transition">
+                    <svg class="h-4 w-4 sm:h-5 sm:w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.738-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    <span class="hidden sm:inline">WhatsApp</span>
+                </a>
                 @auth
                     {{-- Cuenta — DESKTOP (nombre + menú) --}}
                     <div x-data="{ open: false }" class="relative hidden sm:block">
@@ -74,6 +67,11 @@
         </div>
     </header>
 
+    {{-- Menú de categorías (se puede ocultar desde el panel) --}}
+    @if (\App\Support\Ajustes::bool('mostrar_menu_categorias', true))
+        @include('partials.nav-categorias')
+    @endif
+
     @auth('web')
         @php
             $codCli = auth('web')->user()->cod_client;
@@ -97,42 +95,86 @@
     </main>
 
     {{-- Footer --}}
+    @php
+        $waLink = \App\Support\Ajustes::get('empresa_whatsapp_link', '5492235300130');
+        $ig = \App\Support\Ajustes::get('redes_instagram', 'https://instagram.com/via.tecno');
+        $fb = \App\Support\Ajustes::get('redes_facebook', '');
+        $horarios = \App\Support\Ajustes::get('empresa_horarios', '');
+    @endphp
     <footer class="bg-marca-900 text-marca-100 mt-16">
-        <div class="mx-auto max-w-7xl px-4 py-12 grid grid-cols-1 sm:grid-cols-3 gap-8">
-            <div>
+        <div class="mx-auto max-w-7xl px-4 py-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+            {{-- Marca + contacto --}}
+            <div class="col-span-2 lg:col-span-1">
                 <img src="/img/isotipo.png" alt="Via Tecno" class="h-12 w-auto bg-white rounded-xl p-1.5">
                 <p class="mt-4 text-sm text-marca-200">{{ \App\Support\Ajustes::get('empresa_tagline', 'Tecnología y accesorios. Venta minorista en Mar del Plata, con envíos a todo el país.') }}</p>
+                <ul class="mt-4 space-y-1.5 text-sm text-marca-200">
+                    <li>📍 {{ \App\Support\Ajustes::get('empresa_direccion', 'Mar del Plata, Bs. As.') }}</li>
+                    @if (\App\Support\Ajustes::get('empresa_telefono'))<li>📞 {{ \App\Support\Ajustes::get('empresa_telefono') }}</li>@endif
+                    <li>✉️ {{ \App\Support\Ajustes::get('empresa_email', 'viatecno@hotmail.com.ar') }}</li>
+                    @if ($horarios)<li>🕒 {{ $horarios }}</li>@endif
+                </ul>
+                <div class="mt-4 flex items-center gap-3">
+                    <a href="https://wa.me/{{ $waLink }}" target="_blank" rel="noopener" aria-label="WhatsApp" class="hover:text-lima-300 transition">
+                        <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.738-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                    </a>
+                    @if ($ig)<a href="{{ $ig }}" target="_blank" rel="noopener" aria-label="Instagram" class="hover:text-lima-300 transition"><svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 1.62c-3.15 0-3.5.01-4.74.07-1.14.05-1.76.24-2.17.4-.55.21-.94.47-1.35.88-.41.41-.67.8-.88 1.35-.16.41-.35 1.03-.4 2.17-.06 1.24-.07 1.59-.07 4.74s.01 3.5.07 4.74c.05 1.14.24 1.76.4 2.17.21.55.47.94.88 1.35.41.41.8.67 1.35.88.41.16 1.03.35 2.17.4 1.24.06 1.59.07 4.74.07s3.5-.01 4.74-.07c1.14-.05 1.76-.24 2.17-.4.55-.21.94-.47 1.35-.88.41-.41.67-.8.88-1.35.16-.41.35-1.03.4-2.17.06-1.24.07-1.59.07-4.74s-.01-3.5-.07-4.74c-.05-1.14-.24-1.76-.4-2.17a3.6 3.6 0 00-.88-1.35 3.6 3.6 0 00-1.35-.88c-.41-.16-1.03-.35-2.17-.4-1.24-.06-1.59-.07-4.74-.07zm0 2.76a5.46 5.46 0 110 10.92 5.46 5.46 0 010-10.92zm0 9a3.54 3.54 0 100-7.08 3.54 3.54 0 000 7.08zm6.95-9.22a1.28 1.28 0 11-2.55 0 1.28 1.28 0 012.55 0z"/></svg></a>@endif
+                    @if ($fb)<a href="{{ $fb }}" target="_blank" rel="noopener" aria-label="Facebook" class="hover:text-lima-300 transition"><svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.02 4.39 11.01 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.69.24 2.69.24v2.97h-1.52c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.08 24 18.09 24 12.07z"/></svg></a>@endif
+                </div>
             </div>
+
+            {{-- Atención al cliente --}}
             <div>
-                <h3 class="font-display font-semibold text-white">Contacto</h3>
+                <h3 class="font-display font-semibold text-white">Atención al cliente</h3>
                 <ul class="mt-4 space-y-2 text-sm">
-                    <li>{{ \App\Support\Ajustes::get('empresa_direccion', 'Mar del Plata, Bs. As.') }}</li>
-                    <li>Tel: {{ \App\Support\Ajustes::get('empresa_telefono', '') }}</li>
-                    <li>WhatsApp: {{ \App\Support\Ajustes::get('empresa_whatsapp', '223 530-0130') }}</li>
-                    <li>{{ \App\Support\Ajustes::get('empresa_email', 'viatecno@hotmail.com.ar') }}</li>
+                    <li><a href="https://wa.me/{{ $waLink }}" target="_blank" rel="noopener" class="hover:text-lima-300 transition">Contacto / WhatsApp</a></li>
+                    <li><a href="/productos" wire:navigate class="hover:text-lima-300 transition">Catálogo</a></li>
+                    <li><a href="/#sobre-nosotros" class="hover:text-lima-300 transition">Quiénes somos</a></li>
+                    <li><a href="{{ route('devoluciones') }}" class="hover:text-lima-300 transition">Devoluciones</a></li>
+                    <li><a href="{{ route('sugerir') }}" class="hover:text-lima-300 transition">Sugerencias</a></li>
                 </ul>
             </div>
+
+            {{-- Mi cuenta --}}
             <div>
-                <h3 class="font-display font-semibold text-white">Accesos</h3>
+                <h3 class="font-display font-semibold text-white">Mi cuenta</h3>
                 <ul class="mt-4 space-y-2 text-sm">
-                    <li><a href="/productos" class="hover:text-lima-300 transition">Catálogo</a></li>
                     @guest
                         <li><a href="{{ route('login') }}" class="hover:text-lima-300 transition">Iniciar sesión</a></li>
+                        <li><a href="{{ route('login') }}" class="hover:text-lima-300 transition">Crear cuenta</a></li>
                     @else
+                        <li><a href="{{ route('mis-pedidos') }}" class="hover:text-lima-300 transition">Mis pedidos</a></li>
+                        <li><a href="{{ route('mi-cuenta') }}" class="hover:text-lima-300 transition">Mis datos</a></li>
+                        <li><a href="{{ route('cambiar-clave') }}" class="hover:text-lima-300 transition">Cambiar clave</a></li>
                         <li>
                             <form method="POST" action="{{ route('logout') }}">@csrf
                                 <button type="submit" class="hover:text-lima-300 transition">Cerrar sesión</button>
                             </form>
                         </li>
                     @endguest
-                    <li><a href="/carrito" class="hover:text-lima-300 transition">Mi pedido</a></li>
+                    <li><a href="/carrito" class="hover:text-lima-300 transition">Mi carrito</a></li>
+                </ul>
+            </div>
+
+            {{-- Comprá tranquilo (medios de pago + envíos, reflejan los toggles) --}}
+            <div>
+                <h3 class="font-display font-semibold text-white">Comprá tranquilo</h3>
+                <p class="mt-4 text-xs uppercase tracking-wide text-marca-300">Medios de pago</p>
+                <ul class="mt-1.5 space-y-1.5 text-sm">
+                    @if (\App\Support\Ajustes::bool('modulo_mercadopago'))<li>💳 Mercado Pago</li>@endif
+                    @if (\App\Support\Ajustes::bool('pago_transferencia_activo', true))<li>🏦 Transferencia bancaria</li>@endif
+                    @if (\App\Support\Ajustes::bool('pago_efectivo_activo', true))<li>💵 Efectivo / retiro en local</li>@endif
+                </ul>
+                <p class="mt-4 text-xs uppercase tracking-wide text-marca-300">Envíos</p>
+                <ul class="mt-1.5 space-y-1.5 text-sm">
+                    @if (\App\Support\Ajustes::bool('envio_domicilio_activo', true))<li>🚚 A todo el país</li>@endif
+                    @if (\App\Support\Ajustes::bool('envio_retiro_activo', true))<li>🏬 Retiro en local</li>@endif
                 </ul>
             </div>
         </div>
         <div class="border-t border-marca-800">
             <div class="mx-auto max-w-7xl px-4 py-5 text-xs text-marca-300 flex flex-col sm:flex-row items-center justify-between gap-2">
-                <span>© {{ date('Y') }} Via Tecno — VIA MI FLOR NATAL SRL</span>
-                <span>Tecnología y accesorios · Envíos a todo el país.</span>
+                <span>© {{ date('Y') }} Via Tecno — {{ \App\Support\Ajustes::get('empresa_razon_social', 'VIA MI FLOR NATAL SRL') }}@if (\App\Support\Ajustes::get('empresa_cuit')) · CUIT {{ \App\Support\Ajustes::get('empresa_cuit') }}@endif</span>
+                <span>Tecnología y accesorios · Mar del Plata, Argentina</span>
             </div>
         </div>
     </footer>

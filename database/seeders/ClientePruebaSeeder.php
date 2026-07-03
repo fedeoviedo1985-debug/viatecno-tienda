@@ -26,7 +26,7 @@ class ClientePruebaSeeder extends Seeder
                 'cuit'               => '20999999990',
                 'nro_lista'          => 1,
                 'cod_vended'         => '02',
-                'email'              => 'prueba@tecnocel.com.ar',
+                'email'              => 'prueba@viatecno.com.ar',
                 'telefono'           => '2230000000',
                 'password'           => 'prueba1234', // cast 'hashed' → bcrypt
                 'debe_cambiar_clave' => false,         // entra directo, sin onboarding
