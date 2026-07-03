@@ -100,22 +100,17 @@
             </div>
 
             <div class="mt-auto pt-3">
-                @auth
-                    <p class="leading-none">
-                        <template x-if="v[0].precioAnt"><span class="text-xs text-gray-400 line-through mr-1">$<span x-text="v[0].precioAnt"></span></span></template>
-                        <span class="text-lg font-extrabold" :class="v[0].precioAnt ? 'text-amber-600' : 'text-marca-700'">$<span x-text="v[0].precio"></span></span>
-                    </p>
-                    <p class="text-[10px] text-gray-400 mt-0.5">Precio sin imp. nac.: $<span x-text="v[0].sinImp"></span></p>
-                    <button @click="open = true"
-                        class="mt-2 w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-lima-500 hover:bg-lima-600 active:scale-95 text-white font-bold py-2.5 text-sm shadow-sm shadow-lima-500/30 transition">
-                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
-                        Agregar al pedido
-                    </button>
-                @else
-                    <a href="{{ route('login') }}" class="block text-center rounded-xl border-2 border-marca-200 text-marca-700 bg-marca-50 hover:bg-marca-100 font-bold py-2.5 text-xs transition">
-                        Iniciá sesión<br>para ver precios
-                    </a>
-                @endauth
+                {{-- Retail: precios PÚBLICOS (el login se pide recién al confirmar el pedido) --}}
+                <p class="leading-none">
+                    <template x-if="v[0].precioAnt"><span class="text-xs text-gray-400 line-through mr-1">$<span x-text="v[0].precioAnt"></span></span></template>
+                    <span class="text-lg font-extrabold" :class="v[0].precioAnt ? 'text-amber-600' : 'text-marca-700'">$<span x-text="v[0].precio"></span></span>
+                </p>
+                <p class="text-[10px] text-gray-400 mt-0.5">Precio sin imp. nac.: $<span x-text="v[0].sinImp"></span></p>
+                <button @click="open = true"
+                    class="mt-2 w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-lima-500 hover:bg-lima-600 active:scale-95 text-white font-bold py-2.5 text-sm shadow-sm shadow-lima-500/30 transition">
+                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+                    Agregar al pedido
+                </button>
             </div>
         </div>
 
@@ -140,7 +135,6 @@
         @endif
 
         {{-- Panel de cantidades por color --}}
-        @auth
         <div x-show="open" x-cloak class="fixed inset-0 z-[60] flex items-end sm:items-center justify-center" x-transition.opacity>
             <div @click="open = false" class="absolute inset-0 bg-tinta/50"></div>
             <div class="relative w-full sm:max-w-md bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl max-h-[85vh] flex flex-col"
@@ -181,6 +175,5 @@
                 </div>
             </div>
         </div>
-        @endauth
     </div>
 @endif

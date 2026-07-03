@@ -2,8 +2,8 @@
     <div class="bg-white rounded-2xl shadow-xl shadow-marca-900/5 ring-1 ring-gray-100 p-8">
         <div class="text-center">
             <img src="/img/logo.png" alt="Via Tecno" class="h-12 w-auto mx-auto">
-            <h1 class="mt-6 font-display text-2xl font-bold text-tinta">Acceso mayorista</h1>
-            <p class="mt-1 text-sm text-gray-500">Ingresá para ver precios y armar tu pedido.</p>
+            <h1 class="mt-6 font-display text-2xl font-bold text-tinta">Ingresá a tu cuenta</h1>
+            <p class="mt-1 text-sm text-gray-500">Ingresá para enviar tu pedido y seguir tus compras.</p>
         </div>
 
         <form wire:submit="login" class="mt-8 space-y-5">

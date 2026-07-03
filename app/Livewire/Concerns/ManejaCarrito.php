@@ -4,19 +4,15 @@ namespace App\Livewire\Concerns;
 
 use App\Models\Producto;
 use App\Support\Carrito;
-use Illuminate\Support\Facades\Auth;
 
 // Agregar al carrito (1 clic o cantidades por color). Compartido por el catálogo
-// y los carruseles de la home, para no duplicar la lógica.
+// y los carruseles de la home, para no duplicar la lógica. Retail: el carrito es
+// de sesión y NO exige login (se pide recién al confirmar el pedido).
 trait ManejaCarrito
 {
-    /** Agregar al carrito en 1 clic (1 unidad). Solo clientes logueados. */
+    /** Agregar al carrito en 1 clic (1 unidad). */
     public function agregar(string $codigo)
     {
-        if (! Auth::check()) {
-            return $this->redirect(route('login'), navigate: true);
-        }
-
         if (! Producto::publicable()->where('codigo', $codigo)->exists()) {
             return;
         }
@@ -33,10 +29,6 @@ trait ManejaCarrito
      */
     public function agregarVarios(array $items)
     {
-        if (! Auth::check()) {
-            return $this->redirect(route('login'), navigate: true);
-        }
-
         $disponibles = Producto::publicable()
             ->whereIn('codigo', array_keys($items))
             ->pluck('codigo')

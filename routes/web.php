@@ -55,8 +55,9 @@ Route::get('/coleccion/{clave}', function (string $clave) {
 Route::get('/pedido-rapido/{familia}', fn (string $familia) => view('pedido-rapido', ['familia' => $familia]))
     ->name('pedido-rapido');
 
-// --- Pedido / carrito (solo clientes) ---
-Route::view('/carrito', 'carrito')->middleware('auth')->name('carrito');
+// --- Pedido / carrito (retail: el carrito es público; el login se pide recién
+// al CONFIRMAR el pedido — ver CarritoPedido::confirmar) ---
+Route::view('/carrito', 'carrito')->name('carrito');
 
 // --- Acceso mayorista (login estilo Tango) ---
 Route::middleware('guest')->group(function () {

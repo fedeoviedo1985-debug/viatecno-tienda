@@ -27,9 +27,7 @@
                         <span class="block truncate text-sm text-tinta">{{ $s->nombreComercial() }}</span>
                         <span class="block font-mono text-[11px] text-gray-400">{{ $s->codigo }}</span>
                     </span>
-                    @auth('web')
-                        <span class="text-sm font-bold text-marca-700 whitespace-nowrap">${{ number_format($s->precioPesos(), 0, ',', '.') }}</span>
-                    @endauth
+                    <span class="text-sm font-bold text-marca-700 whitespace-nowrap">${{ number_format($s->precioPesos(), 0, ',', '.') }}</span>
                 </button>
             @empty
                 <div class="px-4 py-3 text-sm text-gray-500">Sin resultados para “{{ $q }}”.</div>

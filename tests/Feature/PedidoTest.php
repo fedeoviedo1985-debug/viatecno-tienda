@@ -41,6 +41,22 @@ class PedidoTest extends TestCase
         ]);
     }
 
+    public function test_confirmar_como_invitado_redirige_a_login_sin_perder_carrito(): void
+    {
+        // Retail: navegar y armar carrito es libre; para ENVIAR el pedido hay que
+        // identificarse. El carrito de sesión NO se pierde en el intento.
+        $this->producto('SC1', 'SILICON CASE A06 NEGRO', 'SILICON CASE');
+        Carrito::vaciar();
+        Carrito::agregar('SC1', 2);
+
+        Livewire::test(CarritoPedido::class)
+            ->call('confirmar')
+            ->assertRedirect(route('login'));
+
+        $this->assertSame(0, Pedido::count());
+        $this->assertSame(2, Carrito::cantidadTotal());
+    }
+
     public function test_confirmar_crea_pedido_congela_precio_y_vacia_carrito(): void
     {
         $cli = $this->cliente();

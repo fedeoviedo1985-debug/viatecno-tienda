@@ -26,12 +26,6 @@
     <h1 class="mt-2 font-display text-2xl font-bold text-tinta">{{ $familia }}</h1>
     <p class="text-sm text-gray-500">Tocá un color para verlo en grande, después cargá cantidades por modelo. Sumás todo de una vez.</p>
 
-    @guest
-        <div class="mt-4 rounded-2xl bg-marca-50 ring-1 ring-marca-100 p-4 text-sm text-marca-800">
-            <a href="{{ route('login') }}" class="font-bold underline">Iniciá sesión</a> para ver precios y armar tu pedido.
-        </div>
-    @endguest
-
     {{-- Filtro por marca (cliente, no pierde cantidades) --}}
     @if ($marcas->count() > 1)
         <div class="mt-4 flex flex-wrap gap-2">
@@ -90,12 +84,9 @@
                  class="rounded-xl bg-white ring-1 ring-gray-100 px-3 py-2.5">
                 <div class="flex flex-wrap items-center justify-between gap-2">
                     <p class="font-semibold text-tinta text-sm">{{ $modelo['label'] }}</p>
-                    @auth
-                        <p class="text-sm font-bold text-marca-700">${{ $modelo['colores'][0]['precioFmt'] }}</p>
-                    @endauth
+                    <p class="text-sm font-bold text-marca-700">${{ $modelo['colores'][0]['precioFmt'] }}</p>
                 </div>
 
-                @auth
                     <div class="mt-1.5 flex flex-wrap gap-x-4 gap-y-2">
                         @foreach ($modelo['colores'] as $c)
                             <div class="flex items-center gap-1.5">
@@ -112,13 +103,11 @@
                             </div>
                         @endforeach
                     </div>
-                @endauth
             </div>
         @endforeach
     </div>
 
     {{-- Footer fijo: agregar todo --}}
-    @auth
     <div x-show="unidades() > 0" x-cloak x-transition
          class="fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur border-t border-gray-200">
         <div class="mx-auto max-w-4xl px-4 py-3 flex items-center justify-between gap-3">
@@ -133,7 +122,6 @@
             </button>
         </div>
     </div>
-    @endauth
 
     {{-- Toast --}}
     <div x-data="{ show: false }"

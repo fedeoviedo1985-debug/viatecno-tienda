@@ -81,13 +81,15 @@ class CatalogoTest extends TestCase
         $this->assertSame(2 * 2 * Dolar::venta(), Carrito::total());
     }
 
-    public function test_invitado_no_ve_precios(): void
+    public function test_invitado_ve_precios(): void
     {
-        $this->producto('SC1', 'CASE SM A06', 'SILICON CASE', usd: 1.0);
+        // Retail (decisión Federico 2026-07-03): el catálogo es PÚBLICO — precios
+        // visibles sin login; identificarse recién al confirmar el pedido.
+        $p = $this->producto('SC1', 'CASE SM A06', 'SILICON CASE', usd: 1.0);
 
         Livewire::test(Catalogo::class)
-            ->assertSee('Iniciá sesión')
-            ->assertDontSee('Precio sin imp');
+            ->assertSee(number_format($p->precioPesos(), 0, ',', '.'))
+            ->assertSee('Precio sin imp');
     }
 
     public function test_cliente_logueado_ve_precio_y_leyenda_legal(): void
@@ -100,15 +102,17 @@ class CatalogoTest extends TestCase
             ->assertSee('Precio sin imp');
     }
 
-    public function test_agregar_como_invitado_redirige_a_login(): void
+    public function test_agregar_como_invitado_suma_al_carrito(): void
     {
+        // Retail: el carrito es de sesión y NO exige login (se pide al confirmar).
+        Carrito::vaciar();
         $this->producto('SC1', 'CASE', 'SILICON CASE');
 
         Livewire::test(Catalogo::class)
             ->call('agregar', 'SC1')
-            ->assertRedirect(route('login'));
+            ->assertDispatched('carrito-actualizado');
 
-        $this->assertSame(0, Carrito::cantidadTotal());
+        $this->assertSame(1, Carrito::cantidadTotal());
     }
 
     public function test_agregar_logueado_suma_al_carrito(): void

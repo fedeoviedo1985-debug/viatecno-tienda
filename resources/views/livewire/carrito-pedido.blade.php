@@ -125,6 +125,19 @@
                 </div>
             @endif
 
+            @guest
+                {{-- Retail: navegar y armar el carrito es libre; para ENVIAR el pedido hay que identificarse. --}}
+                <div class="mt-4 rounded-xl bg-white ring-1 ring-marca-100 p-4 text-center">
+                    <p class="text-sm font-semibold text-tinta">Para enviar tu pedido, iniciá sesión o creá tu cuenta.</p>
+                    <p class="mt-1 text-xs text-gray-500">Tu carrito se guarda: al volver, seguís donde estabas.</p>
+                    <a href="{{ route('login') }}" wire:navigate
+                       class="mt-3 inline-flex items-center justify-center w-full rounded-xl bg-lima-500 hover:bg-lima-600 text-white font-bold py-3 text-sm shadow-sm shadow-lima-500/30 transition">
+                        Ingresar para enviar el pedido
+                    </a>
+                </div>
+            @endguest
+
+            @auth
             {{-- Método de pago + nota (circuito de compra) --}}
             <div class="mt-4 space-y-3">
                 <div>
@@ -163,6 +176,7 @@
                 <span wire:loading wire:target="confirmar">Generando tu pedido…</span>
             </button>
             <p class="mt-2 text-center text-[11px] text-gray-400">Al confirmar, generamos tu pedido y un asesor te confirma stock y cierre. Vas a poder descargar el detalle en Excel.</p>
+            @endauth
         </div>
     @endif
 </div>
