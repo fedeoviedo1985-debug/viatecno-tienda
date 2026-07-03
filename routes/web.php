@@ -59,9 +59,10 @@ Route::get('/pedido-rapido/{familia}', fn (string $familia) => view('pedido-rapi
 // al CONFIRMAR el pedido — ver CarritoPedido::confirmar) ---
 Route::view('/carrito', 'carrito')->name('carrito');
 
-// --- Acceso mayorista (login estilo Tango) ---
+// --- Acceso: login (mayorista por nº de cliente / retail por email) y registro retail ---
 Route::middleware('guest')->group(function () {
     Route::view('/login', 'auth.login')->name('login');
+    Route::view('/registro', 'auth.registro')->name('registro');
     Route::view('/recuperar', 'auth.recuperar')->name('recuperar');
     Route::view('/recuperar/clave', 'auth.restablecer')->name('recuperar.clave');
 });

@@ -11,8 +11,9 @@ use Illuminate\Validation\ValidationException;
 use Livewire\Attributes\Validate;
 use Livewire\Component;
 
-// Login estilo Tango: usuario = numero de cliente (COD_CLIENT),
-// contrasena inicial = CUIT. Sin autoregistro.
+// Login unificado: los clientes RETAIL entran con su EMAIL; los mayoristas
+// siguen entrando con su nº de cliente (contraseña inicial = CUIT). El registro
+// retail vive en /registro.
 class Login extends Component
 {
     #[Validate('required|string')]
@@ -37,7 +38,18 @@ class Login extends Component
             ]);
         }
 
-        $cod = Cliente::normalizarCodigo($this->codigo);
+        // Email → puede haber más de una cuenta con ese email (padrón viejo de
+        // Tango): se prueba la clave contra cada una y gana la que coincide.
+        // Nº de cliente → un único candidato, como siempre.
+        if (str_contains($this->codigo, '@')) {
+            $codigos = Cliente::where('email', mb_strtolower(trim($this->codigo)))
+                ->orderByDesc('es_retail')   // ante empate, prioriza la cuenta retail
+                ->limit(5)
+                ->pluck('cod_client')
+                ->all();
+        } else {
+            $codigos = [Cliente::normalizarCodigo($this->codigo)];
+        }
 
         // La clave se prueba TAL CUAL primero: las contraseñas definitivas tienen
         // letras y no se deben tocar. Como fallback, si lo tipeado PARECE un CUIT
@@ -51,15 +63,17 @@ class Login extends Component
         }
 
         $autenticado = false;
-        foreach ($intentos as $pass) {
-            if (Auth::attempt([
-                'cod_client'     => $cod,
-                'password'       => $pass,
-                'autorizado_web' => true,
-                'habilitado'     => true,
-            ], $this->recordar)) {
-                $autenticado = true;
-                break;
+        foreach ($codigos as $cod) {
+            foreach ($intentos as $pass) {
+                if (Auth::attempt([
+                    'cod_client'     => $cod,
+                    'password'       => $pass,
+                    'autorizado_web' => true,
+                    'habilitado'     => true,
+                ], $this->recordar)) {
+                    $autenticado = true;
+                    break 2;
+                }
             }
         }
 
@@ -69,19 +83,20 @@ class Login extends Component
             // Distinguir "cuenta bloqueada" de "credenciales incorrectas": si las
             // credenciales SON válidas pero la empresa deshabilitó el acceso web,
             // avisar claro (no mandarlo a resetear una clave que está bien).
-            $cliente = Cliente::where('cod_client', $cod)->first();
-            if ($cliente && (! $cliente->autorizado_web || ! $cliente->habilitado)) {
-                foreach ($intentos as $pass) {
-                    if (Hash::check($pass, $cliente->password ?? '')) {
-                        throw ValidationException::withMessages([
-                            'codigo' => 'Tu cuenta está deshabilitada para la tienda web. Comunicate con tu vendedor.',
-                        ]);
+            foreach (Cliente::whereIn('cod_client', $codigos)->get() as $cliente) {
+                if (! $cliente->autorizado_web || ! $cliente->habilitado) {
+                    foreach ($intentos as $pass) {
+                        if (Hash::check($pass, $cliente->password ?? '')) {
+                            throw ValidationException::withMessages([
+                                'codigo' => 'Tu cuenta está deshabilitada para la tienda web. Comunicate con nosotros.',
+                            ]);
+                        }
                     }
                 }
             }
 
             throw ValidationException::withMessages([
-                'codigo' => 'Número de cliente o contraseña incorrectos. Si es tu primer ingreso, tu contraseña es tu CUIT (solo números).',
+                'codigo' => 'Email/nº de cliente o contraseña incorrectos.',
             ]);
         }
 

@@ -9,7 +9,7 @@ use Illuminate\Support\Facades\DB;
 // Inserción directa (sin modelo/eventos Eloquent) para no agregar overhead.
 class Tracking
 {
-    /** Registra un evento. $tipo: login | busqueda | agregar. */
+    /** Registra un evento. $tipo: login | registro | busqueda | agregar. */
     public static function registrar(string $tipo, string $detalle = ''): void
     {
         $cliente = Auth::guard('web')->user();

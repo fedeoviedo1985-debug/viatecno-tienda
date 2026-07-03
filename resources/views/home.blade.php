@@ -196,7 +196,7 @@
             <div class="absolute -top-16 -right-10 h-64 w-64 rounded-full bg-lima-500/20 blur-3xl"></div>
             <h2 class="relative font-display text-2xl sm:text-3xl font-bold text-white">Creá tu cuenta y comprá online</h2>
             <p class="relative mt-2 text-marca-100">Registrate para hacer tus pedidos, seguir su estado y enterarte de las promos.</p>
-            <a href="/login" class="relative mt-6 inline-flex items-center gap-2 rounded-full bg-lima-500 hover:bg-lima-600 text-white font-bold px-8 py-3.5 text-lg shadow-lg shadow-lima-500/30 transition">Ingresar</a>
+            <a href="{{ route('registro') }}" class="relative mt-6 inline-flex items-center gap-2 rounded-full bg-lima-500 hover:bg-lima-600 text-white font-bold px-8 py-3.5 text-lg shadow-lg shadow-lima-500/30 transition">Crear cuenta</a>
         </div>
     </section>
     @endguest

@@ -140,7 +140,7 @@
                 <ul class="mt-4 space-y-2 text-sm">
                     @guest
                         <li><a href="{{ route('login') }}" class="hover:text-lima-300 transition">Iniciar sesión</a></li>
-                        <li><a href="{{ route('login') }}" class="hover:text-lima-300 transition">Crear cuenta</a></li>
+                        <li><a href="{{ route('registro') }}" class="hover:text-lima-300 transition">Crear cuenta</a></li>
                     @else
                         <li><a href="{{ route('mis-pedidos') }}" class="hover:text-lima-300 transition">Mis pedidos</a></li>
                         <li><a href="{{ route('mi-cuenta') }}" class="hover:text-lima-300 transition">Mis datos</a></li>
