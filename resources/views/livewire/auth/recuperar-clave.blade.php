@@ -15,8 +15,8 @@
         @else
             <form wire:submit="enviar" class="mt-8 space-y-5">
                 <div>
-                    <label for="codigo" class="block text-sm font-semibold text-tinta">Número de cliente</label>
-                    <input wire:model="codigo" id="codigo" type="text" inputmode="numeric" autofocus placeholder="Ej: 1234"
+                    <label for="codigo" class="block text-sm font-semibold text-tinta">Email <span class="font-normal text-gray-400">(o nº de cliente mayorista)</span></label>
+                    <input wire:model="codigo" id="codigo" type="text" autofocus placeholder="tu@email.com"
                         class="mt-1.5 w-full rounded-xl border-2 border-gray-200 focus:border-marca-500 focus:ring-2 focus:ring-marca-200 px-4 py-2.5 text-sm outline-none transition">
                     @error('codigo') <p class="mt-1.5 text-sm text-red-600">{{ $message }}</p> @enderror
                 </div>

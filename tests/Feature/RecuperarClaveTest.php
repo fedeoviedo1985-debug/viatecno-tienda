@@ -41,6 +41,46 @@ class RecuperarClaveTest extends TestCase
         Notification::assertSentTo($c, RecuperarClaveCliente::class);
     }
 
+    public function test_retail_recupera_por_email(): void
+    {
+        Notification::fake();
+        $c = $this->cliente(['cod_client' => 'W00001', 'es_retail' => true, 'email' => 'ana@example.com']);
+
+        Livewire::test(RecuperarClave::class)
+            ->set('codigo', 'Ana@Example.com')   // case-insensitive
+            ->call('enviar')
+            ->assertHasNoErrors();
+
+        Notification::assertSentTo($c, RecuperarClaveCliente::class);
+    }
+
+    public function test_email_repetido_prioriza_la_cuenta_retail(): void
+    {
+        Notification::fake();
+        $mayorista = $this->cliente(['cod_client' => '00500', 'email' => 'compartido@example.com']);
+        $retail = $this->cliente(['cod_client' => 'W00002', 'es_retail' => true, 'email' => 'compartido@example.com']);
+
+        Livewire::test(RecuperarClave::class)
+            ->set('codigo', 'compartido@example.com')
+            ->call('enviar')
+            ->assertHasNoErrors();
+
+        Notification::assertSentTo($retail, RecuperarClaveCliente::class);
+        Notification::assertNotSentTo($mayorista, RecuperarClaveCliente::class);
+    }
+
+    public function test_email_desconocido_no_envia(): void
+    {
+        Notification::fake();
+
+        Livewire::test(RecuperarClave::class)
+            ->set('codigo', 'nadie@example.com')
+            ->call('enviar')
+            ->assertHasErrors('codigo');
+
+        Notification::assertNothingSent();
+    }
+
     public function test_sin_email_no_envia(): void
     {
         Notification::fake();
