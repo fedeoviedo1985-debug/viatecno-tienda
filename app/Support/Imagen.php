@@ -24,6 +24,36 @@ class Imagen
         return self::guardar($archivo, 'productos/' . Str::slug($codigo) . '.webp', self::LADO_PRODUCTO);
     }
 
+    /**
+     * Igual que guardarProducto pero desde bytes crudos (descarga programática,
+     * ej. imagen oficial del fabricante). Devuelve null si los bytes no son una
+     * imagen legible o es demasiado chica para el zoom (evita logos/pixeles).
+     */
+    public static function guardarProductoDesdeBytes(string $bytes, string $codigo, int $minLado = 400): ?string
+    {
+        $img = @imagecreatefromstring($bytes);
+        if ($img === false) {
+            return null;
+        }
+        if (min(imagesx($img), imagesy($img)) < $minLado) {
+            imagedestroy($img);
+            return null;
+        }
+        self::aTrueColor($img);
+
+        $img = self::reescalar($img, self::LADO_PRODUCTO);
+
+        ob_start();
+        imagewebp($img, null, self::CALIDAD);
+        $webp = ob_get_clean();
+        imagedestroy($img);
+
+        $relativa = 'productos/' . Str::slug($codigo) . '.webp';
+        Storage::disk('public')->put($relativa, $webp);
+
+        return $relativa;
+    }
+
     /** Guarda una foto de la biblioteca por color (rubro/grupo/color) como WebP. */
     public static function guardarFotoColor(UploadedFile $archivo, string $rubro, string $grupo, string $color): string
     {
@@ -83,6 +113,7 @@ class Imagen
         if ($img === false) {
             throw new \RuntimeException('No se pudo leer la imagen.');
         }
+        self::aTrueColor($img);
 
         $img = self::reescalar($img, $maxLado);
 
@@ -94,6 +125,14 @@ class Imagen
         Storage::disk($disco)->put($relativa, $bytes);
 
         return $relativa;
+    }
+
+    /** PNG con paleta indexada → truecolor (imagewebp no soporta paleta). */
+    private static function aTrueColor(\GdImage $img): void
+    {
+        if (! imageistruecolor($img)) {
+            imagepalettetotruecolor($img);
+        }
     }
 
     /** Reescala manteniendo proporción si supera el lado máximo (preserva transparencia). */
