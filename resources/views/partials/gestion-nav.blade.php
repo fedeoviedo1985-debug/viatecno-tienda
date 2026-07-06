@@ -42,6 +42,12 @@
     <livewire:aviso-rmas />
 @endif
 
+@php($arrPendientes = \App\Models\Arrepentimiento::whereNull('atendido_at')->count())
+<a href="{{ route('gestion.arrepentimientos') }}" class="{{ $base }} {{ $act('gestion.arrepentimientos') }} flex items-center justify-between">
+    Arrepentimientos
+    @if ($arrPendientes > 0)<span class="rounded-full bg-amber-500 text-white text-[10px] font-bold leading-none min-w-[18px] h-[18px] px-1 grid place-items-center">{{ $arrPendientes }}</span>@endif
+</a>
+
 @if ($staff?->veComisiones())
     <a href="{{ route('gestion.comisiones') }}" class="{{ $base }} {{ $act('gestion.comisiones') }}">Comisiones</a>
     <a href="{{ route('gestion.cupones') }}" class="{{ $base }} {{ $act('gestion.cupones') }}">Cupones</a>

@@ -23,11 +23,20 @@ class Pedidos
      *
      * @throws StockInsuficiente
      */
-    public static function confirmar(Cliente $cliente, string $metodoPago = 'transferencia', string $nota = '', bool $aceptaCondiciones = false): ?Pedido
+    public static function confirmar(Cliente $cliente, string $metodoPago = 'transferencia', string $nota = '', bool $aceptaCondiciones = false, array $envio = []): ?Pedido
     {
         $lineas = Carrito::lineas();
         if ($lineas->isEmpty()) {
             return null;
+        }
+
+        // Envío (retail): método validado contra los habilitados; el costo se
+        // calcula ACÁ (no confiar en el front) y se congela en el pedido.
+        $envioMetodo = Envios::esValido($envio['metodo'] ?? '') ? $envio['metodo'] : 'retiro';
+        $envioDireccion = mb_substr(trim($envio['direccion'] ?? ''), 0, 255) ?: null;
+        $envioCp = mb_substr(trim($envio['cp'] ?? ''), 0, 10) ?: null;
+        if (Envios::requiereDireccion($envioMetodo) && $envioDireccion === null) {
+            $envioMetodo = 'retiro';   // sin dirección no hay entrega (la UI ya lo exige)
         }
 
         $reservasOn = Reservas::activo();
@@ -57,7 +66,7 @@ class Pedidos
         }
 
         try {
-            $pedido = DB::transaction(function () use ($cliente, $lineas, $dolar, $resumen, $metodoPago, $nota, $reservasOn, $condVersion) {
+            $pedido = DB::transaction(function () use ($cliente, $lineas, $dolar, $resumen, $metodoPago, $nota, $reservasOn, $condVersion, $envioMetodo, $envioDireccion, $envioCp) {
                 // Reserva ATÓMICA del stock al ENVIAR (el lock de fila serializa a los clientes
                 // concurrentes: gana el rápido). Orden por código → sin deadlocks entre pedidos
                 // que comparten artículos. Si a algún renglón no le alcanza, abortamos el pedido
@@ -132,13 +141,22 @@ class Pedidos
                     $unidades += $cant;
                 }
 
+                // Costo del envío: sobre el subtotal SIN descuento (criterio simple v1)
+                // y con el envío gratis del cupón si corresponde.
+                $cuponEnvioGratis = $cupon ? (bool) $resumen['envio_gratis'] : false;
+                $envioCosto = Envios::costo($envioMetodo, $total, $cuponEnvioGratis);
+
                 $pedido->update([
-                    'total'                 => max(0, $total - $descuento),
+                    'total'                 => max(0, $total - $descuento) + $envioCosto,
                     'unidades'              => $unidades,
                     'cupon_codigo'          => $cupon?->codigo,
                     'descuento'             => $descuento,
                     'descuento_porcentaje'  => $cupon ? (float) $cupon->porcentaje : 0,   // se escribe como PORC_DESC en Tango
-                    'envio_gratis'          => $cupon ? (bool) $resumen['envio_gratis'] : false,
+                    'envio_gratis'          => $cuponEnvioGratis,
+                    'envio_metodo'          => $envioMetodo,
+                    'envio_costo'           => $envioCosto,
+                    'envio_direccion'       => $envioDireccion,
+                    'envio_cp'              => $envioCp,
                 ]);
 
                 Carrito::vaciar();

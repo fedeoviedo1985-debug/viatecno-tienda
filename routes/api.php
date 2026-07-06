@@ -2,7 +2,12 @@
 
 use App\Http\Controllers\Api\AgentePedidosController;
 use App\Http\Controllers\Api\AgenteSyncController;
+use App\Http\Controllers\Api\MercadoPagoWebhookController;
 use Illuminate\Support\Facades\Route;
+
+// Webhook de pagos de Mercado Pago (sin CSRF por ser ruta API; la seguridad es
+// la FIRMA x-signature, verificada fail-closed en el controller).
+Route::post('/webhooks/mercadopago', MercadoPagoWebhookController::class)->name('webhooks.mercadopago');
 
 // API del AGENTE LAN (puente Tango↔web). El agente corre en la LAN (único con
 // acceso a Tango) y le empuja a la web los datos de LECTURA por estos endpoints,

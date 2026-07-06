@@ -59,6 +59,17 @@ Route::get('/pedido-rapido/{familia}', fn (string $familia) => view('pedido-rapi
 // al CONFIRMAR el pedido — ver CarritoPedido::confirmar) ---
 Route::view('/carrito', 'carrito')->name('carrito');
 
+// --- Legal retail (público): Botón de Arrepentimiento (Res. 424/2020), T&C y Privacidad ---
+Route::view('/arrepentimiento', 'arrepentimiento')->name('arrepentimiento');
+Route::get('/terminos', function () {
+    $a = \App\Models\Ajuste::where('clave', 'legal_terminos')->first();
+    return view('legal', ['titulo' => 'Términos y condiciones', 'texto' => (string) ($a?->valor ?? ''), 'actualizado' => $a?->updated_at]);
+})->name('terminos');
+Route::get('/privacidad', function () {
+    $a = \App\Models\Ajuste::where('clave', 'legal_privacidad')->first();
+    return view('legal', ['titulo' => 'Política de privacidad', 'texto' => (string) ($a?->valor ?? ''), 'actualizado' => $a?->updated_at]);
+})->name('privacidad');
+
 // --- Acceso: login (mayorista por nº de cliente / retail por email) y registro retail ---
 Route::middleware('guest')->group(function () {
     Route::view('/login', 'auth.login')->name('login');
@@ -66,6 +77,13 @@ Route::middleware('guest')->group(function () {
     Route::view('/recuperar', 'auth.recuperar')->name('recuperar');
     Route::view('/recuperar/clave', 'auth.restablecer')->name('recuperar.clave');
 });
+
+// Retorno del Checkout Pro de Mercado Pago (back_urls). El estado REAL lo pone
+// el webhook; acá solo se recibe al cliente y se lo lleva a Mis pedidos.
+Route::get('/pedido/{pedido}/mp/{resultado}', function (\App\Models\Pedido $pedido, string $resultado) {
+    session()->flash('mp_retorno', in_array($resultado, ['success', 'pending', 'failure'], true) ? $resultado : 'pending');
+    return redirect()->route('mis-pedidos');
+})->middleware('auth')->name('pedido.mp.retorno');
 
 Route::middleware('auth')->group(function () {
     Route::view('/cambiar-clave', 'auth.cambiar-clave')->name('cambiar-clave');
@@ -128,6 +146,7 @@ Route::prefix('gestion')->group(function () {
         Route::view('/transferencias', 'gestion.transferencias')->name('gestion.transferencias');
         Route::view('/sugerencias', 'gestion.sugerencias')->name('gestion.sugerencias');
         Route::view('/rmas', 'gestion.rmas')->name('gestion.rmas');
+        Route::view('/arrepentimientos', 'gestion.arrepentimientos')->name('gestion.arrepentimientos');
         Route::get('/cuenta/{cod}', fn (string $cod) => view('gestion.cuenta', ['cod' => $cod]))->name('gestion.cuenta');
         Route::get('/pedido/{pedido}/excel', [PedidoExcelController::class, 'staff'])->name('gestion.pedido.excel');
         Route::get('/pedido/{pedido}/editar', fn (\App\Models\Pedido $pedido) => view('gestion.pedido-editar', ['pedido' => $pedido]))->name('gestion.pedido.editar');

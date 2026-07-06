@@ -19,6 +19,18 @@
         <div class="mt-4 rounded-2xl bg-lima-50 ring-1 ring-lima-200 p-4 text-sm text-lima-800">{{ session('aviso_pago') }}</div>
     @endif
 
+    @if (session('mp_error'))
+        <div class="mt-4 rounded-2xl bg-amber-50 ring-1 ring-amber-200 p-4 text-sm text-amber-800">{{ session('mp_error') }}</div>
+    @endif
+
+    @if (session('mp_retorno') === 'success')
+        <div class="mt-4 rounded-2xl bg-lima-50 ring-1 ring-lima-200 p-4 text-sm text-lima-800">✅ ¡Gracias! Tu pago fue acreditado (o está terminando de procesarse). Apenas Mercado Pago nos confirme, el pedido figura como <strong>Pagado</strong>.</div>
+    @elseif (session('mp_retorno') === 'pending')
+        <div class="mt-4 rounded-2xl bg-amber-50 ring-1 ring-amber-200 p-4 text-sm text-amber-800">⏳ Tu pago quedó <strong>pendiente</strong> (medios offline demoran). Te avisamos apenas se acredite.</div>
+    @elseif (session('mp_retorno') === 'failure')
+        <div class="mt-4 rounded-2xl bg-red-50 ring-1 ring-red-200 p-4 text-sm text-red-700">El pago no se completó. Podés reintentarlo con el botón <strong>Pagar con Mercado Pago</strong> del pedido.</div>
+    @endif
+
     @if ($pedidos->isEmpty())
         <div class="text-center py-20">
             <p class="text-5xl">📦</p>
@@ -81,10 +93,24 @@
                         </div>
                     @endif
 
-                    @if ($pedido->metodo_pago || $pedido->nota)
+                    @if ($pedido->metodo_pago || $pedido->nota || $pedido->envio_metodo)
                         <div class="mt-3 rounded-xl bg-gray-50 px-4 py-2.5 text-xs text-gray-600">
                             @if ($pedido->metodo_pago)<span><strong>Pago:</strong> {{ $pedido->metodoPagoLabel() }}</span>@endif
+                            @if ($pedido->envio_metodo)
+                                <span class="ml-2"><strong>Entrega:</strong> {{ \App\Support\Envios::label($pedido->envio_metodo) }}@if ($pedido->envio_costo > 0) (${{ number_format($pedido->envio_costo, 0, ',', '.') }})@endif</span>
+                            @endif
                             @if ($pedido->nota)<p class="mt-0.5"><strong>Tu nota:</strong> {{ $pedido->nota }}</p>@endif
+                        </div>
+                    @endif
+
+                    {{-- Pago online pendiente: reintento del Checkout Pro --}}
+                    @if ($pedido->metodo_pago === 'mercadopago' && ! $pedido->pagado() && ! $pedido->cancelado() && \App\Support\MercadoPago::habilitado())
+                        <div class="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl bg-sky-50 ring-1 ring-sky-100 px-4 py-2.5">
+                            <p class="text-xs text-sky-800">Este pedido se paga online y todavía no está acreditado.</p>
+                            <button wire:click="pagarMp({{ $pedido->id }})" wire:loading.attr="disabled"
+                                class="rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-bold px-4 py-2 text-xs transition">
+                                Pagar con Mercado Pago →
+                            </button>
                         </div>
                     @endif
 

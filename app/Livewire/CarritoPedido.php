@@ -19,6 +19,11 @@ class CarritoPedido extends Component
     public string $metodoPago = 'transferencia';
     public string $nota = '';
 
+    /** Envío (retail): método + dirección si es a domicilio. El costo se ve ANTES de confirmar. */
+    public string $envioMetodo = 'retiro';
+    public string $envioDireccion = '';
+    public string $envioCp = '';
+
     /** Aceptación del cartel de condiciones (obligatoria cuando las reservas están activas). */
     public bool $aceptaCondiciones = false;
 
@@ -29,6 +34,10 @@ class CarritoPedido extends Component
         $cliente = Auth::user();
         if (! ($cliente && $cliente->tieneCuentaCorriente())) {
             unset($metodos['cuenta_corriente']);
+        }
+        // Checkout online solo con el módulo prendido y credenciales cargadas.
+        if (! \App\Support\MercadoPago::habilitado()) {
+            unset($metodos['mercadopago']);
         }
 
         return $metodos;
@@ -77,6 +86,15 @@ class CarritoPedido extends Component
             $this->metodoPago = 'transferencia';
         }
 
+        // Envío: método habilitado y, si es entrega, dirección obligatoria.
+        if (! \App\Support\Envios::esValido($this->envioMetodo)) {
+            $this->envioMetodo = 'retiro';
+        }
+        if (\App\Support\Envios::requiereDireccion($this->envioMetodo) && trim($this->envioDireccion) === '') {
+            $this->addError('envioDireccion', 'Contanos a qué dirección enviamos tu pedido.');
+            return;
+        }
+
         // Con reservas activas, exigir la aceptación de las condiciones antes de enviar.
         if (\App\Support\Reservas::activo() && ! $this->aceptaCondiciones) {
             $this->addError('aceptaCondiciones', 'Para enviar tu pedido, primero leé y aceptá las condiciones.');
@@ -84,7 +102,11 @@ class CarritoPedido extends Component
         }
 
         try {
-            $pedido = Pedidos::confirmar($cliente, $this->metodoPago, $this->nota, $this->aceptaCondiciones);
+            $pedido = Pedidos::confirmar($cliente, $this->metodoPago, $this->nota, $this->aceptaCondiciones, [
+                'metodo'    => $this->envioMetodo,
+                'direccion' => $this->envioDireccion,
+                'cp'        => $this->envioCp,
+            ]);
         } catch (\App\Exceptions\StockInsuficiente $e) {
             // Otro cliente reservó algún artículo entre que armó el carrito y lo envió.
             session()->flash('pedido_stock', $e->agotados);
@@ -98,6 +120,16 @@ class CarritoPedido extends Component
 
         $this->dispatch('carrito-actualizado');
         session()->flash('pedido_confirmado', $pedido->numero);
+
+        // Pago online: crear la preferencia y mandarlo DERECHO a Mercado Pago.
+        // Si MP falla, el pedido ya existe: se reintenta desde Mis pedidos.
+        if ($pedido->metodo_pago === 'mercadopago' && \App\Support\MercadoPago::habilitado()) {
+            $initPoint = \App\Support\MercadoPago::crearPreferencia($pedido);
+            if ($initPoint) {
+                return $this->redirect($initPoint);   // externo, sin wire:navigate
+            }
+            session()->flash('mp_error', 'No pudimos iniciar el pago online. Podés pagarlo desde Mis pedidos.');
+        }
 
         return $this->redirect(route('mis-pedidos'), navigate: true);
     }
@@ -153,11 +185,18 @@ class CarritoPedido extends Component
             }
         }
 
+        // Costo de envío EN VIVO según método elegido y subtotal (regla B2C: sin sorpresas).
+        $resumen = Carrito::resumen();
+        $envioCosto = \App\Support\Envios::costo($this->envioMetodo, (int) $resumen['subtotal'], (bool) $resumen['envio_gratis']);
+
         return view('livewire.carrito-pedido', [
             'lineas'  => $lineas,
             'agotadosCarrito' => $agotadosCarrito,
             'total'   => Carrito::total(),
-            'resumen' => Carrito::resumen(),
+            'resumen' => $resumen,
+            'envioMetodos' => \App\Support\Envios::metodos(),
+            'envioCosto'   => $envioCosto,
+            'totalConEnvio' => (int) $resumen['total'] + $envioCosto,
             'saldoPendiente' => Auth::check() ? \App\Support\CuentaCorriente::saldo(Auth::user()->cod_client) : 0,
             'monedaSaldo' => Auth::check() ? \App\Support\CuentaCorriente::moneda(Auth::user()->cod_client) : 'ARS',
             'reservasActivas' => \App\Support\Reservas::activo(),

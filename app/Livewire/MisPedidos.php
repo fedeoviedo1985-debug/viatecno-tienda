@@ -156,6 +156,26 @@ class MisPedidos extends Component
         $this->cerrarPago();
     }
 
+    /** Paga (o reintenta pagar) un pedido con Mercado Pago: redirige al Checkout Pro. */
+    public function pagarMp(int $pedidoId)
+    {
+        /** @var Cliente $cliente */
+        $cliente = Auth::user();
+        $pedido = Pedido::where('cliente_id', $cliente->id)->find($pedidoId);
+
+        if (! $pedido || $pedido->pagado() || $pedido->cancelado() || ! \App\Support\MercadoPago::habilitado()) {
+            return;
+        }
+
+        $initPoint = \App\Support\MercadoPago::crearPreferencia($pedido);
+        if (! $initPoint) {
+            session()->flash('aviso_pago', 'No pudimos iniciar el pago online en este momento. Probá de nuevo en unos minutos.');
+            return;
+        }
+
+        return $this->redirect($initPoint);   // externo, sin wire:navigate
+    }
+
     /** Recarga el carrito con las líneas de un pedido anterior (recompra rápida). */
     public function volverAPedir(int $pedidoId)
     {

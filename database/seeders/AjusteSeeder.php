@@ -30,6 +30,7 @@ class AjusteSeeder extends Seeder
         ['mercadopago_public_key', 'text', 'pagos', 'Mercado Pago · Public Key', '', 'Mercado Pago → Tu negocio → Credenciales.'],
         ['mercadopago_access_token', 'secret', 'pagos', 'Mercado Pago · Access Token', '', 'Credencial PRIVADA. No la compartas.'],
         ['mercadopago_produccion', 'bool', 'pagos', 'Mercado Pago en producción', '0', 'Apagado = modo prueba (sandbox).'],
+        ['mercadopago_webhook_secret', 'secret', 'pagos', 'Mercado Pago · Secret del webhook', '', 'Panel MP → Webhooks → Clave secreta. Sin esto NO se aceptan notificaciones de pago.'],
 
         // --- Facturación electrónica (Arca / AFIP) — definir con el contador ---
         ['modulo_arca', 'bool', 'fiscal', 'Facturación electrónica (Arca/AFIP)', '0', 'Prendela cuando esté todo configurado con el contador.'],
@@ -42,10 +43,17 @@ class AjusteSeeder extends Seeder
 
         // --- Envíos ---
         ['envio_domicilio_activo', 'bool', 'envios', 'Envío a domicilio', '1', 'Con costo según zona / código postal.'],
+        ['envio_domicilio_costo', 'text', 'envios', 'Costo del envío a domicilio ($)', '', 'Costo fijo v1 (zonas por CP más adelante). Vacío = $0.'],
         ['envio_retiro_activo', 'bool', 'envios', 'Retiro en local', '1', 'El cliente retira en el local.'],
         ['envio_gratis_activo', 'bool', 'envios', 'Envío gratis desde un monto', '0', 'Activá y completá el monto de abajo.'],
         ['envio_gratis_monto', 'text', 'envios', 'Monto para envío gratis ($)', '', 'Desde este total de compra el envío es gratis.'],
         ['envio_cadeteria_activo', 'bool', 'envios', 'Cadetería propia (zona limitada)', '0', 'Entrega con cadete en zona acotada.'],
+        ['envio_cadeteria_costo', 'text', 'envios', 'Costo de la cadetería ($)', '', 'Vacío = $0.'],
+
+        // --- Legal retail (B2C) — BORRADORES a validar con abogado antes de publicar ---
+        ['legal_terminos', 'textarea', 'legal', 'Términos y condiciones', "BORRADOR — validar con abogado antes de publicar.\n\nCondiciones de venta de VIA MI FLOR NATAL SRL (\"Via Tecno\").\n\n1. Los precios están expresados en pesos argentinos e incluyen IVA.\n2. Los pedidos son solicitudes sujetas a confirmación de stock.\n3. Derecho de revocación: podés arrepentirte de la compra dentro de los 10 días corridos de recibida (Ley 24.240 art. 34; Res. 424/2020), usando el Botón de Arrepentimiento del sitio, sin costo alguno.\n4. Garantía legal: los productos nuevos tienen garantía legal de 6 meses (Ley 24.240 art. 11), sin perjuicio de la garantía del fabricante cuando sea mayor.\n5. Los productos publicados como réplicas o alternativos se identifican como tales.\n6. Defensa del Consumidor: para reclamos, dirigirse a la autoridad de aplicación local o a la Ventanilla Única Federal de Defensa del Consumidor.", 'Se muestra en /terminos. Validar con abogado.'],
+        ['legal_privacidad', 'textarea', 'legal', 'Política de privacidad', "BORRADOR — validar con abogado antes de publicar.\n\nVIA MI FLOR NATAL SRL trata los datos personales conforme a la Ley 25.326 de Protección de Datos Personales.\n\n1. Los datos que cargás al registrarte (nombre, email, teléfono, dirección) se usan solo para gestionar tus pedidos y comunicaciones de la tienda.\n2. No vendemos ni cedemos tus datos a terceros, salvo los necesarios para procesar el pago (Mercado Pago) y el envío.\n3. Podés pedir el acceso, la rectificación o la supresión de tus datos escribiendo al email de contacto del pie de página.\n4. La AGENCIA DE ACCESO A LA INFORMACIÓN PÚBLICA, en su carácter de Órgano de Control de la Ley 25.326, tiene la atribución de atender las denuncias y reclamos que interpongan quienes resulten afectados en sus derechos.", 'Se muestra en /privacidad. Validar con abogado.'],
+        ['legal_datafiscal_url', 'text', 'legal', 'Data Fiscal (link del QR de ARCA/AFIP)', '', 'URL del formulario 960/D que te da ARCA. Con esto aparece el logo Data Fiscal en el pie.'],
 
         // --- Redes sociales ---
         ['redes_instagram', 'text', 'redes', 'Instagram (link)', 'https://instagram.com/via.tecno', null],

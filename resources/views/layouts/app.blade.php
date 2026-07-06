@@ -171,6 +171,21 @@
                 </ul>
             </div>
         </div>
+        {{-- Franja LEGAL retail (Res. 424/2020: arrepentimiento con acceso fácil y visible) --}}
+        <div class="border-t border-marca-800">
+            <div class="mx-auto max-w-7xl px-4 py-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 text-xs">
+                    <a href="{{ route('arrepentimiento') }}" class="font-bold text-lima-300 hover:text-lima-200 transition">↩️ Botón de arrepentimiento</a>
+                    <a href="{{ route('terminos') }}" class="text-marca-300 hover:text-white transition">Términos y condiciones</a>
+                    <a href="{{ route('privacidad') }}" class="text-marca-300 hover:text-white transition">Política de privacidad</a>
+                </div>
+                @if ($dataFiscal = \App\Support\Ajustes::get('legal_datafiscal_url'))
+                    <a href="{{ $dataFiscal }}" target="_blank" rel="noopener" class="shrink-0" aria-label="Data Fiscal">
+                        <img src="http://www.afip.gob.ar/images/f960/DATAWEB.jpg" alt="Data Fiscal" class="h-14 w-auto rounded">
+                    </a>
+                @endif
+            </div>
+        </div>
         <div class="border-t border-marca-800">
             <div class="mx-auto max-w-7xl px-4 py-5 text-xs text-marca-300 flex flex-col sm:flex-row items-center justify-between gap-2">
                 <span>© {{ date('Y') }} Via Tecno — {{ \App\Support\Ajustes::get('empresa_razon_social', 'VIA MI FLOR NATAL SRL') }}@if (\App\Support\Ajustes::get('empresa_cuit')) · CUIT {{ \App\Support\Ajustes::get('empresa_cuit') }}@endif</span>
