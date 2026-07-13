@@ -13,20 +13,22 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        // Detrás de un túnel/proxy (cloudflared, nginx) que termina HTTPS y reenvía a
-        // localhost: confiar en los headers X-Forwarded-* para detectar bien el esquema
-        // (https) y armar URLs/cookies correctas. Seguro acá porque /__debug-login está
-        // blindado aparte (no depende de la IP confiable).
-        $middleware->trustProxies(at: '*');
+        // nginx termina HTTPS y reenvía por fastcgi desde el MISMO host: confiar solo
+        // en el proxy local (127.0.0.1/::1), no en cualquiera. La detección de HTTPS no
+        // depende de esto (viene del fastcgi param HTTPS de nginx), así que pinearlo es
+        // seguro y evita que se puedan falsear los headers X-Forwarded-* desde afuera.
+        $middleware->trustProxies(at: ['127.0.0.1', '::1']);
 
         // Fuerza el cambio de la clave inicial (CUIT) y corta el acceso de cuentas
-        // bloqueadas/desactivadas en CADA request (no solo al loguear).
+        // bloqueadas/desactivadas en CADA request (no solo al loguear). CabecerasSeguridad
+        // agrega los headers de protección del navegador (HSTS, anti-clickjacking, etc.).
         $middleware->web(append: [
             \App\Http\Middleware\AsegurarClienteActivo::class,
             \App\Http\Middleware\AsegurarStaffActivo::class,
             \App\Http\Middleware\AsegurarClaveCambiada::class,
             \App\Http\Middleware\AsegurarClaveStaff::class,
             \App\Http\Middleware\HtmlSinCache::class,
+            \App\Http\Middleware\CabecerasSeguridad::class,
         ]);
 
         // Invitados: el panel interno manda a su propio login; el resto, al de clientes.
