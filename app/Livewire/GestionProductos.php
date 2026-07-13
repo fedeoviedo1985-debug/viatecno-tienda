@@ -31,7 +31,7 @@ class GestionProductos extends Component
     public string $eNombre = '';
 
     #[Validate('required|numeric|min:0')]
-    public $ePrecioUsd = 0;
+    public $ePrecioPesos = 0;
 
     #[Validate('nullable|numeric|min:0')]
     public $eCostoUsd = '';
@@ -100,7 +100,7 @@ class GestionProductos extends Component
         $p = Producto::findOrFail($id);
         $this->editandoId = $p->id;
         $this->eNombre = $p->nombre_comercial ?? $p->nombreComercial();
-        $this->ePrecioUsd = (float) $p->precio_usd;
+        $this->ePrecioPesos = (int) round($p->precioPesos());
         $this->eCostoUsd = $p->costo_usd !== null ? (float) $p->costo_usd : '';
         $this->foto = null;
         $this->resetErrorBag();
@@ -108,7 +108,7 @@ class GestionProductos extends Component
 
     public function cerrar(): void
     {
-        $this->reset(['editandoId', 'eNombre', 'ePrecioUsd', 'eCostoUsd', 'foto']);
+        $this->reset(['editandoId', 'eNombre', 'ePrecioPesos', 'eCostoUsd', 'foto']);
         $this->resetErrorBag();
     }
 
@@ -124,7 +124,7 @@ class GestionProductos extends Component
         // Precio y costo: solo si la cuenta puede ver/editar precios (un vendedor con
         // puede_productos gestiona catálogo/fotos pero NO toca precios ni costos).
         if (\Illuminate\Support\Facades\Auth::guard('staff')->user()?->can('ver-precios')) {
-            $datos['precio_usd'] = $this->ePrecioUsd;
+            $datos['precio_pesos'] = $this->ePrecioPesos;   // Via Tecno: precio final en pesos (IVA incl.)
             $datos['precio_fijado'] = true;   // web maestro: el precio editado a mano no lo pisa el sync
             $datos['costo_usd'] = $this->eCostoUsd !== '' ? $this->eCostoUsd : null;
         }

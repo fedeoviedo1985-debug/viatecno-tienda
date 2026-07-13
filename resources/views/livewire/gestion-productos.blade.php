@@ -26,7 +26,7 @@
                     <th class="text-left font-semibold px-3 py-2">Foto</th>
                     <th class="text-left font-semibold px-3 py-2">Código</th>
                     <th class="text-left font-semibold px-3 py-2">Producto</th>
-                    @can('ver-precios')<th class="text-right font-semibold px-3 py-2">USD</th>@endcan
+                    @can('ver-precios')<th class="text-right font-semibold px-3 py-2">Precio</th>@endcan
                     <th class="text-center font-semibold px-3 py-2">Stock</th>
                     <th class="text-center font-semibold px-3 py-2">Publicado</th>
                     <th class="text-center font-semibold px-3 py-2">Destacado</th>
@@ -52,7 +52,7 @@
                             <p class="font-semibold text-tinta">{{ $p->nombreComercial() }}</p>
                             <p class="text-[11px] text-gray-400">{{ $p->color ? $p->colorLabel() : '' }} · {{ $p->rubro }}</p>
                         </td>
-                        @can('ver-precios')<td class="px-3 py-2 text-right font-semibold">{{ number_format((float) $p->precio_usd, 2, ',', '.') }}</td>@endcan
+                        @can('ver-precios')<td class="px-3 py-2 text-right font-semibold whitespace-nowrap">${{ number_format($p->precioPesos(), 0, ',', '.') }}</td>@endcan
                         <td class="px-3 py-2 text-center">
                             <select @change="$wire.cambiarDisponibilidad({{ $p->id }}, $event.target.value)"
                                 title="{{ $p->disp_fijada ? 'Fijado a mano' : 'Según el último catálogo' }}"
@@ -116,10 +116,10 @@
                     </div>
                     @can('ver-precios')
                     <div>
-                        <label class="block text-sm font-semibold text-tinta mb-1">Precio (USD)</label>
-                        <input type="number" step="0.01" min="0" wire:model="ePrecioUsd" class="w-full rounded-xl border-2 border-gray-200 px-3 py-2.5 text-sm outline-none focus:border-marca-400">
-                        <p class="mt-1 text-[11px] text-gray-400">El precio en pesos se calcula solo (USD × dólar BNA).</p>
-                        @error('ePrecioUsd') <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror
+                        <label class="block text-sm font-semibold text-tinta mb-1">Precio ($ final, con IVA)</label>
+                        <input type="number" step="1" min="0" wire:model="ePrecioPesos" class="w-full rounded-xl border-2 border-gray-200 px-3 py-2.5 text-sm outline-none focus:border-marca-400">
+                        <p class="mt-1 text-[11px] text-gray-400">Precio de venta en pesos. Si lo editás acá, queda fijo y no lo pisa la próxima actualización del Tango.</p>
+                        @error('ePrecioPesos') <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror
                     </div>
                     <div>
                         <label class="block text-sm font-semibold text-tinta mb-1">Costo (USD) <span class="font-normal text-gray-400">— para rentabilidad</span></label>

@@ -63,14 +63,15 @@ class GestionProductosTest extends TestCase
         Livewire::test(GestionProductos::class)
             ->call('editar', $p->id)
             ->set('eNombre', 'Funda Premium A06')
-            ->set('ePrecioUsd', 3.5)
+            ->set('ePrecioPesos', 12500)   // Via Tecno: precio final en pesos
             ->call('guardar')
             ->assertHasNoErrors();
 
         $p->refresh();
         $this->assertSame('Funda Premium A06', $p->nombre_comercial);
         $this->assertSame('Funda Premium A06', $p->nombreComercial());
-        $this->assertSame('3.5000', (string) $p->precio_usd);
+        $this->assertSame(12500, (int) round($p->precioPesos()));
+        $this->assertTrue($p->precio_fijado);   // editado a mano → el sync no lo pisa
     }
 
     public function test_subir_foto_genera_webp(): void
