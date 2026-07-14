@@ -57,8 +57,10 @@ $datasets = [ordered]@{
 }
 
 # export-*.ps1 a correr antes de pushear.
-$exports = @("export-clientes-tango.ps1", "export-productos.ps1", "export-ventas-tango.ps1", "export-cc-tango.ps1", "export-costos-tango.ps1")
-if (-not $Liviano) { $exports += "export-venta-lineas-tango.ps1" }
+# Via Tecno: por ahora SOLO productos (precios/stock/catálogo). Los demás export
+# (clientes/ventas/cc/costos/venta_lineas) siguen apuntando al Tango de Tecnocel;
+# se re-habilitan acá cuando se adapten a las bases de Via Tecno.
+$exports = @("export-productos.ps1")
 
 function Gzip-File($src, $dst) {
   $in  = [System.IO.File]::OpenRead($src)
