@@ -46,14 +46,13 @@ function Log($msg) {
   Add-Content -Path $log -Value $linea -Encoding utf8
 }
 
-# dataset -> archivo. (mismo mapa que el controller en la web)
+# dataset -> archivo. Via Tecno: SOLO productos. AISLAMIENTO DE EMPRESAS: el push
+# recorre EXACTAMENTE esta lista, así que aunque en database/seeders/data/ queden
+# archivos viejos de otros datasets (clientes/ventas/etc., que hoy son del Tango de
+# Tecnocel), este agente NUNCA los empuja al VPS de Via Tecno. Se agregan acá recién
+# cuando su export esté adaptado a las bases de Via Tecno.
 $datasets = [ordered]@{
-  "clientes"     = "clientes.json"
   "productos"    = "productos.json"
-  "ventas"       = "ventas.json"
-  "cc"           = "cc_movimientos.json"
-  "costos"       = "costos.json"
-  "venta_lineas" = "venta_lineas.ndjson"
 }
 
 # export-*.ps1 a correr antes de pushear.
