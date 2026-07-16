@@ -118,10 +118,29 @@ class MercadoPago
             return false;
         }
 
-        $dataId = (string) $request->query('data_id', $request->input('data.id', ''));
+        // MP manda el id del recurso como query param `data.id` (PHP lo recibe como
+        // `data_id`); en notificaciones legacy (merchant_order) puede venir como `id`.
+        $dataId = (string) ($request->query('data_id')
+            ?? $request->query('id')
+            ?? $request->input('data.id', ''));
         // MP exige el data.id en minúsculas si es alfanumérico.
         $manifest = 'id:' . mb_strtolower($dataId) . ';request-id:' . (string) $request->header('x-request-id', '') . ';ts:' . $ts[1] . ';';
 
-        return hash_equals(hash_hmac('sha256', $manifest, $secret), $v1[1]);
+        $calculada = hash_hmac('sha256', $manifest, $secret);
+        $ok = hash_equals($calculada, $v1[1]);
+
+        if (! $ok) {
+            // Diagnóstico (sin exponer el secret): permite ver por qué no coincide.
+            \Illuminate\Support\Facades\Log::warning('MP firma no coincide', [
+                'data_id'    => $dataId,
+                'query_keys' => array_keys($request->query()),
+                'manifest'   => $manifest,
+                'calculada'  => $calculada,
+                'recibida'   => $v1[1],
+                'secret_len' => strlen($secret),
+            ]);
+        }
+
+        return $ok;
     }
 }
