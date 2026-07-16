@@ -179,12 +179,30 @@ class MercadoPago
             }
         }
 
-        // Diagnóstico NO sensible (nunca el HMAC ni el manifest: sería un oráculo).
+        // Diagnóstico NO sensible: probamos manifests candidatos y logueamos SOLO la
+        // etiqueta del que coincidiría (nunca el HMAC ni el manifest → no es oráculo:
+        // saber "coincide el candidato C" no permite forjar nada sin el secret). Sirve
+        // para descubrir cómo firma MP el IPN viejo (id/topic) y fijarlo con seguridad.
+        $candidatos = [
+            'A_id_lower'     => 'id:' . mb_strtolower($dataId) . ';request-id:' . $reqId . ';ts:' . $tsRaw . ';',
+            'B_id_raw'       => 'id:' . $dataId . ';request-id:' . $reqId . ';ts:' . $tsRaw . ';',
+            'C_sin_id'       => 'request-id:' . $reqId . ';ts:' . $tsRaw . ';',
+            'D_sin_reqid'    => 'id:' . mb_strtolower($dataId) . ';ts:' . $tsRaw . ';',
+            'E_topic_id'     => 'topic:' . $request->query('topic') . ';id:' . $dataId . ';request-id:' . $reqId . ';ts:' . $tsRaw . ';',
+        ];
+        $coincide = 'ninguno';
+        foreach ($candidatos as $lbl => $m) {
+            if (hash_equals(hash_hmac('sha256', $m, $secret), $v1[1])) {
+                $coincide = $lbl;
+                break;
+            }
+        }
         \Illuminate\Support\Facades\Log::warning('MP firma no coincide', [
-            'data_id_presente' => $dataId !== '',
-            'query_keys'       => array_keys($request->query()),
-            'ts'               => $tsRaw,
-            'tiene_request_id' => $reqId !== '',
+            'candidato_ok' => $coincide,
+            'query_keys'   => array_keys($request->query()),
+            'topic'        => (string) $request->query('topic'),
+            'type'         => (string) $request->query('type'),
+            'tiene_reqid'  => $reqId !== '',
         ]);
 
         return false;
