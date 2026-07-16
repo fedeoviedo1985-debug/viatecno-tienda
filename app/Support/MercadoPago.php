@@ -83,7 +83,10 @@ class MercadoPago
                         'failure' => route('pedido.mp.retorno', ['pedido' => $pedido->id, 'resultado' => 'failure']),
                     ],
                     'auto_return'      => 'approved',
-                    'notification_url' => route('webhooks.mercadopago'),
+                    // NO seteamos notification_url: al hacerlo, MP manda el IPN viejo
+                    // (?topic=payment&id=X) cuya x-signature NO valida con el manifest
+                    // estándar. Sin notification_url, MP usa el Webhook del panel
+                    // (?type=payment&data.id=X), que sí trae firma validable.
                     'statement_descriptor' => 'VIA TECNO',
                     'payer' => $payer,
                 ]);
