@@ -126,18 +126,17 @@ class MercadoPago
         // MP exige el data.id en minúsculas si es alfanumérico.
         $manifest = 'id:' . mb_strtolower($dataId) . ';request-id:' . (string) $request->header('x-request-id', '') . ';ts:' . $ts[1] . ';';
 
-        $calculada = hash_hmac('sha256', $manifest, $secret);
-        $ok = hash_equals($calculada, $v1[1]);
+        $ok = hash_equals(hash_hmac('sha256', $manifest, $secret), $v1[1]);
 
         if (! $ok) {
-            // Diagnóstico (sin exponer el secret): permite ver por qué no coincide.
+            // Diagnóstico NO sensible: solo si el manifest se armó bien (data.id presente,
+            // qué params llegaron). NUNCA loguear el HMAC calculado/recibido ni el manifest
+            // completo: sería un oráculo para forjar firmas válidas.
             \Illuminate\Support\Facades\Log::warning('MP firma no coincide', [
-                'data_id'    => $dataId,
-                'query_keys' => array_keys($request->query()),
-                'manifest'   => $manifest,
-                'calculada'  => $calculada,
-                'recibida'   => $v1[1],
-                'secret_len' => strlen($secret),
+                'data_id_presente' => $dataId !== '',
+                'query_keys'       => array_keys($request->query()),
+                'ts'               => $ts[1],
+                'tiene_request_id' => $request->hasHeader('x-request-id'),
             ]);
         }
 
