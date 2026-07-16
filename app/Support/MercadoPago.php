@@ -142,20 +142,36 @@ class MercadoPago
         }
 
         // MP manda el id del recurso como `data.id` (PHP lo recibe como `data_id`)
-        // en el webhook nuevo, o como `id` en el IPN (topic/id). Además NO es
-        // consistente en cómo arma el manifest según el formato, así que probamos
-        // las variantes conocidas: con cualquier coincidencia la firma es auténtica
-        // (todas requieren el secret → no se debilita la seguridad; es fail-closed).
+        // en el webhook nuevo, o como `id` en el IPN (topic/id), y no es consistente
+        // en si lo pasa en minúscula. Probamos ambas variantes: cualquier
+        // coincidencia = firma auténtica (requiere el secret → fail-closed).
         $dataId = (string) ($request->query('data_id')
             ?? $request->query('id')
             ?? $request->input('data.id', ''));
         $reqId = (string) $request->header('x-request-id', '');
-        $ts = $ts[1];
+        $tsRaw = $ts[1];
 
+        // Un id vacío nunca puede validar: la firma tiene que atar un recurso concreto.
+        if ($dataId === '') {
+            return false;
+        }
+
+        // Anti-replay: la firma no puede ser vieja. MP firma cada entrega (incluidos
+        // los reintentos) con un ts fresco, así que una ventana amplia no rechaza
+        // reintentos legítimos pero acota el replay de una firma capturada.
+        $tsSeg = (int) $tsRaw;
+        if ($tsSeg > 1_000_000_000_000) {
+            $tsSeg = intdiv($tsSeg, 1000);   // MP a veces manda milisegundos
+        }
+        if ($tsSeg <= 0 || abs(time() - $tsSeg) > 900) {
+            \Illuminate\Support\Facades\Log::warning('MP firma: ts fuera de ventana (posible replay o reloj)', ['edad_seg' => $tsSeg > 0 ? time() - $tsSeg : null]);
+            return false;
+        }
+
+        // NO incluimos una variante sin id: aceptaría firmas que no atan el pago.
         $manifests = [
-            'id:' . mb_strtolower($dataId) . ';request-id:' . $reqId . ';ts:' . $ts . ';',
-            'id:' . $dataId . ';request-id:' . $reqId . ';ts:' . $ts . ';',
-            'request-id:' . $reqId . ';ts:' . $ts . ';',
+            'id:' . mb_strtolower($dataId) . ';request-id:' . $reqId . ';ts:' . $tsRaw . ';',
+            'id:' . $dataId . ';request-id:' . $reqId . ';ts:' . $tsRaw . ';',
         ];
         foreach ($manifests as $m) {
             if (hash_equals(hash_hmac('sha256', $m, $secret), $v1[1])) {
@@ -163,12 +179,11 @@ class MercadoPago
             }
         }
 
-        // Diagnóstico NO sensible (nunca el HMAC ni el manifest: sería un oráculo
-        // para forjar firmas). Sirve para ver qué params llegan si ninguna pega.
+        // Diagnóstico NO sensible (nunca el HMAC ni el manifest: sería un oráculo).
         \Illuminate\Support\Facades\Log::warning('MP firma no coincide', [
             'data_id_presente' => $dataId !== '',
             'query_keys'       => array_keys($request->query()),
-            'ts'               => $ts,
+            'ts'               => $tsRaw,
             'tiene_request_id' => $reqId !== '',
         ]);
 
