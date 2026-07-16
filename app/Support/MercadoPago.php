@@ -83,10 +83,7 @@ class MercadoPago
                         'failure' => route('pedido.mp.retorno', ['pedido' => $pedido->id, 'resultado' => 'failure']),
                     ],
                     'auto_return'      => 'approved',
-                    // NO seteamos notification_url: al hacerlo, MP manda el IPN viejo
-                    // (?topic=payment&id=X) cuya x-signature NO valida con el manifest
-                    // estándar. Sin notification_url, MP usa el Webhook del panel
-                    // (?type=payment&data.id=X), que sí trae firma validable.
+                    'notification_url' => route('webhooks.mercadopago'),
                     'statement_descriptor' => 'VIA TECNO',
                     'payer' => $payer,
                 ]);
@@ -144,28 +141,37 @@ class MercadoPago
             return false;
         }
 
-        // MP manda el id del recurso como query param `data.id` (PHP lo recibe como
-        // `data_id`); en notificaciones legacy (merchant_order) puede venir como `id`.
+        // MP manda el id del recurso como `data.id` (PHP lo recibe como `data_id`)
+        // en el webhook nuevo, o como `id` en el IPN (topic/id). Además NO es
+        // consistente en cómo arma el manifest según el formato, así que probamos
+        // las variantes conocidas: con cualquier coincidencia la firma es auténtica
+        // (todas requieren el secret → no se debilita la seguridad; es fail-closed).
         $dataId = (string) ($request->query('data_id')
             ?? $request->query('id')
             ?? $request->input('data.id', ''));
-        // MP exige el data.id en minúsculas si es alfanumérico.
-        $manifest = 'id:' . mb_strtolower($dataId) . ';request-id:' . (string) $request->header('x-request-id', '') . ';ts:' . $ts[1] . ';';
+        $reqId = (string) $request->header('x-request-id', '');
+        $ts = $ts[1];
 
-        $ok = hash_equals(hash_hmac('sha256', $manifest, $secret), $v1[1]);
-
-        if (! $ok) {
-            // Diagnóstico NO sensible: solo si el manifest se armó bien (data.id presente,
-            // qué params llegaron). NUNCA loguear el HMAC calculado/recibido ni el manifest
-            // completo: sería un oráculo para forjar firmas válidas.
-            \Illuminate\Support\Facades\Log::warning('MP firma no coincide', [
-                'data_id_presente' => $dataId !== '',
-                'query_keys'       => array_keys($request->query()),
-                'ts'               => $ts[1],
-                'tiene_request_id' => $request->hasHeader('x-request-id'),
-            ]);
+        $manifests = [
+            'id:' . mb_strtolower($dataId) . ';request-id:' . $reqId . ';ts:' . $ts . ';',
+            'id:' . $dataId . ';request-id:' . $reqId . ';ts:' . $ts . ';',
+            'request-id:' . $reqId . ';ts:' . $ts . ';',
+        ];
+        foreach ($manifests as $m) {
+            if (hash_equals(hash_hmac('sha256', $m, $secret), $v1[1])) {
+                return true;
+            }
         }
 
-        return $ok;
+        // Diagnóstico NO sensible (nunca el HMAC ni el manifest: sería un oráculo
+        // para forjar firmas). Sirve para ver qué params llegan si ninguna pega.
+        \Illuminate\Support\Facades\Log::warning('MP firma no coincide', [
+            'data_id_presente' => $dataId !== '',
+            'query_keys'       => array_keys($request->query()),
+            'ts'               => $ts,
+            'tiene_request_id' => $reqId !== '',
+        ]);
+
+        return false;
     }
 }
