@@ -42,6 +42,28 @@ class MercadoPago
             return $pedido->mp_init_point;
         }
 
+        // Datos del comprador → MP los pre-carga en el checkout. Reduce fricción
+        // (el cliente no re-tipea todo) y evita el botón de pagar deshabilitado
+        // por datos obligatorios faltantes.
+        $payer = [];
+        if ($cliente = $pedido->cliente) {
+            $nombre = trim((string) $cliente->razon_social);
+            if ($nombre !== '') {
+                $partes = preg_split('/\s+/', $nombre, 2);
+                $payer['name'] = $partes[0];
+                if (isset($partes[1]) && $partes[1] !== '') {
+                    $payer['surname'] = $partes[1];
+                }
+            }
+            if (($email = trim((string) $cliente->email)) !== '') {
+                $payer['email'] = $email;
+            }
+            $cuit = preg_replace('/\D/', '', (string) $cliente->cuit);
+            if (strlen($cuit) === 11) {
+                $payer['identification'] = ['type' => 'CUIT', 'number' => $cuit];
+            }
+        }
+
         try {
             $r = Http::withToken((string) Ajustes::get('mercadopago_access_token', ''))
                 ->withHeaders(['X-Idempotency-Key' => 'pedido-' . $pedido->numero])
@@ -63,6 +85,7 @@ class MercadoPago
                     'auto_return'      => 'approved',
                     'notification_url' => route('webhooks.mercadopago'),
                     'statement_descriptor' => 'VIA TECNO',
+                    'payer' => $payer,
                 ]);
         } catch (\Throwable $e) {
             Log::warning('MP crearPreferencia: excepción', ['pedido' => $pedido->numero, 'error' => $e->getMessage()]);
