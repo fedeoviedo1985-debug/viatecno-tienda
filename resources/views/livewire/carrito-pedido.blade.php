@@ -59,6 +59,13 @@
                         <p class="text-sm font-semibold text-tinta leading-tight line-clamp-2">{{ $p->nombreCompleto() }}</p>
                         <p class="text-[11px] text-gray-400">Cód. {{ $p->codigo }}</p>
                         <p class="text-sm font-bold text-marca-700 mt-0.5">${{ number_format($p->precioPesos(), 0, ',', '.') }} <span class="font-normal text-gray-400 text-xs">c/u</span></p>
+                        {{-- Avisos del carrito guardado: informan sin tocar nada (lo decide el cliente) --}}
+                        @if ($l['sin_stock'])
+                            <p class="mt-1 inline-flex items-center gap-1 text-[11px] font-semibold text-amber-700 bg-amber-50 rounded-full px-2 py-0.5">⚠ Ya no está disponible</p>
+                        @endif
+                        @if ($l['precio_cambiado'])
+                            <p class="mt-1 text-[11px] font-semibold text-amber-700">Cambió el precio de lista <span class="text-gray-400 font-normal line-through">${{ number_format($l['precio_anterior'], 0, ',', '.') }}</span></p>
+                        @endif
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
                         <button wire:click="decrementar('{{ $p->codigo }}')" class="h-8 w-8 grid place-items-center rounded-full border-2 border-gray-200 text-tinta hover:border-marca-400 transition text-lg leading-none">−</button>

@@ -245,6 +245,24 @@ class Producto extends Model
         return $q;
     }
 
+    /** Versión a nivel instancia del scope publicable: ¿este artículo se puede comprar
+     *  ahora mismo? Lo usa el carrito persistente para avisar si un renglón guardado dejó
+     *  de estar disponible mientras esperaba. */
+    public function estaPublicable(): bool
+    {
+        if (! $this->activo || $this->disponibilidad !== 'disponible') {
+            return false;
+        }
+        if ($this->precio_usd <= 0 && $this->precio_pesos <= 0) {
+            return false;
+        }
+        if (\App\Support\Reservas::activo() && ! $this->web_only && $this->disponible() <= 0) {
+            return false;
+        }
+
+        return true;
+    }
+
     /** Unidades realmente ofrecibles = stock real (Tango) − reservado por pedidos en vuelo. */
     public function disponible(): int
     {

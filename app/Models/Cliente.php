@@ -16,7 +16,7 @@ class Cliente extends Authenticatable
         'cod_client', 'razon_social', 'localidad', 'cuit', 'nro_lista', 'cod_vended', 'cod_vended_fijado',
         'email', 'telefono', 'password', 'debe_cambiar_clave',
         'autorizado_web', 'habilitado', 'es_retail', 'ultimo_ingreso_at',
-        'cc_habilitada', 'cc_dias_max',
+        'cc_habilitada', 'cc_dias_max', 'carrito_cupon',
     ];
 
     protected $hidden = ['password', 'remember_token', 'cuit'];
@@ -40,6 +40,12 @@ class Cliente extends Authenticatable
     public function tieneCuentaCorriente(): bool
     {
         return (bool) $this->cc_habilitada;
+    }
+
+    /** Renglones del carrito PERSISTENTE del cliente (sobreviven a la sesión). */
+    public function carritoItems(): \Illuminate\Database\Eloquent\Relations\HasMany
+    {
+        return $this->hasMany(CarritoItem::class);
     }
 
     // Normaliza un codigo de cliente tipeado a 5 digitos con ceros a la izquierda.
