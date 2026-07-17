@@ -49,22 +49,29 @@ class GestionContenidoTest extends TestCase
         $this->get('/')->assertSee('nuevo@tecnocel.com.ar')->assertSee('San Martín 1000, MDP');
     }
 
-    public function test_toggle_oculta_el_anuncio_de_la_barra(): void
+    public function test_toggle_muestra_y_oculta_el_popup(): void
     {
         $this->actingAs($this->dev(), 'staff');
 
-        // Con el anuncio activo, se ve el texto.
+        // Apagado por defecto (popup_activo = '0'): su título no está en la home.
         Ajustes::olvidar();
-        $this->get('/')->assertSee('Distribuidor mayorista de accesorios · Mar del Plata');
+        $this->get('/')->assertDontSee('¡Envío bonificado!');
 
-        // Apagar el anuncio (checkbox desmarcado → '' / falsy) lo oculta.
+        // Activarlo lo muestra en la home.
         Livewire::test(GestionContenido::class)
-            ->set('valores.barra_activa', false)
+            ->set('valores.popup_activo', true)
             ->call('guardar');
-
         Ajustes::olvidar();
-        $this->assertFalse(Ajustes::bool('barra_activa'));
-        $this->get('/')->assertDontSee('Distribuidor mayorista de accesorios · Mar del Plata');
+        $this->assertTrue(Ajustes::bool('popup_activo'));
+        $this->get('/')->assertSee('¡Envío bonificado!');
+
+        // Apagarlo lo vuelve a ocultar.
+        Livewire::test(GestionContenido::class)
+            ->set('valores.popup_activo', false)
+            ->call('guardar');
+        Ajustes::olvidar();
+        $this->assertFalse(Ajustes::bool('popup_activo'));
+        $this->get('/')->assertDontSee('¡Envío bonificado!');
     }
 
     public function test_modulos_apagados_por_defecto(): void
@@ -77,7 +84,7 @@ class GestionContenidoTest extends TestCase
     {
         // Activa por defecto: el texto institucional aparece en la home.
         Ajustes::olvidar();
-        $this->get('/')->assertSee('Sobre nosotros')->assertSee('distribuidores mayoristas', false);
+        $this->get('/')->assertSee('Sobre nosotros')->assertSee('vendemos tecnología y accesorios', false);
 
         // El Dev la edita y se refleja.
         $this->actingAs($this->dev(), 'staff');
