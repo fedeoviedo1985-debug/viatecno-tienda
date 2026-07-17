@@ -172,7 +172,7 @@ class CheckoutRetailTest extends TestCase
     /** Firma un webhook como lo hace MP (HMAC del manifest con el secret). */
     private function firmarWebhook(string $dataId, string $secret = 'secreto-webhook'): array
     {
-        $ts = '1700000000';
+        $ts = (string) time();   // reciente: MP firma cada entrega con ts fresco (anti-replay)
         $requestId = 'req-abc';
         $manifest = "id:{$dataId};request-id:{$requestId};ts:{$ts};";
         $v1 = hash_hmac('sha256', $manifest, $secret);
