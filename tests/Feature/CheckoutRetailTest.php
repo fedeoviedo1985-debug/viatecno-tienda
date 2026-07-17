@@ -188,17 +188,42 @@ class CheckoutRetailTest extends TestCase
         return Pedido::first();
     }
 
-    public function test_webhook_con_firma_invalida_es_rechazado(): void
+    public function test_webhook_ipn_viejo_marca_via_reconsulta_aunque_la_firma_no_valide(): void
     {
+        // MP entrega los pagos reales por su IPN viejo (?id=X&topic=payment), cuya
+        // x-signature NO valida. El webhook igual autentica re-consultando el pago a
+        // MP (fuente de verdad) y marca pagado. Es el corazón del arreglo.
         $this->habilitarMp();
         $pedido = $this->pedidoMp();
-        Http::fake();   // la API no debe ni consultarse
+        Http::fake([
+            'api.mercadopago.com/v1/payments/42' => Http::response([
+                'id' => 42, 'status' => 'approved', 'external_reference' => $pedido->numero,
+            ]),
+        ]);
 
-        $this->postJson(route('webhooks.mercadopago') . '?data_id=42', ['type' => 'payment', 'data' => ['id' => '42']],
-            ['x-signature' => 'ts=1,v1=' . str_repeat('0', 64), 'x-request-id' => 'req'])
-            ->assertStatus(403);
+        // Formato viejo, sin firma válida: igual debe marcar pagado.
+        $this->postJson(route('webhooks.mercadopago') . '?id=42&topic=payment', [])->assertOk();
 
-        Http::assertNothingSent();
+        $pedido->refresh();
+        $this->assertNotNull($pedido->pagado_at);
+        $this->assertSame('42', $pedido->mp_payment_id);
+        $this->assertSame('approved', $pedido->mp_status);
+    }
+
+    public function test_webhook_de_pago_ajeno_no_marca(): void
+    {
+        // La seguridad la da la RE-CONSULTA: un pago cuyo external_reference no es de un
+        // pedido nuestro NO marca nada, aunque el mensaje llegue sin firma.
+        $this->habilitarMp();
+        $pedido = $this->pedidoMp();
+        Http::fake([
+            'api.mercadopago.com/v1/payments/99' => Http::response([
+                'id' => 99, 'status' => 'approved', 'external_reference' => 'PEDIDO-AJENO',
+            ]),
+        ]);
+
+        $this->postJson(route('webhooks.mercadopago') . '?id=99&topic=payment', [])->assertOk();
+
         $this->assertNull($pedido->fresh()->pagado_at);
     }
 

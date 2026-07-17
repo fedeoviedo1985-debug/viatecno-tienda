@@ -127,7 +127,10 @@ class MercadoPago
     /**
      * Verifica la firma x-signature del webhook (HMAC-SHA256 del manifest
      * "id:{data.id};request-id:{x-request-id};ts:{ts};" con el secret del panel).
-     * Sin secret configurado NO se acepta nada (fail-closed).
+     * Solo valida el formato MODERNO (data.id/type); el IPN viejo (id/topic) que MP
+     * usa para los pagos reales de esta cuenta no valida acá. Por eso NO es la barrera
+     * de autenticidad del webhook: es auditoría (¿vino por el canal moderno?). La
+     * autenticidad real la da la re-consulta del pago (ver MercadoPagoWebhookController).
      */
     public static function firmaValida(Request $request): bool
     {
@@ -179,17 +182,12 @@ class MercadoPago
             }
         }
 
-        // Diagnóstico NO sensible (nunca el HMAC ni el manifest: sería un oráculo).
-        // Nota: el IPN viejo de MP (?id=X&topic=...) NO valida con el manifest
-        // estándar (comprobado empíricamente 16/07: ningún candidato coincide con el
-        // secret correcto). El formato moderno (?data.id=X&type=payment) SÍ valida.
-        \Illuminate\Support\Facades\Log::warning('MP firma no coincide', [
-            'data_id_presente' => $dataId !== '',
-            'query_keys'       => array_keys($request->query()),
-            'topic'            => (string) $request->query('topic'),
-            'tiene_request_id' => $reqId !== '',
-        ]);
-
+        // No coincide. Con el modelo "verificar por callback" del webhook esto NO es un
+        // error: el IPN viejo de MP (?id=X&topic=...) no valida con el manifest estándar
+        // (comprobado 16/07: ningún candidato coincide con el secret correcto), y el
+        // controlador igual autentica el evento re-consultando el pago a MP. El único
+        // formato que sí valida acá es el moderno (?data.id=X&type=payment). Sin log:
+        // el IPN llega en cada pago y llenaría el registro de ruido.
         return false;
     }
 }
