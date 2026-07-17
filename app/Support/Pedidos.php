@@ -65,6 +65,20 @@ class Pedidos
             return null;
         }
 
+        // Candado GLOBAL breve para serializar la ASIGNACIÓN del número correlativo
+        // entre clientes DISTINTOS: proximoNumero() usa max(id)+1, así que dos
+        // confirmaciones en el mismo instante tomarían el mismo número y el índice
+        // unique reventaría la 2ª con un 500 (el cliente perdería el pedido). El
+        // candado por-cliente de arriba NO cubre este caso. Con el tráfico del
+        // piloto la espera es imperceptible. (A gran escala: pasar a nº derivado del id.)
+        $lockNumero = Cache::lock('pedido-proximo-numero', 15);
+        try {
+            $lockNumero->block(10);
+        } catch (\Illuminate\Contracts\Cache\LockTimeoutException) {
+            $lock->release();
+            return null;
+        }
+
         try {
             $pedido = DB::transaction(function () use ($cliente, $lineas, $dolar, $resumen, $metodoPago, $nota, $reservasOn, $condVersion, $envioMetodo, $envioDireccion, $envioCp) {
                 // Reserva ATÓMICA del stock al ENVIAR (el lock de fila serializa a los clientes
@@ -165,6 +179,7 @@ class Pedidos
                 return $pedido;
             });
         } finally {
+            $lockNumero->release();
             $lock->release();
         }
 
