@@ -111,15 +111,19 @@
             <p class="text-sm font-semibold text-tinta mb-2.5">¿Cómo lo recibís?</p>
             <div class="space-y-2">
                 @foreach ($envioMetodos as $clave => $m)
-                    <label class="flex items-center justify-between gap-3 rounded-xl border-2 px-3.5 py-2.5 cursor-pointer transition {{ $envioMetodo === $clave ? 'border-marca-400 bg-marca-50' : 'border-gray-200 hover:border-gray-300' }}">
-                        <span class="flex items-center gap-2.5">
-                            <input type="radio" wire:model.live="envioMetodo" value="{{ $clave }}" class="text-marca-600 focus:ring-marca-400">
-                            <span class="text-sm font-medium text-tinta">{{ $m['label'] }}</span>
+                    @php($etq = \App\Support\Envios::etiquetaCosto($clave, (int) $resumen['subtotal'], (bool) $resumen['envio_gratis']))
+                    @php($aclara = \App\Support\Envios::aclaracion($clave))
+                    <label class="flex items-start justify-between gap-3 rounded-xl border-2 px-3.5 py-2.5 cursor-pointer transition {{ $envioMetodo === $clave ? 'border-marca-400 bg-marca-50' : 'border-gray-200 hover:border-gray-300' }}">
+                        <span class="flex items-start gap-2.5">
+                            <input type="radio" wire:model.live="envioMetodo" value="{{ $clave }}" class="mt-0.5 text-marca-600 focus:ring-marca-400">
+                            <span>
+                                <span class="block text-sm font-medium text-tinta">{{ $m['label'] }}</span>
+                                @if ($aclara)
+                                    <span class="block text-[11px] text-gray-500 mt-0.5 leading-snug">{{ $aclara }}</span>
+                                @endif
+                            </span>
                         </span>
-                        <span class="text-sm font-bold {{ \App\Support\Envios::costo($clave, (int) $resumen['subtotal'], (bool) $resumen['envio_gratis']) === 0 ? 'text-lima-600' : 'text-tinta' }}">
-                            @php($c = \App\Support\Envios::costo($clave, (int) $resumen['subtotal'], (bool) $resumen['envio_gratis']))
-                            {{ $c === 0 ? 'Gratis' : '$' . number_format($c, 0, ',', '.') }}
-                        </span>
+                        <span class="text-sm font-bold shrink-0 {{ $etq === 'Gratis' ? 'text-lima-600' : 'text-tinta' }}">{{ $etq }}</span>
                     </label>
                 @endforeach
             </div>

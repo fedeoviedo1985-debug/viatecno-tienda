@@ -103,6 +103,25 @@ class CheckoutRetailTest extends TestCase
         $this->assertSame(20000, $p->total);
     }
 
+    public function test_envio_al_interior_es_a_coordinar_sin_costo(): void
+    {
+        $this->ajuste('envio_interior_activo', '1');
+        $this->clienteConCarrito();
+
+        // El flete al interior no se cobra online (se coordina); pide dirección de destino.
+        Livewire::test(CarritoPedido::class)
+            ->set('envioMetodo', 'interior')
+            ->set('envioDireccion', 'San Luis 500, San Luis capital')
+            ->set('envioCp', '5700')
+            ->call('confirmar');
+
+        $p = Pedido::first();
+        $this->assertSame('interior', $p->envio_metodo);
+        $this->assertSame(0, $p->envio_costo);   // a coordinar: no suma al checkout
+        $this->assertSame(20000, $p->total);
+        $this->assertSame('A coordinar', \App\Support\Envios::etiquetaCosto('interior', 20000));
+    }
+
     public function test_retiro_en_local_no_suma_costo(): void
     {
         $this->ajuste('envio_domicilio_costo', '3500');
