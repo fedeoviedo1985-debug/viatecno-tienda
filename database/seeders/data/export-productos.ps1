@@ -76,15 +76,19 @@ function DerivarRubroYMarca($paths) {
     return @($rubro, $marca)
 }
 
+$excluidosWeb = @()   # lista negra de genericos a NO publicar (vacia; agregar codigos aca si hiciera falta)
+
 # Merge (dedupe por codigo; ultima fila gana)
 $porCod = [ordered]@{}
 foreach ($row in $arts.Rows) {
     $cod = ([string]$row["codigo"]).Trim().ToUpper()
     if (-not $cod) { continue }
+    if ($excluidosWeb -contains $cod) { continue }   # genericos excluidos de la web
     $id = [int]$row["id"]
 
     $st = 0.0; if ($stock.ContainsKey($id)) { $st = $stock[$id] }
-    $st = [int][math]::Floor([math]::Max($st, 0))   # negativos de Tango (genericos POS) = 0
+    $st = [long][math]::Floor([math]::Max($st, 0))   # negativos de Tango (genericos POS) = 0; [long] evita overflow
+    if ($st -gt 999999) { $st = 999999 }             # topes absurdos de genericos POS (ej. 9999934515) no rompen el export ni desbordan la BD
 
     $paths = @(); if ($clas.ContainsKey($id)) { $paths = $clas[$id] }
     $rm = DerivarRubroYMarca $paths

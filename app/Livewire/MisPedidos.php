@@ -195,7 +195,7 @@ class MisPedidos extends Component
         $omitidos = 0;
         foreach ($pedido->lineas as $l) {
             if ($publicables->has($l->codigo)) {
-                Carrito::establecer($l->codigo, $l->cantidad);
+                Carrito::establecer($l->codigo, $l->cantidad, $l->variante ?? '');
             } else {
                 $omitidos++;
             }

@@ -140,6 +140,7 @@ class Pedidos
                         // celeste de un bumper, el del azul) → Excel/Tango facturan bien, el
                         // pedido igual guarda color/descrip. del color real elegido.
                         'codigo'       => $p->codigoFactura(),
+                        'variante'     => $l['variante'] ?? '',
                         // Código del PRODUCTO real reservado (para liberar simétrico el hold).
                         // web_only no reservan → queda null y no se libera.
                         'codigo_stock' => ($reservasOn && ! $p->web_only) ? $p->codigo : null,

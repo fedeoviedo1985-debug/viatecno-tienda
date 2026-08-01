@@ -47,7 +47,7 @@
         <div class="mt-6 space-y-3">
             @foreach ($lineas as $l)
                 @php($p = $l['producto'])
-                <div wire:key="linea-{{ $p->id }}" class="flex items-center gap-3 sm:gap-4 rounded-2xl bg-white ring-1 ring-gray-100 p-3">
+                <div wire:key="linea-{{ $l['key'] }}" class="flex items-center gap-3 sm:gap-4 rounded-2xl bg-white ring-1 ring-gray-100 p-3">
                     <div class="h-16 w-16 shrink-0 grid place-items-center rounded-xl bg-gradient-to-br from-gray-50 to-gray-100 text-3xl overflow-hidden">
                         @if ($p->fotoUrl())
                             <img src="{{ $p->fotoUrl() }}" alt="" class="h-full w-full object-contain p-1 bg-white">
@@ -58,6 +58,7 @@
                     <div class="flex-1 min-w-0">
                         <p class="text-sm font-semibold text-tinta leading-tight line-clamp-2">{{ $p->nombreCompleto() }}</p>
                         <p class="text-[11px] text-gray-400">Cód. {{ $p->codigo }}</p>
+                        @if ($l['variante'] !== '')<p class="text-[11px] font-semibold text-marca-700 mt-0.5">Modelo: {{ $l['variante'] }}</p>@endif
                         <p class="text-sm font-bold text-marca-700 mt-0.5">${{ number_format($p->precioPesos(), 0, ',', '.') }} <span class="font-normal text-gray-400 text-xs">c/u</span></p>
                         {{-- Avisos del carrito guardado: informan sin tocar nada (lo decide el cliente) --}}
                         @if ($l['sin_stock'])
@@ -68,14 +69,14 @@
                         @endif
                     </div>
                     <div class="flex items-center gap-1.5 shrink-0">
-                        <button wire:click="decrementar('{{ $p->codigo }}')" class="h-8 w-8 grid place-items-center rounded-full border-2 border-gray-200 text-tinta hover:border-marca-400 transition text-lg leading-none">−</button>
+                        <button wire:click="decrementar('{{ $p->codigo }}', @js($l['variante']))" class="h-8 w-8 grid place-items-center rounded-full border-2 border-gray-200 text-tinta hover:border-marca-400 transition text-lg leading-none">−</button>
                         <span class="w-8 text-center font-bold text-tinta">{{ $l['cantidad'] }}</span>
-                        <button wire:click="incrementar('{{ $p->codigo }}')" class="h-8 w-8 grid place-items-center rounded-full border-2 border-gray-200 text-tinta hover:border-marca-400 transition text-lg leading-none">+</button>
+                        <button wire:click="incrementar('{{ $p->codigo }}', @js($l['variante']))" class="h-8 w-8 grid place-items-center rounded-full border-2 border-gray-200 text-tinta hover:border-marca-400 transition text-lg leading-none">+</button>
                     </div>
                     <div class="w-24 text-right shrink-0 hidden sm:block">
                         <p class="font-extrabold text-tinta">${{ number_format($l['subtotal'], 0, ',', '.') }}</p>
                     </div>
-                    <button wire:click="quitar('{{ $p->codigo }}')" class="shrink-0 text-gray-300 hover:text-red-600 transition" aria-label="Quitar">
+                    <button wire:click="quitar('{{ $p->codigo }}', @js($l['variante']))" class="shrink-0 text-gray-300 hover:text-red-600 transition" aria-label="Quitar">
                         <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m14.74 9-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 0 1-2.244 2.077H8.084a2.25 2.25 0 0 1-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 0 0-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 0 1 3.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 0 0-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 0 0-7.5 0"/></svg>
                     </button>
                 </div>

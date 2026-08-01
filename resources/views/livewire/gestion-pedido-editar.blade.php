@@ -75,6 +75,7 @@
                         <p class="text-sm font-semibold text-tinta">
                             {{ \Illuminate\Support\Str::title($l['descripcion']) }}
                             @if ($l['color']) <span class="text-gray-400">· {{ $l['color'] }}</span> @endif
+                            @if (!empty($l['variante'])) <span class="font-semibold text-marca-700">· {{ $l['variante'] }}</span> @endif
                         </p>
                         <p class="font-mono text-xs text-gray-400">{{ $l['codigo'] }} · ${{ number_format($l['precio'], 0, ',', '.') }} c/u</p>
                     </div>

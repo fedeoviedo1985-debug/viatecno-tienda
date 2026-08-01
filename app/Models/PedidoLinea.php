@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 class PedidoLinea extends Model
 {
     protected $fillable = [
-        'pedido_id', 'codigo', 'codigo_stock', 'descripcion', 'rubro', 'color',
+        'pedido_id', 'codigo', 'codigo_stock', 'descripcion', 'variante', 'rubro', 'color',
         'cantidad', 'cant_marcas', 'cant_tecnocel', 'precio_usd', 'precio_pesos', 'subtotal',
     ];
 

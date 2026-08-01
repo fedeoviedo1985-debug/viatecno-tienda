@@ -134,27 +134,27 @@ class CarritoPedido extends Component
         return $this->redirect(route('mis-pedidos'), navigate: true);
     }
 
-    public function incrementar(string $codigo): void
+    public function incrementar(string $codigo, string $variante = ''): void
     {
         // Revalida que el producto siga publicable (pudo despublicarse / quedar sin
         // stock desde que entró al carrito) — igual que ManejaCarrito::agregar.
         if (! \App\Models\Producto::publicable()->where('codigo', $codigo)->exists()) {
             return;
         }
-        Carrito::agregar($codigo, 1);
+        Carrito::agregar($codigo, 1, $variante);
         $this->dispatch('carrito-actualizado');
     }
 
-    public function decrementar(string $codigo): void
+    public function decrementar(string $codigo, string $variante = ''): void
     {
-        $actual = Carrito::items()[$codigo] ?? 0;
-        Carrito::establecer($codigo, $actual - 1);
+        $actual = Carrito::cantidad($codigo, $variante);
+        Carrito::establecer($codigo, $actual - 1, $variante);
         $this->dispatch('carrito-actualizado');
     }
 
-    public function quitar(string $codigo): void
+    public function quitar(string $codigo, string $variante = ''): void
     {
-        Carrito::quitar($codigo);
+        Carrito::quitar($codigo, $variante);
         $this->dispatch('carrito-actualizado');
     }
 

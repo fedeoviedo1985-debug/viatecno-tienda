@@ -4,7 +4,9 @@
 @php
     $rep = $vars->first();
 @endphp
-@if ($rep)
+@if ($rep && \App\Support\SelectorVidrio::activoPara($rep->codigo))
+    @include('livewire.partials.tarjeta-vidrio', ['rep' => $rep])
+@elseif ($rep)
     @php
         $data = $vars->map(fn ($v) => [
             'codigo'    => $v->codigo,

@@ -4,6 +4,7 @@ namespace App\Livewire\Concerns;
 
 use App\Models\Producto;
 use App\Support\Carrito;
+use App\Support\SelectorVidrio;
 
 // Agregar al carrito (1 clic o cantidades por color). Compartido por el catálogo
 // y los carruseles de la home, para no duplicar la lógica. Retail: el carrito es
@@ -48,5 +49,30 @@ trait ManejaCarrito
             $this->dispatch('carrito-actualizado');
             $this->dispatch('agregado');
         }
+    }
+
+    /**
+     * Agregar un producto con SELECTOR de modelo (vidrio genérico código 1). El modelo
+     * (variante) es OBLIGATORIO y se valida SIEMPRE contra la lista permitida en el
+     * servidor (no confiar en el front). El código sigue siendo el genérico; la variante
+     * viaja con la línea y termina como nota en el pedido.
+     */
+    public function agregarModelo(string $codigo, string $variante, int $cantidad = 1)
+    {
+        if ($codigo !== SelectorVidrio::codigo()) {
+            return;   // solo el producto configurado como selector
+        }
+        if (! Producto::publicable()->where('codigo', $codigo)->exists()) {
+            return;
+        }
+        $variante = SelectorVidrio::validar($variante);
+        if ($variante === null) {
+            return;   // modelo obligatorio y validado
+        }
+
+        Carrito::agregar($codigo, max(1, min(99, $cantidad)), $variante);
+        \App\Support\Tracking::registrar('agregar', $codigo);
+        $this->dispatch('carrito-actualizado');
+        $this->dispatch('agregado');
     }
 }

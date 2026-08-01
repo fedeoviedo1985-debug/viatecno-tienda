@@ -77,6 +77,7 @@ class GestionPedidoEditar extends Component
         $this->lineas = $this->pedido->lineas()->orderBy('id')->get()->map(fn ($l) => [
             'id'          => $l->id,
             'codigo'      => $l->codigo,
+            'variante'    => $l->variante,
             'descripcion' => $l->descripcion,
             'color'       => $l->color,
             'cantidad'    => $l->cantidad,
@@ -155,6 +156,7 @@ class GestionPedidoEditar extends Component
         $this->lineas[] = [
             'id'          => null,
             'codigo'      => $p->codigo,
+            'variante'    => '',
             'descripcion' => $p->descripcion,
             'color'       => $p->color,
             'cantidad'    => 1,
@@ -226,6 +228,7 @@ class GestionPedidoEditar extends Component
 
                 $datos = [
                     'codigo'        => $l['codigo'],
+                    'variante'      => $l['variante'] ?? '',
                     'descripcion'   => $l['descripcion'],
                     'color'         => $l['color'],
                     'cantidad'      => $cant,

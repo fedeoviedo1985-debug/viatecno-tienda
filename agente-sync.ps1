@@ -77,8 +77,11 @@ if (-not $SkipExport) {
     $ruta = Join-Path $data $e
     if (Test-Path $ruta) {
       Log "Export: $e"
-      try { & powershell -ExecutionPolicy Bypass -File $ruta | Out-Null }
-      catch { Log "  ERROR en $e : $($_.Exception.Message)" }
+      & powershell -ExecutionPolicy Bypass -File $ruta | Out-Null
+      if ($LASTEXITCODE -ne 0) {
+        Log "  ERROR: $e fallo (exit=$LASTEXITCODE). Se ABORTA el sync para NO pushear datos viejos."
+        throw "Export $e fallo (exit=$LASTEXITCODE), sync abortado"
+      }
     }
   }
 }
