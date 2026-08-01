@@ -82,7 +82,8 @@ class ImportarProductos extends Component
                 ];
                 if ($precio !== null && $precio > 0) {
                     $datos['precio_usd'] = $precio;
-                    $datos['precio_fijado'] = true;   // web maestro: el re-sync de Tango no pisa el precio importado
+                    // NO se fija el precio: por defecto manda el sync de Tango. El admin puede
+                    // fijar un precio puntual desde el editor (checkbox "Precio fijo").
                 }
                 if (in_array($disp, self::DISPONIBILIDADES, true)) {
                     $datos['disponibilidad'] = $disp;

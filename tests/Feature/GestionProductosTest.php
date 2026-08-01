@@ -71,7 +71,30 @@ class GestionProductosTest extends TestCase
         $this->assertSame('Funda Premium A06', $p->nombre_comercial);
         $this->assertSame('Funda Premium A06', $p->nombreComercial());
         $this->assertSame(12500, (int) round($p->precioPesos()));
-        $this->assertTrue($p->precio_fijado);   // editado a mano → el sync no lo pisa
+        $this->assertFalse($p->precio_fijado);   // sin tildar "Precio fijo" NO queda fijo: manda el sync
+    }
+
+    public function test_precio_fijo_es_una_decision_deliberada(): void
+    {
+        $this->actingAs($this->dev(), 'staff');
+        $p = $this->producto(usd: 2.0);
+
+        // Tildar "Precio fijo": queda fijo (el sync no lo pisa).
+        Livewire::test(GestionProductos::class)
+            ->call('editar', $p->id)
+            ->set('ePrecioPesos', 9999)
+            ->set('ePrecioFijo', true)
+            ->call('guardar')
+            ->assertHasNoErrors();
+        $this->assertTrue($p->fresh()->precio_fijado);
+
+        // Destildar: se des-fija y vuelve a mandar el sync de Tango.
+        Livewire::test(GestionProductos::class)
+            ->call('editar', $p->id)
+            ->set('ePrecioFijo', false)
+            ->call('guardar')
+            ->assertHasNoErrors();
+        $this->assertFalse($p->fresh()->precio_fijado);
     }
 
     public function test_subir_foto_genera_webp(): void

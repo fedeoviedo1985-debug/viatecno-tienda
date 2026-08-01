@@ -118,8 +118,12 @@
                     <div>
                         <label class="block text-sm font-semibold text-tinta mb-1">Precio ($ final, con IVA)</label>
                         <input type="number" step="1" min="0" wire:model="ePrecioPesos" class="w-full rounded-xl border-2 border-gray-200 px-3 py-2.5 text-sm outline-none focus:border-marca-400">
-                        <p class="mt-1 text-[11px] text-gray-400">Precio de venta en pesos. Si lo editás acá, queda fijo y no lo pisa la próxima actualización del Tango.</p>
+                        <p class="mt-1 text-[11px] text-gray-400">Precio de venta en pesos. Por defecto se sincroniza con Tango; tildá "Precio fijo" abajo si querés fijarlo a mano.</p>
                         @error('ePrecioPesos') <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror
+                        <label class="mt-2 flex items-start gap-2 cursor-pointer">
+                            <input type="checkbox" wire:model="ePrecioFijo" class="mt-0.5 h-4 w-4 rounded border-gray-300 text-marca-600 focus:ring-marca-400">
+                            <span class="text-[12px] text-gray-600"><span class="font-semibold text-tinta">Precio fijo</span> — no dejar que el sync de Tango lo pise. Destildá para volver al precio de Tango.</span>
+                        </label>
                     </div>
                     <div>
                         <label class="block text-sm font-semibold text-tinta mb-1">Costo (USD) <span class="font-normal text-gray-400">— para rentabilidad</span></label>

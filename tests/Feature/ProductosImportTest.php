@@ -126,7 +126,7 @@ class ProductosImportTest extends TestCase
         $this->assertSame(0, Producto::where('codigo', 'X1')->count());
     }
 
-    public function test_importa_marca_precio_fijado_y_avisa_duplicados(): void
+    public function test_importa_precio_sin_fijar_y_avisa_duplicados(): void
     {
         $this->actingAs($this->ceo(true), 'staff');
         $csv = "Codigo,Descripcion,Rubro,Precio USD,Disponibilidad\n"
@@ -140,8 +140,9 @@ class ProductosImportTest extends TestCase
         $this->assertSame(1, Producto::where('codigo', 'DUP1')->count());
         $prod = Producto::where('codigo', 'DUP1')->first();
         $this->assertSame('CASE A', $prod->descripcion);
-        // El precio importado queda fijado (el re-sync de Tango no lo pisa).
-        $this->assertTrue((bool) $prod->precio_fijado);
+        // El precio se importa pero NO queda fijo: por defecto manda el sync de Tango.
+        $this->assertSame(2.0, (float) $prod->precio_usd);
+        $this->assertFalse((bool) $prod->precio_fijado);
         // Avisa del duplicado.
         $errores = (array) $comp->get('resultado.errores');
         $this->assertNotEmpty(array_filter($errores, fn ($e) => str_contains($e, 'duplicado')));

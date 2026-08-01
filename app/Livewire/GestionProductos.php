@@ -36,6 +36,9 @@ class GestionProductos extends Component
     #[Validate('nullable|numeric|min:0')]
     public $eCostoUsd = '';
 
+    /** Fijar el precio a mano: si esta en true, el sync de Tango NO lo pisa. */
+    public bool $ePrecioFijo = false;
+
     #[Validate('nullable|image|max:6144')]   // 6 MB, cualquier formato de imagen
     public $foto = null;
 
@@ -102,13 +105,14 @@ class GestionProductos extends Component
         $this->eNombre = $p->nombre_comercial ?? $p->nombreComercial();
         $this->ePrecioPesos = (int) round($p->precioPesos());
         $this->eCostoUsd = $p->costo_usd !== null ? (float) $p->costo_usd : '';
+        $this->ePrecioFijo = (bool) $p->precio_fijado;
         $this->foto = null;
         $this->resetErrorBag();
     }
 
     public function cerrar(): void
     {
-        $this->reset(['editandoId', 'eNombre', 'ePrecioPesos', 'eCostoUsd', 'foto']);
+        $this->reset(['editandoId', 'eNombre', 'ePrecioPesos', 'eCostoUsd', 'ePrecioFijo', 'foto']);
         $this->resetErrorBag();
     }
 
@@ -125,7 +129,7 @@ class GestionProductos extends Component
         // puede_productos gestiona catálogo/fotos pero NO toca precios ni costos).
         if (\Illuminate\Support\Facades\Auth::guard('staff')->user()?->can('ver-precios')) {
             $datos['precio_pesos'] = $this->ePrecioPesos;   // Via Tecno: precio final en pesos (IVA incl.)
-            $datos['precio_fijado'] = true;   // web maestro: el precio editado a mano no lo pisa el sync
+            $datos['precio_fijado'] = $this->ePrecioFijo;   // solo queda fijo si el admin lo tildo; si no, manda el sync
             $datos['costo_usd'] = $this->eCostoUsd !== '' ? $this->eCostoUsd : null;
         }
 
