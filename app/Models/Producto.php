@@ -17,7 +17,7 @@ class Producto extends Model
     protected $table = 'productos';
 
     protected $fillable = [
-        'codigo', 'codigo_facturacion', 'descripcion', 'nombre_comercial', 'descripcion_tecnica', 'spec_fuente', 'rubro', 'categoria', 'subcategoria', 'marca', 'grupo', 'color', 'foto',
+        'codigo', 'codigo_facturacion', 'descripcion', 'nombre_comercial', 'descripcion_tecnica', 'spec_fuente', 'specs_manual', 'rubro', 'categoria', 'subcategoria', 'marca', 'grupo', 'color', 'foto',
         'precio_usd', 'precio_pesos', 'precio_oferta_usd', 'precio_oferta_pesos', 'precio_fijado', 'costo_usd', 'stock', 'reservado', 'disponibilidad', 'disp_fijada', 'activo', 'web_only', 'destacado', 'nuevo', 'oferta', 'ingresado_at', 'orden',
     ];
 
@@ -59,6 +59,7 @@ class Producto extends Model
             'oferta'     => 'boolean',
             'disp_fijada' => 'boolean',
             'precio_fijado' => 'boolean',
+            'specs_manual' => 'boolean',
         ];
     }
 

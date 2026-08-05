@@ -177,6 +177,7 @@ Route::prefix('gestion')->group(function () {
             Route::get('/productos/plantilla', [\App\Http\Controllers\PlantillaProductosController::class, 'descargar'])->name('gestion.productos.plantilla');
             Route::view('/precios', 'gestion.precios')->middleware('can:ver-precios')->name('gestion.precios');
             Route::view('/fotos-color', 'gestion.fotos-color')->name('gestion.fotos-color');
+            Route::view('/fichas', 'gestion.fichas')->name('gestion.fichas');
         });
 
         // Solo Dev: resto de la edición del admin y gestión de personal.

@@ -9,11 +9,15 @@ use Illuminate\Database\Seeder;
 // verificada contra el modelo exacto). Se aplica por GRUPO: todas las variantes
 // de color comparten la ficha. Re-ejecutable: el JSON es la fuente de verdad
 // (corregí ahí y volvé a correr). El sync de Tango NUNCA toca estos campos.
+// Una ficha editada A MANO en /gestion/fichas (specs_manual) NO se pisa.
 class SpecsSeeder extends Seeder
 {
+    /** Ruta alternativa del JSON (tests). null = database/seeders/data/specs.json. */
+    public static ?string $ruta = null;
+
     public function run(): void
     {
-        $ruta = database_path('seeders/data/specs.json');
+        $ruta = self::$ruta ?? database_path('seeders/data/specs.json');
         if (! is_file($ruta)) {
             $this->command->error("No existe {$ruta}.");
             return;
@@ -27,6 +31,7 @@ class SpecsSeeder extends Seeder
 
         $aplicadas = 0;
         $sinGrupo = 0;
+        $protegidas = 0;
         foreach ($items as $it) {
             $grupo = trim($it['grupo'] ?? '');
             $specs = trim($it['specs'] ?? '');
@@ -34,7 +39,7 @@ class SpecsSeeder extends Seeder
                 continue;
             }
 
-            $n = Producto::where('grupo', $grupo)->update([
+            $n = Producto::where('grupo', $grupo)->where('specs_manual', false)->update([
                 'descripcion_tecnica' => $specs,
                 'spec_fuente'         => $it['fuente'] ?? null,
             ]);
@@ -42,14 +47,22 @@ class SpecsSeeder extends Seeder
             // El título investigado ("JBL Flip 6") mejora el nombre comercial heurístico,
             // pero NO pisa uno cargado a mano en el admin.
             if ($n > 0 && trim((string) ($it['titulo'] ?? '')) !== '') {
-                Producto::where('grupo', $grupo)
+                Producto::where('grupo', $grupo)->where('specs_manual', false)
                     ->where(fn ($q) => $q->whereNull('nombre_comercial')->orWhere('nombre_comercial', ''))
                     ->update(['nombre_comercial' => trim($it['titulo'])]);
             }
 
-            $n > 0 ? $aplicadas++ : $sinGrupo++;
+            if ($n > 0) {
+                $aplicadas++;
+            } elseif (Producto::where('grupo', $grupo)->where('specs_manual', true)->exists()) {
+                $protegidas++;   // ficha editada a mano: se respeta
+            } else {
+                $sinGrupo++;
+            }
         }
 
-        $this->command?->info("Fichas técnicas: {$aplicadas} grupos actualizados" . ($sinGrupo ? ", {$sinGrupo} sin match de grupo (revisar)" : '') . '.');
+        $this->command?->info("Fichas técnicas: {$aplicadas} grupos actualizados"
+            . ($protegidas ? ", {$protegidas} manuales respetadas" : '')
+            . ($sinGrupo ? ", {$sinGrupo} sin match de grupo (revisar)" : '') . '.');
     }
 }

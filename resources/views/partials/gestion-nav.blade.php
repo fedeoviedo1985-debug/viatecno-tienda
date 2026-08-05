@@ -65,6 +65,7 @@
         <a href="{{ route('gestion.precios') }}" class="{{ $base }} {{ $act('gestion.precios') }}">Precios</a>
     @endcan
     <a href="{{ route('gestion.fotos-color') }}" class="{{ $base }} {{ $act('gestion.fotos-color') }}">Fotos</a>
+    <a href="{{ route('gestion.fichas') }}" class="{{ $base }} {{ $act('gestion.fichas') }}">Fichas</a>
 @endcan
 @if ($staff?->esDev())
     <a href="{{ route('gestion.contenido') }}" class="{{ $base }} {{ $act('gestion.contenido') }}">Contenido</a>
