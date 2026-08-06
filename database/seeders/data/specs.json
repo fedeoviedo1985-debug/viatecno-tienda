@@ -2369,5 +2369,827 @@
     {
         "grupo": "AURICULARES/VINCHA/CELULAR/MP3/INALAMBRICO||AURICULARES TECNOCEL TNCA04 WIRELESS MSD",
         "found": false
+    },
+    {
+        "grupo": "TECLADOS/USB||TECLADO GENIUS USB KB-110X",
+        "found": true,
+        "titulo": "Genius KB-110X (USB)",
+        "specs": "• Tipo de producto: Teclado alámbrico de escritorio\n• Interfaz: USB\n• Distribución: estándar, 104/105/106 teclas\n• Teclas: perfil bajo, pulsación silenciosa, impresión láser\n• Resistente a derrames, con orificios de drenaje de líquidos\n• Patas plegables para ajustar la inclinación\n• Dimensiones: 456 x 162 x 25,5 mm\n• Peso: 540 g\n• Compatibilidad: Windows XP/Vista/7 o superior, puerto USB",
+        "fuente": "https://www.geniusnet.com/en/support/view/362"
+    },
+    {
+        "grupo": "TECLADOS/PS/2||TECLADO GENIUS KB-110X PS 2",
+        "found": true,
+        "titulo": "Genius KB-110X (PS/2)",
+        "specs": "• Tipo de producto: Teclado alámbrico de escritorio\n• Interfaz: PS/2\n• Distribución: estándar, 104/105/106 teclas\n• Teclas: perfil bajo, pulsación silenciosa, impresión láser\n• Resistente a derrames, con orificios de drenaje de líquidos\n• Patas plegables para ajustar la inclinación\n• Dimensiones: 456 x 162 x 25,5 mm\n• Peso: 540 g\n• Compatibilidad: Windows 2000/XP/Vista o superior, puerto PS/2",
+        "fuente": "https://www.geniusnet.com/en/support/view/362"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/PORTATILES||POWER BANK MULTILASER 20K MAH DOBLE USB 2A",
+        "found": true,
+        "titulo": "Multilaser Power Bank 20.000 mAh Polímero Concept (CB144)",
+        "specs": "• Tipo de producto: Cargador portátil (power bank)\n• Capacidad: 20.000 mAh\n• Batería: polímero de litio\n• Salidas: 2 puertos USB-A, 5V/2A\n• Entrada: micro USB, 5V/2A\n• Tiempo de recarga: aprox. 4 horas\n• Indicador: 4 LEDs de nivel de batería\n• Vida útil: más de 500 ciclos de carga\n• Dimensiones: 147 x 73 x 27,4 mm\n• Peso: 406 g\n• Incluye: cable USB-A a micro USB",
+        "fuente": "https://www.smartkits.com.br/power-bank-20000mah-polimero-concept-multilaser"
+    },
+    {
+        "grupo": "CONSOLAS||CONSOLA DE JUEGOS M15 PRO 20.000 JUEGOS 2 PLAY",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE USB TECNOCEL MICRO NEGRO SIMIL SAMSUNG",
+        "found": false
+    },
+    {
+        "grupo": "CONECTIVIDAD/STREAM TV||WATCH ONN. STREAM 4K GOOGLE TV",
+        "found": true,
+        "titulo": "onn. Google TV 4K Streaming Box (2023)",
+        "specs": "• Tipo de producto: Reproductor de streaming (TV box) con Google TV\n• Resolución máxima: 4K UHD (2160p) con HDR\n• Sistema operativo: Google TV (Android TV 12) con Chromecast integrado\n• Procesador: Amlogic S905Y4 quad-core Cortex-A35, GPU Mali-G31 MP2\n• Memoria RAM: 2 GB\n• Almacenamiento: 8 GB\n• Audio: Dolby Digital, Dolby Digital Plus, Dolby Atmos (vía DD+)\n• Conectividad: Wi-Fi doble banda 2,4/5 GHz, Bluetooth\n• Puertos: HDMI, micro-USB (alimentación)\n• Control remoto por voz con Google Assistant, botones de acceso directo e IR\n• Incluye: control remoto (2 pilas AAA), cable HDMI y adaptador de corriente",
+        "fuente": "https://www.androidpolice.com/onn-google-tv-4k-streaming-box-review/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR APPLE REPLICA AAA MU7U2LL A 20 WATT",
+        "found": false
+    },
+    {
+        "grupo": "CONSOLAS||CONSOLA PORTATIL X6 4000 JUEGOS 640*480",
+        "found": false
+    },
+    {
+        "grupo": "CONECTIVIDAD/STREAM TV||WATCH ONN. STREAM HD GOOGLE TV",
+        "found": true,
+        "titulo": "onn. Google TV Full HD Streaming Device (2023)",
+        "specs": "• Tipo de producto: Dispositivo de streaming (stick) con Google TV\n• Resolución máxima: Full HD 1080p, con soporte HDR10+\n• Sistema operativo: Google TV (Android TV 12) con Chromecast integrado\n• Procesador: Amlogic S805X2 quad-core ARM Cortex-A53 a 2 GHz, GPU Mali-G31 MP2\n• Memoria RAM: 1,5 GB DDR4\n• Almacenamiento: 8 GB eMMC\n• Formatos de video: H.264, H.265, VP9, AV1\n• Audio: Dolby Digital y DTS hasta 5.1 por HDMI\n• Conectividad: Wi-Fi 5 (802.11ac) doble banda 2,4/5 GHz, Bluetooth 5.0\n• Puertos: HDMI 2.0, micro-USB 2.0 OTG (alimentación/expansión)\n• Control remoto Bluetooth/IR con micrófono para Google Assistant\n• Dimensiones y peso: 100 x 30 x 15 mm, 50 g",
+        "fuente": "https://androidpctv.com/onn-full-hd-streaming-device-review/"
+    },
+    {
+        "grupo": "MEMORIAS||MEMORIA KINGSTON MICROSD 64GB C10 100MB S",
+        "found": true,
+        "titulo": "Kingston Canvas Select Plus microSD 64 GB (SDCS3/64GB)",
+        "specs": "• Tipo de producto: Tarjeta de memoria microSDXC\n• Capacidad: 64 GB\n• Clase de velocidad: Class 10, UHS-I, U1, V10\n• Velocidad de lectura: hasta 100 MB/s\n• Clase de rendimiento A1: optimizada para apps en Android\n• Incluye adaptador a SD de tamaño completo\n• Usos: smartphones, tablets, cámaras de acción y drones\n• Garantía: limitada de por vida",
+        "fuente": "https://us.amazon.com/Kingston-Canvas-Select-microSD-100MB-Class/dp/B0FD16QM6Y"
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE APPLE USB A LIGHTNING 2 MTS",
+        "found": true,
+        "titulo": "Apple Cable Lightning a USB (2 m) MD819ZM/A",
+        "specs": "• Tipo de producto: Cable de carga y sincronización original Apple\n• Conectores: USB-A a Lightning\n• Longitud: 2 m\n• Color: blanco\n• Estándar: USB 2.0\n• Compatibilidad: iPhone, iPad, iPod y AirPods con conector Lightning\n• Funciones: carga y transferencia de datos desde puerto USB o adaptador de corriente",
+        "fuente": "https://www.amazon.com/Apple-MD819AM-A-Lightning-Cable/dp/B014LFT8H0"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE SOFT||CASE SOFT REFORZADA LISA MOTO G60",
+        "found": false
+    },
+    {
+        "grupo": "GRIP PARA CELULARES||ANILLO RINGO LINEA POP CREAM",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE USB MOTOROLA TIPO C 1MT",
+        "found": true,
+        "titulo": "Motorola Cable USB-A a USB-C 1 m",
+        "specs": "• Tipo de producto: cable de carga y datos\n• Conectores: USB-A a USB-C (Type-C)\n• Largo: 1 m (3.3 ft)\n• Funciones: carga y transferencia de datos\n• Compatibilidad: dispositivos con puerto USB-C (Moto E, Moto G, Edge, Razr y otros)\n• Color: negro\n• Marca: Motorola (línea Essentials, EAN 6955226407307)",
+        "fuente": "https://www.personaldigital.com.au/products/motorola-usb-a-to-usb-c-type-c-data-charging-cable-for-moto-x4-e13-e6-e32-g04-g7-g75-g84-g53-g54-g55-plus-edge-40-edge-50-edge-60-razr-50-black"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES TWS F9S NEGRO C P. BANK Y SPEAKER",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES XIAOMI AIRDOTS 2S GAMING",
+        "found": true,
+        "titulo": "Xiaomi Redmi AirDots 2",
+        "specs": "• Tipo de producto: auriculares in-ear inalámbricos TWS (True Wireless Stereo)\n• Conectividad: Bluetooth 5.0 (chip Realtek RTL8763)\n• Driver: dinámico de 7,2 mm\n• Autonomía: hasta 4 h por carga (aprox. 12 h con el estuche de carga)\n• Batería: 40 mAh por auricular / estuche de 300 mAh\n• Carga del estuche: puerto micro-USB\n• Funciones: modo juego de baja latencia, reducción de ruido DSP en llamadas, botón multifunción (pausa, asistente de voz)\n• Peso: 4,1 g por auricular\n• EAN: 6934177719813",
+        "fuente": "https://www.giztop.com/redmi-airdots-2.html"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/INALAMBRICO||AURICULARES BLUETOOTH INBOOM",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES KODIAK BTK-SX2 BLUETOOTH",
+        "found": false
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR SEND+ 4.2A S02 TIPO C",
+        "found": true,
+        "titulo": "Send+ S02 Cargador Dual con cable USB-C",
+        "specs": "• Tipo de producto: cargador de pared dual con cable USB-C incluido\n• Puertos: 1 puerto USB-A + 1 puerto USB-C\n• Entrada: 110-220 V (50-60 Hz)\n• Salida: 5 V / 2,4 A por puerto\n• Función: carga simultánea de dos dispositivos\n• Cable incluido: cable de datos USB Tipo C\n• Colores: blanco y negro",
+        "fuente": "https://www.sendmas.com.ar/productos/cargador-turbo-potenciado-4-8a-tipo-c-new/"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 SAMS A04S",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE USB VOXFON 1.2 MTS BT01 IPHONE",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES MIPODS A6S PRO",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE ARMOR IPHONE 15",
+        "found": false
+    },
+    {
+        "grupo": "CONSUMIBLES/CARTUCHOS/ TINTAS||CARTUCHO GTC T206A P EPSON XP2101",
+        "found": true,
+        "titulo": "GTC T206 Cartucho compatible Epson 206 (XP-2101)",
+        "specs": "• Tipo de producto: cartucho de tinta alternativo (compatible) descartable\n• Reemplaza a: Epson 206 / T206\n• Impresoras compatibles: Epson Expression Home XP-2101 (también XP-2201)\n• Colores disponibles: negro, cyan, magenta y amarillo\n• Contenido de tinta: 11,6 ml (negro) / 6,6 ml (color)\n• Tipo de tinta: base agua (dye), apta para documentos e impresión convencional; no apta para sublimación\n• Instalación: se coloca igual que el cartucho original, sin errores de reconocimiento\n• Marca: GTC",
+        "fuente": "https://dvdistribuidora.com.ar/cartucho-gtc-alternativo-epson-modelo-t206/"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES HYPERX CLOUD PS4",
+        "found": true,
+        "titulo": "HyperX Cloud PS4 (HX-HSCLS-BL/AM)",
+        "specs": "• Tipo de producto: auriculares gaming de vincha con cable, licencia oficial PlayStation\n• Drivers: 53 mm\n• Respuesta en frecuencia: 15 Hz – 25 kHz\n• Impedancia: 41 Ω\n• Micrófono: electret condenser desmontable con cancelación de ruido\n• Conexión: cable con conector 3.5 mm (aprox. 1,3 m)\n• Almohadillas: espuma con memoria y cuero sintético premium\n• Estructura: marco de aluminio\n• Compatibilidad: PS4 / PS5 (control por mando vía 3.5 mm)\n• Color: azul/negro",
+        "fuente": "https://www.newegg.com/hyperx-playstation-licensed-gaming-headset-for-ps4-hx-hscls-bl-am-blue/p/2J5-00BJ-00001"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 A20S",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES TECNOCEL A9 TWS",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/INALAMBRICO||AURICULARES SKULLCANDY HESH 2 WIRELESS",
+        "found": true,
+        "titulo": "Skullcandy Hesh 2 Wireless",
+        "specs": "• Tipo de producto: auriculares over-ear inalámbricos Bluetooth\n• Drivers: 50 mm\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Impedancia: 32 Ω\n• Batería: recargable, hasta 15 horas de reproducción\n• Micrófono: incorporado, con controles para llamadas, volumen y pistas\n• Uso con cable: incluye cable auxiliar 3.5 mm para modo pasivo\n• Almohadillas: cuero sintético suave, vincha flexible con estructura metálica\n• Color: negro",
+        "fuente": "https://www.bhphotovideo.com/c/product/1085703-REG/skullcandy_s6hbgy_374_hesh_2_bluetooth_headphones.html"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES INPODS I13",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULAR BELKIN SOUNDFORM",
+        "found": true,
+        "titulo": "Belkin SOUNDFORM True Wireless (AUC001btWH)",
+        "specs": "• Tipo de producto: auriculares in-ear true wireless (TWS) Bluetooth\n• Batería: hasta 5 horas de reproducción por carga\n• Estuche de carga: hasta 19 horas adicionales (24 horas totales)\n• Resistencia: IPX5 contra sudor y salpicaduras\n• Controles: táctiles (volumen, pistas y llamadas)\n• Emparejamiento: Bluetooth en un paso con reconexión automática\n• Micrófono: incorporado para llamadas\n• Incluye: 3 tamaños de almohadillas de silicona\n• Garantía: 2 años\n• Color: blanco",
+        "fuente": "https://www.iqtrading.co.uk/products/belkin-soundform-true-wireless-earbuds-white-auc001btwh"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/INALAMBRICO||AURICULARES BEATS REPLICA BT 4.2",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE ARMOR IPH 11",
+        "found": false
+    },
+    {
+        "grupo": "DISCO/SOLIDO||DISCO SOLIDO M2 HIKSEMI 128GB",
+        "found": true,
+        "titulo": "Hiksemi Wave(N) 128 GB M.2 SATA",
+        "specs": "• Tipo de producto: disco sólido interno (SSD) M.2\n• Modelo: HS-SSD-WAVE(N) 128G\n• Capacidad: 128 GB\n• Interfaz: SATA III 6 Gb/s\n• Formato: M.2 2280\n• Velocidad de lectura secuencial: hasta 550 MB/s\n• Velocidad de escritura secuencial: hasta 440 MB/s\n• Memoria: 3D NAND\n• Durabilidad (TBW): 35 TB\n• MTBF: 1.500.000 horas\n• Consumo máximo: 2,5 W\n• Temperatura de operación: 0 °C a 70 °C — garantía 3 años",
+        "fuente": "https://www.excelbd.com/product/wave-n-ssd/"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/USB||AURICULARES HYPERX CLOUD STING CORE WIRELESS",
+        "found": true,
+        "titulo": "HyperX Cloud Stinger Core Wireless (PlayStation)",
+        "specs": "• Tipo de producto: auriculares gaming de vincha inalámbricos (dongle USB 2.4 GHz)\n• Drivers: 40 mm\n• Respuesta en frecuencia: 10 Hz – 21 kHz\n• Impedancia: 16 Ω\n• Batería: hasta 17 horas (litio-polímero, carga completa en 3 horas)\n• Alcance inalámbrico: hasta 12 m\n• Micrófono: electret condenser unidireccional con cancelación de ruido, silenciado al girar (swivel-to-mute)\n• Peso: 244 g\n• Compatibilidad: PS5, PS4 y PC\n• Color: blanco/azul",
+        "fuente": "https://row.hyperx.com/products/hyperx-cloud-stinger-core-wireless-ps"
+    },
+    {
+        "grupo": "BATERIAS/PORTATILES||POWER BANK USAMS 30000MAH NEGRO 65W C A C",
+        "found": true,
+        "titulo": "USAMS PB68 Power Bank 30000 mAh 65W (US-CD185)",
+        "specs": "• Tipo de producto: batería portátil (power bank) de carga rápida\n• Capacidad: 30.000 mAh (nominal 18.000 mAh / 111 Wh), litio-polímero\n• Salida USB-C: PD hasta 65 W (20V/3,25A máx.)\n• Entrada USB-C: hasta 45 W (recarga completa en aprox. 2,5 h)\n• Salida USB-A 1: hasta 22,5 W — Salida USB-A 2: hasta 18 W\n• Protocolos: PD 3.0, QC 3.0, SCP, FCP, AFC, PPS\n• Puertos: 3 salidas para cargar hasta 3 dispositivos a la vez\n• Incluye: cable USB-C a USB-C de 100 W\n• Dimensiones: 154 × 69,5 × 41,8 mm — Peso: aprox. 590 g\n• Color: negro",
+        "fuente": "https://monstelo.com/product-eng-121824-USAMS-Powerbank-PB68-30000mAh-65W-QC3-0-PD-Fast-Charge-kabel-USB-C-USB-C-100W-czarny-black-ATXLOGTCTG01-US-CD185.html"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES HYPERX CLOUD ALPHA S 7.1 SURROUND",
+        "found": true,
+        "titulo": "HyperX Cloud Alpha S",
+        "specs": "• Tipo de producto: auriculares gaming de vincha con sonido envolvente virtual 7.1\n• Drivers: dinámicos con sistema de doble cámara (dual chamber)\n• Respuesta en frecuencia: 10 Hz – 23 kHz\n• Impedancia: 65 Ω\n• Sonido: HyperX Virtual 7.1 Surround con mezclador de audio y chat incluido (USB)\n• Ajuste de graves: deslizadores de 3 niveles en cada auricular\n• Micrófono: electret condenser bidireccional con cancelación de ruido (-38 dBV)\n• Peso: 310 g\n• Almohadillas: espuma con memoria, en cuero sintético y tela (intercambiables)\n• Compatibilidad: PC, PS4 y PS5 — incluye bolso de viaje",
+        "fuente": "https://row.hyperx.com/products/hyperx-cloud-alpha-s"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE SOFT||CASE SOFT REFORZADA LISA SAM A03",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE ARMOR 15 PRO MAX",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/INALAMBRICO||AURICULARES SKULLCANDY RIFF 2 NEGRO S5PRW-P740",
+        "found": true,
+        "titulo": "Skullcandy Riff Wireless 2 (S5PRW-P740)",
+        "specs": "• Tipo de producto: Auriculares vincha (on-ear) inalámbricos Bluetooth\n• Conectividad: Bluetooth 5.2 con emparejamiento multipunto\n• Driver: 40 mm\n• Impedancia: 32 ohms\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Nivel de presión sonora: 94 ± 3 dB (THD < 3% a 1 kHz)\n• Batería: hasta 34 horas de reproducción\n• Carga rápida: 10 minutos de carga = 4 horas de uso\n• Micrófono integrado para llamadas y controles en el auricular\n• Diseño plegable, modo de baja latencia y EQ personalizable\n• Localización con tecnología Tile\n• Uso alternativo con cable auxiliar 3,5 mm (incluido)\n• Color: negro (True Black)",
+        "fuente": "https://www.skullcandy.com/products/riff-wireless-2-on-ear-headphones"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES TECNOCEL Y600 TWS",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 REDMI 9",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/PIN 3.5MM||AURICULARES SAMSUNG AKG C SILICONA",
+        "found": true,
+        "titulo": "Samsung Earphones Tuned by AKG (EO-IG955)",
+        "specs": "• Tipo de producto: Auriculares in-ear cableados con conector 3,5 mm\n• Sonido: sintonizado por AKG, balanceado y natural\n• Parlantes: sistema de 2 vías con drivers de 8 mm y 11 mm\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Cable: de tela antienredos, 1,2 m\n• Control remoto en línea: llamadas, volumen y reproducción\n• Micrófono integrado\n• Diseño: tipo canal (in-ear) híbrido con acabado metálico\n• Puntas de silicona intercambiables en varios tamaños\n• Compatibilidad: cualquier dispositivo con salida de audio 3,5 mm",
+        "fuente": "https://www.samsung.com/us/mobile/mobile-accessories/phones/samsung-earphones-tuned-by-akg--gray-eo-ig955bsegus/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/PORTATILES||POWER BANK PHILIPS 10.000 MAH 3 USB",
+        "found": true,
+        "titulo": "Philips DLP2710NB Power Bank 10.000 mAh",
+        "specs": "• Tipo de producto: Batería portátil (power bank)\n• Capacidad: 10.000 mAh\n• Batería: iones de litio\n• Salidas: 3 puertos USB-A (carga hasta 3 dispositivos a la vez)\n• Salida: 5 V / 2,1 A (con 3 dispositivos: puerto 1 a 2,1 A y los otros a 1 A)\n• Linterna LED integrada\n• Indicador LED de nivel de carga\n• Protección contra sobrecalentamiento, sobrevoltaje y sobrecorriente\n• Color: negro",
+        "fuente": "https://eboutique.ph/products/philips-10-000mah-3-usb-output-with-flashlight-power-bank-dlp2710nb-95"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES HYPERX CLOUD STINGER S 7.1",
+        "found": true,
+        "titulo": "HyperX Cloud Stinger S 7.1",
+        "specs": "• Tipo de producto: Auriculares gamer con cable, circumaurales (over-ear) cerrados\n• Drivers: direccionales de 50 mm\n• Respuesta en frecuencia: 18 Hz – 23 kHz\n• Impedancia: 32 ohms\n• Sonido envolvente virtual 7.1 mediante software HyperX NGENUITY (Windows)\n• Conexión: miniplug 3,5 mm (4 polos) + adaptador USB con placa de sonido dedicada incluida\n• Micrófono: con cancelación de ruido, silenciado al girarlo hacia arriba (certificado TeamSpeak y Discord)\n• Almohadillas: espuma con memoria HyperX y cuero sintético suave\n• Estructura: deslizadores de acero ajustables, copas giratorias 90°\n• Peso: 275 g",
+        "fuente": "https://xander51.medium.com/hyperx-launches-cloud-stinger-s-7-1-gaming-headset-c211e2f8880a"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 SAM S22 +",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||CABLE DISPLAY PORT A HDMI 1.5M",
+        "found": true,
+        "titulo": "Kolke KCC-2843 Cable DisplayPort a HDMI 1,5 m",
+        "specs": "• Tipo de producto: Cable adaptador de DisplayPort a HDMI\n• Longitud: 1,5 m\n• Resolución máxima: 4K (3840 × 2160) a 60 Hz\n• Soporta 2K hasta 144 Hz / 120 Hz / 60 Hz\n• Compatibilidad: DisplayPort 1.2 / 1.4 hacia HDMI 2.0 / 1.4\n• Audio: Dolby 7.1 HD, DTS-HD Master Audio y Dolby Atmos\n• Video: HDR10, BT.2020, Dolby Vision y ARC\n• Construcción: triple blindaje contra interferencias\n• Compatible con PC, notebooks, monitores, proyectores y consolas (Xbox, PlayStation, Nintendo Switch)",
+        "fuente": "https://www.kolke.net/productos/cable-displayport-a-hdmi-v2.0-4k-kcc-2843"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 SAMS A05S",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/CASE DISEÃ‘O/DISEÃ‘O||CASE DISEÃ‘O CL SAM A20 ANIMAL PRI",
+        "found": false
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/NOTEBOOKS/ PC/ CONSOLAS||CARGADOR HP 18.5V 3.5A TIP 7.4*5.0",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/INALAMBRICO||AURICULARES RAPTOR INFERNO PRO X 7.1 WIR",
+        "found": true,
+        "titulo": "Raptor Inferno Pro X 7.1 Wireless (blanco)",
+        "specs": "• Tipo de producto: Auriculares gamer inalámbricos over-ear con sonido virtual 7.1\n• Drivers: 50 mm, respuesta en frecuencia 20 Hz – 20 kHz\n• Conectividad: inalámbrica 2.4 GHz con dongle USB, Bluetooth y modo cableado\n• Latencia: menor a 25 ms (2.4 GHz y Bluetooth); alcance de 10 m\n• Batería: 1000 mAh (3,7 V); autonomía aprox. 15 h con iluminación / 20 h sin iluminación\n• Carga: puerto USB-C, 2 a 3 h aprox.\n• Micrófono: 4,0 × 1,3 mm, sensibilidad -40 ± 3 dB\n• Sensibilidad de parlantes: 115 ± 3 dB; relación señal/ruido 103 dB\n• Peso: 270 g\n• Color: blanco",
+        "fuente": "https://www.raptor-gaming.com.ar/auricular-raptor-inferno-pro-x-7-1-wireless-c-dongle-negro-7176---det--0417300"
+    },
+    {
+        "grupo": "CAMARAS/DEPORTIVA||ACTION CAMERA 180Âº SOPORTE MAGNETICO",
+        "found": false
+    },
+    {
+        "grupo": "GRIP PARA CELULARES/CORREAS||CORREA ANCHA UNIVERSAL P CELU",
+        "found": false
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE FUJITA EMI 7 87BK",
+        "found": true,
+        "titulo": "Fujita Japan EMI 7 (negro)",
+        "specs": "• Tipo de producto: Parlante portátil Bluetooth\n• Modelo: Fujita Japan EMI 7, color negro\n• Conectividad: Bluetooth inalámbrico\n• Reproducción desde tarjeta microSD (TF)\n• Autonomía: hasta 2,5 h de reproducción\n• Tiempo de carga: aprox. 1,5 h vía USB\n• Peso: 124 g\n• Diseño: cilíndrico, compacto y liviano\n• Incluye: cable de carga USB de 29 cm",
+        "fuente": "https://starpoint.com.ar/productos/parlante-emi-7-fujita/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/PORTATILES||POWER BANK 10.000 MAH TECNOCEL FAST CHARGE",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE SOFT||CASE SOFT REFORZADA LISA XIANT 10PR",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE DISEÃ‘O TECNOCEL MOTO G9+ PALM CIELO",
+        "found": false
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO LOGITECH G515 TKL BLANCO MECANICO RGB",
+        "found": true,
+        "titulo": "Logitech G515 TKL (cableado, blanco)",
+        "specs": "• Tipo de producto: Teclado mecánico gamer TKL cableado de perfil bajo\n• Switches: GL Tactile de perfil bajo, lubricados de fábrica\n• Actuación: 1,3 mm; fuerza de actuación 45 g; recorrido total 3,2 mm\n• Keycaps: PBT double-shot\n• Iluminación: LIGHTSYNC RGB personalizable (Logitech G HUB)\n• Formato: tenkeyless (TKL), altura de 22 mm\n• Dimensiones: 368 × 150 × 22 mm; peso 840 g (sin cable)\n• Conexión: cable USB-A a USB-C de 1,8 m\n• Construcción con amortiguación de sonido\n• Color: blanco; número de parte 920-012869 (UPC 097855196170)",
+        "fuente": "https://logg.com.ar/ProductDetail/Logi-G515-TKL-Low-Profile-Gaming-Keyboard-White-Tactile-EN"
+    },
+    {
+        "grupo": "CONSOLAS||CONSOLA DE JUEGOS NOGA FG02 FAMILY GAMING",
+        "found": true,
+        "titulo": "Noga NG-FG02 Family Gaming",
+        "specs": "• Tipo de producto: Consola retro tipo family game de 8 bits\n• Juegos: clásicos precargados en memoria, listos para jugar\n• Incluye 2 gamepads para juego de a dos\n• Salida audio/video: cable RCA a miniplug 3,5 mm incluido\n• Alimentación: fuente de 220 V incluida\n• Diseño ultra slim compacto\n• Peso: 0,75 kg",
+        "fuente": "https://noganet.ar/productos/ng-fg02-consola-family-gaming-de-8-bits/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR ALTERNATIVO CG 4A USB Y TIPO C 20W",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE TT VOLOS GAMER 8200DPI",
+        "found": true,
+        "titulo": "Thermaltake Tt eSPORTS Volos",
+        "specs": "• Tipo de producto: Mouse gamer cableado orientado a MOBA/MMORPG\n• Sensor: láser Avago de hasta 8200 DPI\n• Botones: 14 programables (macros)\n• Switches: Omron con vida útil de hasta 5 millones de clics\n• Memoria interna: 4 MB para perfiles y macros a bordo\n• Iluminación: multizona con hasta 16,8 millones de colores\n• Sistema de pesas ajustables incluido (5 pesas)\n• Interruptor de bloqueo de funciones para evitar macros accidentales\n• Interfaz: USB cableado\n• Modelo: MO-VLS-WDLOBK-01",
+        "fuente": "https://thinkcomputers.org/tt-esports-volos-gaming-mouse-review/"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 SAMS S23FE",
+        "found": false
+    },
+    {
+        "grupo": "CONSOLAS||CONSOLA PORTATIL PROYECTO X 40000 JUEGOS",
+        "found": false
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE PORTATIL MUSE M-328KL NEGRO RGB 5W",
+        "found": true,
+        "titulo": "Muse M-328 KL",
+        "specs": "• Tipo de producto: parlante portátil Bluetooth con luces multicolor\n• Potencia de salida: 5 W\n• Conectividad: Bluetooth 5.0, alcance de aprox. 10 m\n• Entradas: auxiliar (AUX-in 3,5 mm) y puerto micro USB para carga\n• Batería: recargable de litio-polímero integrada\n• Función manos libres para llamadas\n• Emparejamiento estéreo (stereo pairing) con un segundo parlante\n• Iluminación: luces de ambiente multicolor tipo disco\n• Dimensiones: 7,5 x 9,5 x 4,9 cm\n• Peso: 230 g",
+        "fuente": "https://www.cdiscount.com/high-tech/enceintes-sans-fil-bluetooth/enceinte-muse-m-328-kl/f-10684-mus3700460206949.html"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/PIN 3.5MM||AURICULARES KZ EDX PRO",
+        "found": true,
+        "titulo": "KZ EDX Pro",
+        "specs": "• Tipo de producto: auriculares in-ear (IEM) con cable\n• Driver: dinámico de 10 mm con doble circuito magnético\n• Impedancia: 24 Ω\n• Sensibilidad: 112 dB\n• Respuesta en frecuencia: 10 Hz - 20 kHz\n• Conector: plug 3,5 mm\n• Cable: desmontable, plano de cobre libre de oxígeno (OFC), 125 ± 5 cm, conector 2 pines de 0,75 mm\n• Micrófono: variante con micrófono condensador para llamadas (según versión)\n• Color: Crystal (transparente)",
+        "fuente": "https://kz-audio.com/kz-edx-pro.html"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR WUW TIPO C 20W CARGA RAPIDA",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/CASE DISEÃ‘O/DISEÃ‘O||CASE DISEÃ‘O CL A30S GEOME COL",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/USB||AURICULARES HYPERX CLOUD STINGER CORE WIR 7.1",
+        "found": true,
+        "titulo": "HyperX Cloud Stinger Core Wireless + 7.1",
+        "specs": "• Tipo de producto: auriculares gamer inalámbricos con micrófono para PC\n• Driver: dinámico de 40 mm con imanes de neodimio\n• Respuesta en frecuencia: 20 Hz - 20 kHz\n• Impedancia: 16 Ω\n• Presión sonora: 99 dB SPL/mW a 1 kHz\n• Conexión: inalámbrica 2,4 GHz de baja latencia vía dongle USB, alcance hasta 20 m\n• Batería: hasta 17 horas de autonomía\n• Sonido envolvente virtual 7.1 mediante software HyperX NGENUITY\n• Micrófono: cancelación de ruido, se silencia al girarlo hacia arriba (swivel-to-mute)\n• Controles de audio integrados en el auricular\n• Peso: aprox. 244 g\n• Compatibilidad: PC (Windows)",
+        "fuente": "https://www.hp.com/gb-en/shop/product.aspx?id=4p4f0aa&sel=acc"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 XIA NT 9",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES INPODS 12",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES HYPERX CLOUD STINGER CORE",
+        "found": true,
+        "titulo": "HyperX Cloud Stinger Core (3,5 mm)",
+        "specs": "• Tipo de producto: auriculares gamer con cable y micrófono\n• Driver: dinámico de 40 mm con imanes de neodimio\n• Diseño: circumaural (over-ear), cerrado\n• Respuesta en frecuencia: 20 Hz - 20.000 Hz\n• Impedancia: 16 Ω\n• Presión sonora: 99 dB SPL/mW a 1 kHz\n• Conexión: plug 3,5 mm (4 polos)\n• Cable: 1,3 m con control en línea (volumen y silenciado de micrófono)\n• Micrófono: condensador electret con cancelación de ruido, 50 Hz - 18.000 Hz\n• Peso: 215 g\n• Compatibilidad: PC, PS4/PS5 y consolas con jack 3,5 mm estándar",
+        "fuente": "https://www.newegg.com/hyperx-hx-hscsc-bk/p/3EE-003J-00288"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/INALAMBRICO||AURICULARES A65 NEGRO 20HS BT V5.3 ESTUCHE",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/PIN 3.5MM||AURICULARES TECNOCEL ECO M2 MANOS LIBRES",
+        "found": false
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||SOPORTE UNIVERSAL SAMSUNG C CARGA INALAMBRICA",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE MIXTA 2 SAMS A35",
+        "found": false
+    },
+    {
+        "grupo": "ACCESORIOS VARIOS||PROYECTOR SMART FULL HD WIFI",
+        "found": false
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/PORTATILES||POWER BANK PHILIPS 10.000 MAH ENTRADA TIPO C",
+        "found": true,
+        "titulo": "Philips Power Bank DLP1810CW/00",
+        "specs": "• Tipo de producto: Batería portátil (power bank)\n• Capacidad: 10.000 mAh\n• Tipo de batería: Litio-polímero\n• Puerto USB-C: carga rápida 5 V / 3 A (sirve como entrada de carga)\n• Salidas: 2 puertos USB-A\n• Indicador: luz LED de nivel de batería\n• Color: blanco\n• Garantía del fabricante: 2 años",
+        "fuente": "https://www.usa.philips.com/c-p/DLP1810CW_00/usb-power-bank"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES ILUV BLUETOOTH BUBBLE GUM",
+        "found": true,
+        "titulo": "iLuv Bubble Gum Air (BBGUMAIRWH)",
+        "specs": "• Tipo de producto: Auriculares in-ear inalámbricos Bluetooth con control en línea\n• Bluetooth: v4.0\n• Alcance inalámbrico: hasta 9 m (30 pies)\n• Micrófono: integrado, para llamadas manos libres\n• Controles: remoto en línea para volumen, reproducción/pausa, cambio de pista y llamadas\n• Indicaciones de voz (voice prompt)\n• Acabado: recubrimiento de goma suave al tacto, diseño liviano\n• Color: blanco",
+        "fuente": "http://www.hldalis.com/index.php?crn=191&rn=14175&action=show_detail"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES LENOVO HT05 BLANCO BLUETOOTH TWS",
+        "found": true,
+        "titulo": "Lenovo HT05 TWS",
+        "specs": "• Tipo de producto: Auriculares in-ear TWS (True Wireless Stereo)\n• Bluetooth: v5.0, alcance de transmisión ~10 m\n• Driver: 10 mm; respuesta en frecuencia 20 Hz – 20 kHz; sensibilidad 108 dB\n• Batería de cada auricular: 40 mAh (3,7 V), autonomía ~4 h por carga\n• Estuche de carga: 250 mAh, permite hasta 3 recargas completas\n• Controles: táctiles multifunción (música, llamadas, volumen, asistente de voz)\n• Micrófono: integrado, con reducción inteligente de ruido\n• Resistencia al agua: IPX5\n• Emparejamiento automático al retirar los auriculares del estuche\n• Color: blanco",
+        "fuente": "https://www.manualslib.com/manual/3262659/Lenovo-Ht05.html"
+    },
+    {
+        "grupo": "BATERIAS/CELULAR/ALTERNATIVA||BATERIA TECNOCEL SAMSUNG J1 ACE J111 1800MAH",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE RAZER KRAIT ESSENTIAL 6400 DPI",
+        "found": true,
+        "titulo": "Razer Krait 2013 (Essential)",
+        "specs": "• Tipo de producto: Mouse gamer con cable\n• Sensor: óptico Razer Precision 4G de 6400 dpi\n• Velocidad de seguimiento: hasta 200 pulgadas por segundo / aceleración de 50 g\n• Tasa de sondeo: 1000 Hz Ultrapolling\n• Botones: 3 botones Hyperesponse programables\n• Formato: ambidiestro\n• Software: compatible con Razer Synapse\n• Cable: de goma, 2,1 m\n• Dimensiones: 117 x 59 x 36 mm\n• Peso aproximado: 80 g",
+        "fuente": "https://dl.razerzone.com/master-guides/Krait2013/Krait2013OMG-ENG.pdf"
+    },
+    {
+        "grupo": "TELEFONOS/DE LINEA/INALAMBRICO||TELEFONO INALAMBRICO ALCATEL E132 BASE DOBLE",
+        "found": true,
+        "titulo": "Alcatel E132 Duo",
+        "specs": "• Tipo de producto: Teléfono inalámbrico DECT, versión Duo (2 tubos: base + cargador adicional)\n• Pantalla: con iconos de estado y menú en varios idiomas\n• Agenda: 50 contactos\n• Identificador de llamadas (Caller ID, sujeto al servicio del operador)\n• Registro de llamadas: últimas 10 llamadas externas; rediscado de los últimos 5 números\n• Intercomunicador y transferencia de llamadas entre tubos\n• Funciones: memorias directas (teclas 1 y 2), bloqueo de teclado, silenciar micrófono, alarma y reloj\n• Localizador de tubos desde la base (paging)\n• Alimentación de cada tubo: 2 pilas AAA recargables (incluidas)",
+        "fuente": "https://apac.alcatel-business.com/sites/default/files/user_guides/Alcatel-phone-E132-E192LA-user-guide.pdf"
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO RAZER ANANSI RETROILUMINADO",
+        "found": true,
+        "titulo": "Razer Anansi",
+        "specs": "• Tipo de producto: Teclado gamer para MMO\n• Teclas para el pulgar: 7 teclas modificadoras\n• Teclas programables: más de 100 teclas Hyperesponse\n• Teclas adicionales: 5 teclas de juego dedicadas + teclas multimedia de acceso rápido\n• Retroiluminación: 16 millones de colores por tecla\n• Macros: grabación al vuelo (on-the-fly)\n• Funciones: cambio de perfil con un botón, modo gaming, matriz de teclas optimizada\n• Software: compatible con Razer Synapse\n• Dimensiones: 515 x 190 x 20 mm\n• Peso aproximado: 1020 g",
+        "fuente": "https://dl.razerzone.com/master-guides/Anansi/AnansiOMG-ENG.pdf"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/PIN 3.5MM||AURICULARES RAZER HAMMERHEAD V2 IN-EAR",
+        "found": true,
+        "titulo": "Razer Hammerhead V2",
+        "specs": "• Tipo de producto: Auriculares in-ear con cable (conector 3,5 mm)\n• Drivers: dinámicos de 10 mm con imán de neodimio\n• Respuesta en frecuencia: 20 Hz – 20.000 Hz\n• Impedancia: 32 ohmios\n• Sensibilidad: 102 dB\n• Potencia máxima de entrada: 5 mW\n• Cable: plano de 1,3 m con conector en L\n• Aislamiento pasivo de ruido\n• Peso: 18,4 g\n• Incluye: 3 pares de almohadillas (S, M, L)",
+        "fuente": "https://www.productindetail.com/ps/razer-hammerhead-v2"
+    },
+    {
+        "grupo": "ADAPTADORES/AUDIO Y VIDEO||CONVERSOR HDMI A VGA ACTIVO",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/PIN 3.5MM||AURICULARES PHILIPS SHE3850SG CROMZ",
+        "found": true,
+        "titulo": "Philips MyJam Chromz SHE3850SG",
+        "specs": "• Tipo de producto: Auriculares in-ear con cable (jack 3,5 mm)\n• Driver: 8,6 mm, diafragma PET, sistema acústico cerrado\n• Respuesta en frecuencia: 12 – 22.000 Hz\n• Sensibilidad: 107 dB\n• Impedancia: 28 ohm\n• Potencia máxima de entrada: 20 mW\n• Cable: 1,2 m con conector 3,5 mm cromado y refuerzo anti-tirones\n• Accesorios: 3 pares de almohadillas de goma (S, M, L)\n• Color: gris plateado con acabado metalizado mate\n• Peso: 12 g",
+        "fuente": "https://www.documents.philips.com/assets/20231129/75bfb909b7644b8084e5b0c901176ba5.pdf"
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH TRESSA SW-176",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/TPU/TPU RIGIDO TRANSPARENTE||CLEAR CASE MAGSAFE SAMS S24",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES SKULLCANDY DIME NEGRO S2DMW-P740",
+        "found": true,
+        "titulo": "Skullcandy Dime True Wireless (S2DMW-P740)",
+        "specs": "• Tipo de producto: Auriculares in-ear True Wireless (TWS)\n• Driver: 6 mm\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Conectividad: Bluetooth, alcance de hasta 10 m\n• Autonomía: 3,5 h por carga + 8,5 h adicionales con el estuche (12 h totales)\n• Resistencia: IPX4 (sudor y salpicaduras)\n• Micrófono en cada auricular para llamadas\n• Modo Solo: cada auricular puede usarse de forma independiente\n• Color: negro (True Black)\n• Modelo: S2DMW-P740",
+        "fuente": "https://www.bhphotovideo.com/c/product/1647695-REG/skullcandy_s2dmw_p740_dime_true_wireless_headphone.html"
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO OZONE STRIKE PRO SPECTRA RGB",
+        "found": true,
+        "titulo": "Ozone Strike Pro Spectra RGB",
+        "specs": "• Tipo de producto: Teclado mecánico gaming\n• Switches: mecánicos Cherry MX (variantes Red o Brown)\n• Formato: completo, 104 teclas con anti-ghosting (N-Key Rollover)\n• Iluminación: RGB de 16,8 millones de colores, 7 efectos y perfiles de color personalizables\n• Memoria interna: 64 KB, 5 perfiles y macros configurables por software\n• Puertos: hub USB 2.0 y jacks 3,5 mm para auriculares y micrófono\n• Cable: USB de 1,5 m\n• Construcción: estructura interna metálica (SPCC) con cuerpo de aluminio y plástico\n• Modo Gaming: desactiva la tecla Windows\n• Dimensiones: 441 x 135,7 x 34,3 mm; peso 1,3 kg\n• Compatibilidad: Windows Vista/7/8/10",
+        "fuente": "https://www.ozonegaming.com/product/strike-pro-spectra"
+    },
+    {
+        "grupo": "PENDRIVE||PENDRIVE LEXAR 64GB JUMPDRIVE USB 2.0",
+        "found": true,
+        "titulo": "Lexar JumpDrive S60 64 GB",
+        "specs": "• Tipo de producto: Pendrive (unidad flash USB)\n• Capacidad: 64 GB\n• Interfaz: USB 2.0, conector USB Type-A\n• Diseño: cubierta deslizante que protege el conector\n• Compatibilidad: PC y Mac, plug-and-play (sin software adicional)\n• Dimensiones: 54,7 x 20,04 x 9,6 mm; peso aprox. 8 g\n• Temperatura de operación: 0 °C a 60 °C\n• Garantía: 2 años limitada\n• Modelo: LJDS060064G-BNBNU (negro)",
+        "fuente": "https://americas.lexar.com/product/lexar-jumpdrives60-usb-flash-drive/"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES KODIAK JOGGER",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/INALAMBRICOS||MOUSE LOGITECH POP BLUETOOTH AMARILLO 910-006549",
+        "found": true,
+        "titulo": "Logitech POP Mouse Blast Yellow (910-006549)",
+        "specs": "• Tipo de producto: Mouse inalámbrico Bluetooth\n• Sensor: óptico, resolución ajustable de 1.000 a 4.000 dpi\n• Botones: 4, incluye botón superior personalizable para emojis o atajos\n• Conectividad: Bluetooth 5.1, Easy-Switch entre hasta 3 dispositivos\n• Batería: 1 pila AA (incluida), autonomía de hasta 24 meses\n• Tecnología SilentTouch: reduce el ruido de clic en un 90 %\n• Rueda de desplazamiento SmartWheel\n• Dimensiones: 105 x 59 x 35 mm; peso 82 g\n• Compatibilidad: Windows 10/11, macOS 10.15+, Chrome OS, iPadOS 13.4+ y Android\n• Color: amarillo (Blast Yellow), P/N 910-006549",
+        "fuente": "https://www.solotodo.cl/products/132910-logitech-pop-blast-910-006549"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES SUONO M28 GAMING",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES MOTOROLA BUDS 150 NEGRO IPX5 ALEXA",
+        "found": true,
+        "titulo": "Motorola Moto Buds 150",
+        "specs": "• Tipo de producto: Auriculares in-ear True Wireless (TWS)\n• Driver: dinámico de 6 mm con bajos potentes\n• Conectividad: Bluetooth, alcance de hasta 10 m\n• Autonomía: 6 h los auriculares + 12 h adicionales con el estuche (18 h totales)\n• Resistencia al agua y sudor: IPX5\n• Control: botón multifunción (llamadas, volumen, cambio de pista)\n• Carga: estuche con puerto USB-C\n• Dimensiones: auricular 25,1 x 20,9 x 21,4 mm; estuche 53,7 x Ø27,5 mm\n• Colores: negro (Jet Black) y blanco (Titanium White)",
+        "fuente": "https://motorolasound.com/audio-products/true-wireless-earbuds/moto-buds-150/"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES QCY T17",
+        "found": true,
+        "titulo": "QCY T17",
+        "specs": "• Tipo de producto: Auriculares in-ear True Wireless (TWS)\n• Driver: dinámico de 6 mm con bio-diafragma\n• Conectividad: Bluetooth 5.3\n• Autonomía total: hasta 26 h con el estuche de carga\n• Cancelación de ruido ambiental en llamadas (ENC)\n• Resistencia: IPX4 (salpicaduras)\n• Controles táctiles inteligentes\n• Peso: 4,2 g por auricular",
+        "fuente": "https://www.qcy.com/products/qcy-t17"
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH COLMI P28 PLUS",
+        "found": true,
+        "titulo": "COLMI P28 Plus",
+        "specs": "• Tipo de producto: Smartwatch\n• Pantalla: TFT táctil de 1,69\", resolución 240 x 280 px\n• Chips: Realtek RTL8762CK + JieLi AC6963A (audio/llamadas)\n• Conectividad: Bluetooth 5.1, permite atender y gestionar llamadas desde el reloj\n• Batería: 235 mAh, autonomía de 2 a 3 días, carga completa en ~2 h\n• Resistencia al agua: IP67\n• Salud: ritmo cardíaco (chip HX3600), presión arterial, oxígeno en sangre (SpO2), monitoreo de sueño y ejercicios de respiración\n• Deportes: 28 modos deportivos\n• Personalización: más de 100 esferas; app Da Fit\n• Materiales: caja de aleación de zinc + PC, malla de silicona intercambiable de 20 mm\n• Extras: control remoto de cámara\n• Compatibilidad: Android 4.4+, iOS 8.0+ y HarmonyOS",
+        "fuente": "https://www.colmi.info/products/colmi-p28-plus-smartwatch"
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH MACARRON DT20",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES NOKIA EARBUDS +",
+        "found": true,
+        "titulo": "Nokia Comfort Earbuds+ (TWS-411W)",
+        "specs": "• Tipo de producto: Auriculares in-ear inalámbricos (TWS)\n• Bluetooth: 5.1\n• Drivers: 10 mm\n• Autonomía: hasta 9,5 h por carga; hasta 29 h en total con el estuche\n• Resistencia al agua: IPX5\n• Carga: puerto USB-C; estuche compatible con carga inalámbrica\n• Controles: táctiles; permite usar uno o ambos auriculares en llamadas\n• Peso: 5 g por auricular; estuche 44 g\n• Incluye: 3 pares de almohadillas de silicona (S/M/L)\n• Color: negro",
+        "fuente": "https://www.hmd.com/en_int/nokia-comfort-earbuds"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/DISEÃ‘O/GIRLS CASES||CASE REFORZADO DISEÃ‘O GIRLS CASE SAM J8",
+        "found": false
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE PERFORADO TECNOCEL LG K20",
+        "found": false
+    },
+    {
+        "grupo": "LINTERNAS||ARO DE LUZ 26CM RGB MJ-26 C TRIPODE Y SOPORTE",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES STEELSERIES SIBERIA 200 FORG RED",
+        "found": true,
+        "titulo": "SteelSeries Siberia 200 (Forged Red)",
+        "specs": "• Tipo de producto: Auriculares gamer con micrófono (headset over-ear)\n• Drivers: 50 mm de neodimio\n• Respuesta en frecuencia: 10 – 28.000 Hz\n• Impedancia: 32 ohms\n• Sensibilidad: 112 dB (a 1 V RMS)\n• Micrófono: unidireccional retráctil, 50 – 16.000 Hz, sensibilidad -38 dB\n• Conexión: doble plug 3,5 mm (3 polos) + adaptador de 4 polos para PS4 y móviles\n• Cable: 1,8 m\n• Diseño: cerrado, con vincha de suspensión autoajustable\n• Color: Forged Red",
+        "fuente": "https://www.rtings.com/headphones/reviews/steelseries/siberia-200"
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO HYPERX ALLOY MKW100 RGB MECA CHERRY RED",
+        "found": true,
+        "titulo": "HyperX Alloy MKW100 (switches rojos)",
+        "specs": "• Tipo de producto: Teclado mecánico gamer\n• Formato: completo (full-size) con teclado numérico\n• Switches: mecánicos lineales rojos (TTC Red), resistentes al polvo, vida útil de 50 millones de pulsaciones\n• Iluminación: RGB dinámica por tecla, personalizable con software HyperX NGENUITY\n• Estructura: marco de aluminio con acabado cepillado\n• Cable: trenzado resistente con conector USB bañado en oro\n• Reposamuñecas: desmontable, incluido\n• Compatibilidad: PC, PS5, PS4, Xbox Series X|S y Xbox One\n• Garantía: 2 años",
+        "fuente": "https://row.hyperx.com/products/hyperx-alloy-mkw100"
+    },
+    {
+        "grupo": "BATERIAS/CELULAR/ORIGINAL/SAMSUNG||BATERIA SAMSUNG S3 9300 2100 MAH",
+        "found": true,
+        "titulo": "Samsung EB-L1G6LLU (batería Galaxy S3 GT-I9300)",
+        "specs": "• Tipo de producto: Batería de reemplazo para smartphone\n• Modelo: Samsung EB-L1G6LLU\n• Compatibilidad: Samsung Galaxy S3 (GT-I9300)\n• Capacidad: 2100 mAh (aprox. 7,9 Wh)\n• Tensión nominal: 3,8 V (tensión de carga máx. 4,35 V)\n• Química: iones de litio (Li-ion)",
+        "fuente": "https://www.batteryone.co/detail/1741486/EB-L1G6LLU"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE REFORZADOS||CASE DISEÃ‘O TECNOCEL MOTO G9POW MAN PUNTE",
+        "found": false
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE PORTATIL YAYUSI C7 CRISTAL LED",
+        "found": false
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO ROCCAT RYOS MK PRO CHERRY BROWN",
+        "found": true,
+        "titulo": "ROCCAT Ryos MK Pro (Cherry MX Brown)",
+        "specs": "• Tipo de producto: Teclado mecánico gamer\n• Formato: completo (full-size), 113 teclas\n• Switches: Cherry MX Brown (táctiles)\n• Iluminación: por tecla, LED azul (monocromática), modos smart y manual\n• Procesador: 2 procesadores ARM Cortex de 32 bits con 2 MB de memoria flash\n• Rollover: N-key con anti-ghosting avanzado\n• Macros: hasta 500 macros almacenables; tecnología Easy-Shift[+]\n• Hub integrado: 2 puertos USB 2.0 + entrada y salida de audio 3,5 mm\n• Cable: trenzado de 1,8 m (USB, tipo Y con pass-through)\n• Perfiles: hasta 5 perfiles de juego con inicio automático",
+        "fuente": "https://www.tweaktown.com/reviews/6063/"
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||CABLE HDMI NOGA 20MTS 1.4V",
+        "found": true,
+        "titulo": "Noga Cable HDMI 20 m v1.4",
+        "specs": "• Tipo de producto: Cable HDMI\n• Longitud: 20 metros\n• Versión: HDMI 1.4\n• Resolución máxima: Full HD 1080p\n• Conectores: HDMI macho a macho\n• Contactos: bañados en oro para mayor fiabilidad y menor ruido\n• Uso: PC, TV, monitores, consolas y reproductores Blu-ray",
+        "fuente": "https://www.oncity.com/cable-hdmi-20-metros-1080p-noga-pc-tv-monitor-20m-v1-4-140499/p"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/NOTEBOOKS/ PC/ CONSOLAS||CARGADOR SONY 19.5V 3.9A TIP 6.5*4.4",
+        "found": false
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH AMAZFIT GTS 4 MINI",
+        "found": true,
+        "titulo": "Amazfit GTS 4 Mini",
+        "specs": "• Tipo de producto: Smartwatch\n• Pantalla: AMOLED de 1,65\", resolución 336 x 384 px (309 PPI), vidrio templado con recubrimiento antihuellas\n• Batería: 270 mAh, hasta 15 días de uso típico, 8 días de uso intensivo y 45 días en modo ahorro\n• GPS: posicionamiento con 5 sistemas satelitales (hasta 21 h de uso continuo)\n• Sensores: BioTracker 3.0 PPG (biométrico), acelerómetro, geomagnético y luz ambiente\n• Resistencia al agua: 5 ATM\n• Conectividad: Bluetooth 5.2 BLE\n• Materiales: caja de aleación de aluminio + plástico\n• Dimensiones y peso: 41,8 x 36,66 x 9,1 mm; 31,2 g con correa\n• Compatibilidad: Android 7.0+ / iOS 12.0+, app Zepp",
+        "fuente": "https://www.amazfit.com/products/amazfit-gts-4-mini"
+    },
+    {
+        "grupo": "MICROFONOS/PC||MICROFONO HYPERX SOLOCAST BLANCO PC PS4 Y MAC",
+        "found": true,
+        "titulo": "HyperX SoloCast (blanco)",
+        "specs": "• Tipo de producto: Micrófono de condensador USB\n• Cápsula: condensador electret de 14 mm\n• Patrón polar: cardioide\n• Resolución de audio: hasta 24 bits / 96 kHz (soporta 96/48/44,1/32/16/8 kHz)\n• Conexión: USB-C (incluye cable USB-C a USB-A), USB 2.0\n• Silenciado: sensor táctil tap-to-mute con LED indicador de estado\n• Soporte: ajustable e inclinable, con adaptador integrado para roscas de 3/8\" y 5/8\"\n• Compatibilidad: PC, PS4, PS5 y Mac; certificado por Discord y TeamSpeak\n• Peso: 261 g (micrófono)\n• Color: blanco",
+        "fuente": "https://row.hyperx.com/products/hyperx-solocast-usb-microphone"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/NOTEBOOKS/ PC/ CONSOLAS||FUENTE NOX URANO VX750W 750 WATT 80 + BRONZE",
+        "found": true,
+        "titulo": "Nox Urano VX 750W Bronze",
+        "specs": "• Tipo de producto: Fuente de alimentación ATX\n• Potencia: 750 W con certificación 80 PLUS Bronze (hasta 85% de eficiencia)\n• PFC: activo\n• Rieles: +12V 62 A, +3.3V 25 A, +5V 25 A\n• Ventilador: 140 mm ultra silencioso con control inteligente de velocidad\n• Conectores: 1x ATX 20+4 pines, 1x EPS 4+4 pines, 2x PCIe 6+2 pines, 6x SATA, 2x Molex, 1x FDD\n• Cables planos\n• Protecciones: OVP, OPP, SCP, UVP, OTP y OCP (+3.3V/+5V)\n• Dimensiones: 150 x 160 x 85 mm\n• Peso: 1,95 kg",
+        "fuente": "https://www.nox-xtreme.com/fuentes/urano-vx-750w-bronze"
+    },
+    {
+        "grupo": "BATERIAS/PORTATILES||POWER BANK USAMS 10000MAH",
+        "found": true,
+        "titulo": "USAMS PB56 (US-CD150) 10000 mAh",
+        "specs": "• Tipo de producto: Power bank (batería portátil)\n• Capacidad: 10.000 mAh (6.000 mAh nominal), batería Li-polímero\n• Salidas: 2x USB-A 5V/2A\n• Entradas: micro USB 5V/2A y USB-C 5V/2A\n• Carga simultánea de 2 dispositivos\n• Indicador LED de nivel de carga\n• Protecciones: sobrecarga, sobretensión y térmica\n• Material: ABS/PC\n• Dimensiones y peso: 143 x 69,5 x 15,3 mm; 225 g",
+        "fuente": "https://www.wasserman.eu/en/p/usams-powerbank-pb56-10000mah-2xusb-usb-c-microusb-fast-charge-green-dark-green-10kcd15003-us-cd150-1069788"
+    },
+    {
+        "grupo": "CONSOLAS||CONSOLA DE JUEGOS KANJI RETRO 145 JUEGOS",
+        "found": true,
+        "titulo": "Kanji KJ-START Consola Retro 145 juegos",
+        "specs": "• Tipo de producto: Consola de juegos retro\n• Juegos: 145 juegos clásicos de 16 bits precargados\n• Control: palanca tipo arcade con 8 botones\n• Conexión a TV: salida RCA audio/video, cable de 1,80 m\n• Alimentación: 4 pilas AA (no incluidas)\n• Dimensiones: 20 x 15 x 7 cm\n• Peso: 550 g\n• Garantía: 1 año",
+        "fuente": "https://kanji.com.ar/producto/consola-de-juegos-retro-8/"
+    },
+    {
+        "grupo": "SMARTPHONES/FUNDAS/CASE SOFT||CASE SOFT REFORZADA LISA POCO M3",
+        "found": false
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE GTC SPG-102 BLUETOOTH",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/USB||AURICULARES TT SHOCK PRO RGB 3.5 X 2 Y 1 USB",
+        "found": true,
+        "titulo": "Tt eSPORTS Shock Pro RGB",
+        "specs": "• Tipo de producto: Auriculares gamer con micrófono (vincha, circumaurales)\n• Drivers: 40 mm con imanes de neodimio\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Impedancia: 32 ohm; sensibilidad 97 ± 3 dB\n• Micrófono: oculto y pivotante; 100 Hz – 10 kHz, sensibilidad -42 ± 3 dB, impedancia ~2,2 kΩ\n• Iluminación RGB: 7 colores predefinidos con efecto de pulso (alimentación por USB)\n• Conexión: 2 fichas 3,5 mm (audio y micrófono) + 1 USB (iluminación)\n• Cable: 2 m (6.56 pies)\n• Controles físicos de volumen, iluminación LED y micrófono\n• Vincha autoajustable con almohadillas de 25 mm",
+        "fuente": "https://www.newegg.com/black-tt-esports-shock-pro-rgb/p/N82E16826254051"
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE PORTATIL GENIUS MT-20 THEATER",
+        "found": true,
+        "titulo": "Genius MT-20 Mobile Theater",
+        "specs": "• Tipo de producto: Parlante portátil Bluetooth (barra de sonido 2.1)\n• Potencia: 15 W RMS (subwoofer de 7 W + 2 satélites de 4 W)\n• Drivers: subwoofer de 3\" + 2 satélites de 2,75\"\n• Batería: recargable de 3.000 mAh, más de 10 h de reproducción\n• Conectividad: Bluetooth 2.1 + EDR, alcance de ~10 m\n• Entradas: auxiliar 3,5 mm (cable incluido) y ranura para tarjeta SD/microSD de hasta 32 GB\n• Formatos soportados: MP3, WMA, PCM, AAC, FLAC\n• Respuesta en frecuencia: 60 Hz – 20 kHz\n• Dimensiones: 350,4 x 122,7 x 107 mm\n• Peso: ~1,55 kg; manija de transporte integrada",
+        "fuente": "https://techplayboy.com/48180/genius-mobile-theater-mt-20-bluetooth-speaker-review/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR XIAOMI USB QC3.0 22,5W",
+        "found": false
+    },
+    {
+        "grupo": "TECLADOS/INALAMBRICOS||TECLADO LOGITECH K400 PLUS INALAMBRICO C PAD",
+        "found": true,
+        "titulo": "Logitech K400 Plus",
+        "specs": "• Tipo de producto: Teclado inalámbrico con touchpad integrado\n• Conexión: receptor USB Unifying plug-and-play, alcance de hasta 10 m\n• Touchpad: integrado, con soporte de gestos multitáctiles\n• Batería: hasta 18 meses de duración (2 pilas AA incluidas), con interruptor de encendido/apagado\n• Teclas multimedia y de volumen (silencio, subir/bajar volumen)\n• Teclas silenciosas de perfil bajo\n• Diseño resistente a salpicaduras (probado hasta 60 ml)\n• Dimensiones: 354,3 x 139,9 x 23,5 mm\n• Peso: ~390 g\n• Compatibilidad: Windows 7/8/10 o posterior, Android 7+ y Chrome OS",
+        "fuente": "https://www.logitech.com/en-us/shop/p/k400-plus-touchpad-keyboard"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES CORSAIR HS55 CARBON PS4 PC MOBILE",
+        "found": true,
+        "titulo": "Corsair HS55 Stereo Carbon",
+        "specs": "• Tipo de producto: Auriculares gamer con cable (vincha, estéreo)\n• Drivers: 50 mm de neodimio\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Impedancia: 32 ohms @ 1 kHz\n• Sensibilidad: 114 dB (±3 dB)\n• Micrófono: omnidireccional con silenciamiento al levantarlo (flip-to-mute), certificado por Discord\n• Conector: miniplug 3,5 mm\n• Cable: 1,8 m\n• Almohadillas: espuma viscoelástica (memory foam), vincha ajustable\n• Peso: 284 g\n• Compatibilidad: PC, PS4/PS5, Xbox Series X|S, dispositivos móviles",
+        "fuente": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011260-na/hs55-stereo-wired-gaming-headset-carbon-ca-9011260-na"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULAR RAZER KRAKEN PRO WORLD OF TANKS",
+        "found": true,
+        "titulo": "Razer Kraken Pro World of Tanks Edition",
+        "specs": "• Tipo de producto: Auriculares gamer con cable, edición World of Tanks\n• Drivers: 40 mm con imanes de neodimio\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Impedancia: 32 ohms\n• Sensibilidad: 110 dB (±4 dB) @ 1 kHz\n• Micrófono: boom retráctil unidireccional, 100 Hz – 10 kHz, sensibilidad -40 dB (±3 dB), SNR 52 dB\n• Conector: miniplug 3,5 mm combinado + adaptador divisor de 2 m incluido\n• Cable: 1,3 m\n• Diseño: circumaural (over-ear) con auriculares plegables\n• Peso: aprox. 295 g",
+        "fuente": "https://www.newegg.com/black-brown-razer-world-of-tanks-kraken-pro/p/0TH-00TR-00009"
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH TRESSA SW-165 MILITAR",
+        "found": false
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE LOGITECH DESK MAT EXTENDIDO",
+        "found": true,
+        "titulo": "Logitech Desk Mat Studio Series (Lila)",
+        "specs": "• Tipo de producto: Pad de escritorio extendido para mouse y teclado\n• Dimensiones: 700 x 300 mm\n• Espesor: 2 mm\n• Superficie: tejido fino de poliéster 100% reciclado con recubrimiento antisalpicaduras\n• Base: goma antideslizante (72% caucho natural)\n• Limpieza: los líquidos se limpian fácilmente con un paño húmedo\n• Color: lila\n• Peso: 286 g",
+        "fuente": "https://www.logitech.com/en-us/shop/p/desk-mat-studio-series"
+    },
+    {
+        "grupo": "SMARTPHONES/CASE DISEÃ‘O/DISEÃ‘O||CASE DISEÃ‘O CL A30S ANIMAL PRI",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/PIN 3.5MM||AURICULAR SKULLCANDY UPROCK FRANK",
+        "found": true,
+        "titulo": "Skullcandy Uprock",
+        "specs": "• Tipo de producto: Auriculares on-ear con cable\n• Drivers: 40 mm dinámicos con imanes de ferrita\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Impedancia: 32 ohms\n• Sensibilidad: 106 dB\n• Distorsión (THD): 0,1%\n• Micrófono: en el cable, con control de llamadas y música (contestar/cortar, play/pausa)\n• Conector: miniplug 3,5 mm bañado en oro\n• Peso: 120 g",
+        "fuente": "https://www.productindetail.com/ps/skullcandy-uprock"
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH QCY WATCH ELITE SILVER LLAMADAS",
+        "found": true,
+        "titulo": "QCY Watch Elite (S11)",
+        "specs": "• Tipo de producto: Smartwatch con llamadas Bluetooth\n• Pantalla: AMOLED de 1,19\" con resolución 390 x 390 px (326 ppi) y bisel ultrafino\n• Llamadas: atender llamadas y reproducir música directamente desde el reloj\n• Batería: 210 mAh, hasta 7 días de uso básico (aprox. 4 días con todas las funciones)\n• Carga: conector magnético\n• Resistencia al agua: IPX8\n• Sensores de salud: ritmo cardíaco, oxígeno en sangre (SpO2), sueño, estrés y ciclo menstrual\n• Esferas: más de 100 watchfaces personalizables\n• Malla: 18 mm, suave y resistente al sudor\n• Notificaciones: llamadas, mensajes y redes sociales",
+        "fuente": "https://uiitech.com/product/qcy-watch-elite-amoled-display-calling-smartwatch"
+    },
+    {
+        "grupo": "MOUSE/INALAMBRICOS||MOUSE LOGITECH MX ERGO TRACKBLL INALAMBRICO",
+        "found": true,
+        "titulo": "Logitech MX Ergo",
+        "specs": "• Tipo de producto: Trackball inalámbrico ergonómico de pulgar\n• Sensor: seguimiento óptico avanzado Logitech, 512 – 2048 dpi (nominal 380 dpi)\n• Botones: 8 en total (6 personalizables), rueda con desplazamiento lateral (tilt) y botón de precisión\n• Conectividad: dual, Bluetooth 4.1 (Low Energy) y receptor USB Unifying incluido\n• Batería: recargable Li-Po de 500 mAh, hasta 4 meses por carga\n• Carga: cable micro-USB incluido\n• Placa metálica con inclinación ajustable para postura ergonómica\n• Dimensiones: 132,6 x 99,8 x 51,3 mm\n• Peso: 164 g (259 g con placa metálica)\n• Software: personalizable con Logitech Options",
+        "fuente": "https://support.logi.com/hc/en-us/articles/360023463493-MX-Ergo-Wireless-Trackball-Technical-Specifications"
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO LOGITECH G213 PRODIGY RETROILUMINADO",
+        "found": true,
+        "titulo": "Logitech G213 Prodigy",
+        "specs": "• Tipo de producto: Teclado gamer de membrana retroiluminado RGB\n• Iluminación: RGB personalizable en 5 zonas, aprox. 16,8 millones de colores\n• Anti-ghosting: matriz antighosting en teclas de juego (pulsaciones simultáneas)\n• Resistente a salpicaduras y suciedad\n• Teclas multimedia dedicadas (volumen, mute, reproducción) y modo juego\n• Reposamuñecas integrado con inclinación ajustable en 2 niveles\n• Respuesta táctil optimizada, hasta 4 veces más rápida que teclados estándar\n• Conexión: USB con cable de 1,8 m\n• Dimensiones: 452 x 216 x 34 mm\n• Peso: 1100 g\n• Software: Logitech G HUB / Logitech Gaming Software",
+        "fuente": "https://support.logi.com/hc/en-150/articles/360023462833-G213-RGB-Gaming-Keyboard-Technical-Specifications"
+    },
+    {
+        "grupo": "CONSUMIBLES/CARTUCHOS/ TINTAS||CARTUCHO GTC 60XL COLOR P HP",
+        "found": false
+    },
+    {
+        "grupo": "MICROFONOS/PC||MICROFONO KOLKE KPI-271 USB CONDENSADOR TRIPODE",
+        "found": true,
+        "titulo": "Kolke KPI-271",
+        "specs": "• Tipo de producto: Micrófono condensador USB con trípode\n• Patrón polar: unidireccional\n• Respuesta en frecuencia: 30 Hz – 20 kHz\n• Sensibilidad: -32 dB (±2 dB)\n• Relación señal/ruido: mayor a 70 dB\n• Impedancia de salida: 100 ohms (±30%)\n• Alimentación: USB DC 5 V (plug and play)\n• Controles: volumen y eco en el cuerpo del micrófono\n• Construcción: metálica\n• Incluye: trípode de escritorio, cable de 3 m y filtro antipop de espuma\n• Uso recomendado: podcast, streaming, YouTube y grabación de voz",
+        "fuente": "https://www.mercadolibre.com.ar/microfono-kolke-kpi-271-condensador-unidireccional-color-negro/p/MLA21923860"
+    },
+    {
+        "grupo": "BATERIAS/CELULAR/ORIGINAL/SAMSUNG||BATERIA SAMSUNG POCKET 5360 5510 1200MAH",
+        "found": true,
+        "titulo": "Batería Samsung EB454357VU (1200 mAh)",
+        "specs": "• Tipo de producto: Batería para celular Samsung\n• Modelo de batería: EB454357VU\n• Capacidad: 1200 mAh\n• Voltaje: 3,7 V\n• Tecnología: Li-ion (iones de litio)\n• Compatibilidad: Samsung Galaxy Y GT-S5360, Galaxy Y Pro B5510, Wave Y S5380, Chat B5330\n• Certificaciones: CE / RoHS",
+        "fuente": "https://www.batterytype.com/en/detail/1740975/EB454357VU"
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH COLMI C61",
+        "found": true,
+        "titulo": "COLMI C61",
+        "specs": "• Tipo de producto: Smartwatch\n• Pantalla: IPS táctil de 1,9\" (240 × 280 píxeles)\n• Conectividad: Bluetooth 5.1 con llamadas (hacer y atender desde el reloj)\n• Batería: 230 mAh, autonomía de 5 a 7 días; carga magnética en aprox. 2 horas\n• Resistencia al agua: IP67\n• Modos deportivos: más de 110\n• Sensores: ritmo cardíaco 24 h, oxígeno en sangre (SpO2) y monitoreo del sueño\n• Chip: Realtek RTL8762DK\n• Malla: silicona desmontable de 20 mm\n• App: FitCloudPro (Android 4.4+ / iOS 8.0+)",
+        "fuente": "https://www.colmi.info/products/colmi-c61-smartwatch"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/INALAMBRICO||AURICULARES NOGA MUZAN P PC INALAMBRICO",
+        "found": true,
+        "titulo": "Noga Muzan",
+        "specs": "• Tipo de producto: Auriculares vincha inalámbricos para PC y consolas\n• Conectividad: dongle USB 2.4G de baja latencia, Bluetooth y cable auxiliar de 3,5 mm\n• Autonomía: hasta 15 horas de uso continuo\n• Carga: micro-USB (cable incluido)\n• Micrófono: omnidireccional desmontable\n• Compatibilidad: PC, PS4/PS5, Xbox One y smartphones con Bluetooth\n• Diseño: vincha acolchada ajustable con refuerzo metálico\n• Sonido: graves potentes y agudos nítidos",
+        "fuente": "https://noganet.ar/productos/noga-muzan-auricular-inalambrico-dual/"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES LENOVO LP40 PRO ROSA BT 5HS",
+        "found": true,
+        "titulo": "Lenovo LP40 Pro",
+        "specs": "• Tipo de producto: Auriculares in-ear inalámbricos TWS\n• Conectividad: Bluetooth 5.1\n• Drivers: 13 mm\n• Autonomía: hasta 5 horas por carga (aprox. 20 horas totales con el estuche)\n• Batería: 30 mAh por auricular; estuche de carga de 250 mAh\n• Carga: puerto USB-C, aprox. 1,5 horas\n• Resistencia: IPX5 (agua y sudor)\n• Controles: táctiles en los auriculares\n• Micrófono: integrado para llamadas",
+        "fuente": "https://www.fravega.com/p/auriculares-inalambricos-bluetooth-lenovo-lp40-pro-negro-22651456/"
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE PORTATIL KOLKE KPM436 SUNSET 2 CAMUFLADO",
+        "found": true,
+        "titulo": "Kolke Sunset 2 KPM-436",
+        "specs": "• Tipo de producto: Parlante portátil Bluetooth\n• Potencia: 10 W\n• Parlantes: 2 × 70 mm (4 Ω)\n• Conectividad: Bluetooth 5.0 (alcance de 10 m)\n• Reproducción: USB y tarjeta SD (hasta 64 GB), entrada auxiliar de 3,5 mm\n• Radio: FM integrada\n• Batería: recargable de 3600 mAh, autonomía aprox. 4 horas\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Relación señal/ruido: ≥ 80 dB\n• Dimensiones: 28,2 × 12,6 × 11,7 cm\n• Incluye: cable USB, cable auxiliar y correa de transporte",
+        "fuente": "https://loi.com.uy/audio/parlantes/parlantes-portatiles/parlante-kolke-sunset-kpm-436-camuflado"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES ROCCAT KAVE XTD 5.1 ANALOGICO",
+        "found": true,
+        "titulo": "ROCCAT Kave XTD 5.1 Analog",
+        "specs": "• Tipo de producto: Auriculares vincha gamer con sonido envolvente 5.1 real\n• Drivers: 2 × 40 mm de neodimio + unidad de vibración de 30 mm por auricular\n• Respuesta en frecuencia: 20 Hz – 20 kHz (unidad de vibración: 20 – 100 Hz)\n• Impedancia: 32 Ω\n• Sensibilidad: 115 ± 3 dB\n• Micrófono: omnidireccional (10 Hz – 10 kHz, -32 dB, 2,2 kΩ)\n• Conexión: analógica 3,5 mm (requiere placa de sonido 5.1) + USB 2.0 para alimentación\n• Cable: 3 m\n• Peso: 335 g",
+        "fuente": "https://www.vortez.net/articles_pages/roccat_kave_xtd_5_1_analog_review,2.html"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/PIN 3.5MM||AURICULARES PHILIPS SHL3060",
+        "found": true,
+        "titulo": "Philips SHL3060",
+        "specs": "• Tipo de producto: Auriculares vincha estilo DJ\n• Drivers: 32 mm\n• Respuesta en frecuencia: 10 – 22.000 Hz\n• Impedancia: 24 Ω\n• Sensibilidad: 106 dB\n• Potencia máxima de entrada: 1000 mW\n• Diseño: supraaural cerrado\n• Cable: 1,2 m, conector de 3,5 mm",
+        "fuente": "https://www.philips.co.uk/c-p/SHL3060BK_28/headphones.specifications"
+    },
+    {
+        "grupo": "TELEFONOS/DE LINEA/INALAMBRICO||TELEFONO PHILIPS INALAMBRICO D140",
+        "found": true,
+        "titulo": "Philips D140 (D1401B)",
+        "specs": "• Tipo de producto: Teléfono inalámbrico DECT\n• Pantalla: 4,1 cm (1,6\") con retroiluminación\n• Alcance: hasta 50 m en interiores y 300 m en exteriores\n• Autonomía: hasta 10 horas de conversación\n• Carga: micro-USB (puede cargarse incluso con un power bank)\n• Identificador de llamadas: sí\n• Sonido: control automático de volumen y voz probada y ajustada de fábrica",
+        "fuente": "https://www.philips.com.ar/c-p/D1401B_77/telefono-inalambrico"
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO STEELSERIES APEX 350 CHROMA",
+        "found": true,
+        "titulo": "SteelSeries Apex 350",
+        "specs": "• Tipo de producto: Teclado gamer de membrana\n• Retroiluminación: RGB en 5 zonas (16,8 millones de colores)\n• Teclas macro: 22 programables\n• Anti-ghosting: 20 teclas simultáneas\n• Puertos: hub USB passthrough\n• Cable: USB fijo de 1,8 m\n• Software: SteelSeries Engine 3\n• Dimensiones: 560 × 220 × 56 mm\n• Peso: 1330 g",
+        "fuente": "https://www.gamergear.net/product.php?a=INFO&prod=1004"
+    },
+    {
+        "grupo": "BATERIAS/CELULAR/ORIGINAL/SAMSUNG||BATERIA SAMSUNG NOTE 2 3100 MAH",
+        "found": true,
+        "titulo": "Samsung EB595675LU (Galaxy Note 2)",
+        "specs": "• Tipo de producto: Batería original para celular\n• Modelo: EB595675LU\n• Capacidad: 3100 mAh\n• Voltaje: 3,8 V\n• Energía: 11,78 Wh\n• Química: iones de litio (Li-ion)\n• Compatibilidad: Samsung Galaxy Note 2 (GT-N7100, GT-N7105 y variantes)",
+        "fuente": "https://shop-battery.com/product/1646/EB595675LU"
+    },
+    {
+        "grupo": "MEMORIAS||MEMORIA SANDISK MICRO SD 16GB CLASE 4 C ADAPT",
+        "found": true,
+        "titulo": "SanDisk microSDHC 16 GB Clase 4 (SDSDQM-016G-B35A)",
+        "specs": "• Tipo de producto: Tarjeta de memoria microSDHC\n• Capacidad: 16 GB\n• Clase de velocidad: Clase 4 (escritura mínima de 4 MB/s)\n• Incluye: adaptador SD de tamaño completo\n• Modelo: SDSDQM-016G-B35A\n• Compatibilidad: dispositivos con ranura microSDHC (celulares, tablets, cámaras)",
+        "fuente": "https://www.newegg.com/sandisk-16gb-microsdhc-class-4/p/N82E16820171491"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/PIN 3.5MM||AURICULARES PHILIPS SHL3165 C MIC",
+        "found": true,
+        "titulo": "Philips SHL3165",
+        "specs": "• Tipo de producto: Auriculares vincha con micrófono\n• Drivers: 32 mm con diafragma PET e imán de neodimio\n• Respuesta en frecuencia: 8 – 22.000 Hz\n• Impedancia: 24 Ω\n• Sensibilidad: 107 dB\n• Potencia máxima de entrada: 1500 mW\n• Diseño: supraaural cerrado, auriculares giratorios con plegado plano\n• Micrófono: en el cable, con botón para atender llamadas\n• Cable: 1,2 m, conector de 3,5 mm",
+        "fuente": "https://www.philips.com.my/c-p/SHL3165BK_00/headphones-with-mic/specifications"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES GENIUS HS-04SU C MIC",
+        "found": true,
+        "titulo": "Genius HS-04SU",
+        "specs": "• Tipo de producto: Auriculares vincha con micrófono para PC\n• Respuesta en frecuencia: 20 Hz – 20 kHz\n• Sensibilidad: 102 dB ± 3 %\n• Impedancia: 32 Ω ± 15 %\n• Micrófono: con cancelación de ruido\n• Controles: volumen y silencio del micrófono en el cable\n• Cable: 1,8 m\n• Conector: 3,5 mm\n• Vincha: ajustable, apta para uso prolongado",
+        "fuente": "https://www.geniusnet.com/en/products/view/hs_04su"
     }
 ]
