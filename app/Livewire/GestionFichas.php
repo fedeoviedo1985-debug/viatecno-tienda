@@ -123,7 +123,7 @@ class GestionFichas extends Component
             ->selectRaw('max(case when specs_manual then 1 else 0 end) as manual')
             ->selectRaw("max(case when foto is not null and foto != '' then 1 else 0 end) as con_foto")
             ->selectRaw('max(case when activo then 1 else 0 end) as publicado')
-            ->groupByRaw($gk);
+            ->groupByRaw('gkey');   // por ALIAS: MariaDB (ONLY_FULL_GROUP_BY) no matchea la expresion repetida
 
         match ($this->filtro) {
             'sin_ficha' => $q->havingRaw('con_ficha = 0'),
