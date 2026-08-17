@@ -77,6 +77,15 @@ class ProductoSeeder extends Seeder
                 if ($existente->precio_fijado) {
                     unset($datos['precio_usd'], $datos['precio_pesos']);
                 }
+                // REPOSICIÓN: si estaba sin unidades vendibles y ahora vuelve a haber,
+                // se sella la fecha (la usa `altas:listar` para el informe de reposiciones).
+                $teniaStock = $existente->disponibilidad === 'disponible'
+                    && ((int) $existente->stock - (int) $existente->reservado) > 0;
+                $tendraStock = $datos['disponibilidad'] === 'disponible'
+                    && ((int) $datos['stock'] - (int) $existente->reservado) > 0;
+                if (! $teniaStock && $tendraStock) {
+                    $datos['repuesto_at'] = now();
+                }
                 // Stock/disponibilidad: SIEMPRE desde Tango (ya NO se respeta disp_fijada).
                 $existente->fill($datos)->save();
                 $actualizados++;
