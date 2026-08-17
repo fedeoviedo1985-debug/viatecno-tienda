@@ -6311,5 +6311,348 @@
     {
         "grupo": "CABLES/AUDIO Y VIDEO||CABLE HDMI A MINI 1.5M",
         "found": false
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||CABLE PLUG A CANON 1.8 MTS",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES USAMS ECHO E05 TWS EARBUDS",
+        "found": true,
+        "titulo": "USAMS Echo E05 TWS - Auriculares Bluetooth in-ear con estuche de carga (Blanco)",
+        "specs": "• Tipo de producto: Auriculares inalámbricos TWS in-ear con estuche de carga\n• Versión Bluetooth: 6.0\n• Códecs de audio: AAC / SBC\n• Driver: dinámico de 13 mm\n• Autonomía por carga: aproximadamente 3,5 horas de reproducción o llamadas\n• Batería del estuche: 200 mAh (3,7 V)\n• Micrófono incorporado para llamadas manos libres\n• Control táctil en cada auricular (reproducción y llamadas)\n• Material: ABS\n• Medidas del estuche: 58 x 46 x 25 mm\n• Peso total: aproximadamente 33 g\n• Código de modelo (versión blanca): BHE0502",
+        "fuente": "https://primelinkmalta.com/products/echo-e05-tws-earbuds-black"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES KOSMO KOS S6 NEGRO BLUETOOTH",
+        "found": true,
+        "titulo": "Kosmo KOS-S6 - Auriculares Bluetooth in-ear deportivos con micrófono",
+        "specs": "• Tipo de producto: Auriculares inalámbricos in-ear deportivos con banda de cuello\n• Versión Bluetooth: 4.1\n• Alcance inalámbrico: hasta 10 metros\n• Batería: 55 mAh\n• Autonomía en uso: hasta 4 horas\n• Autonomía en espera: hasta 50 horas\n• Tiempo de carga: 1 a 2 horas\n• Tensión de carga: 5 V - 200 mA\n• Micrófono incorporado para manos libres\n• Control remoto de 3 botones en el cable\n• Receptor con circuito antiinterferencia",
+        "fuente": "https://hard-8.com.ar/producto/auricular-bluetooth-kosmo-kos-s6-blanco-sport-in-ear-manos-libres-con-mic/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR MOTOROLA TURBO 30 TIPO C",
+        "found": true,
+        "titulo": "Motorola TurboPower 30W USB-C (SA18C79912)",
+        "specs": "• Tipo de producto: Cargador de pared con salida USB-C\n• Potencia máxima: 30 W\n• Entrada: 100-240 V~ 50/60 Hz 0,9 A\n• Salidas: 5,0 V - 3,0 A (15 W) / 9,0 V - 3,0 A (27 W) / 10,0 V - 3,0 A (30 W)\n• Puerto: 1x USB tipo C\n• Tecnología: carga rápida Motorola TurboPower\n• Compatibilidad: línea Motorola (Razr, Edge, Moto G) y otros equipos con conector USB-C\n• Modelo / part number: SA18C79912\n• Garantía oficial: 1 año",
+        "fuente": "https://www.motorola.com.ar/turbopower-30w-usb-c/p"
+    },
+    {
+        "grupo": "CONSUMIBLES/TONER||TONER GTC Q7553A PARA HP P2015",
+        "found": true,
+        "titulo": "Tóner alternativo GTC Q7553A (equivalente a HP 53A) negro",
+        "specs": "• Tipo de producto: Cartucho de tóner láser alternativo (no original)\n• Equivalencia: HP 53A / Q7553A\n• Color: Negro\n• Rendimiento: aproximadamente 3.000 páginas con 5% de cobertura\n• Tecnología: impresión láser monocromática\n• Impresoras compatibles: HP LaserJet P2014, P2015, P2015d, P2015dn, P2015n, P2015x\n• Multifunción compatibles: HP LaserJet M2727nf y M2727nfs\n• Presentación: cartucho con tóner y tambor integrados, listo para instalar",
+        "fuente": "https://kpinformatic.com/producto/toner-hp-53a-q7553a-negro-laserjet-p2015/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/ESTABILIZADORES||PROLONGADOR LDNIO SC2413 2 TOMAS 3 USB 1 C",
+        "found": true,
+        "titulo": "LDNIO SC2413 - Prolongador con 2 tomas y 4 puertos USB (PD 20W y QC3.0)",
+        "specs": "• Tipo de producto: Prolongador / zapatilla eléctrica con puertos de carga USB\n• Tomas de corriente: 2 tomacorrientes AC\n• Puertos USB: 4 en total (1x USB-C con Power Delivery, 1x USB-A QC3.0, 2x USB-A Auto-ID)\n• Potencia AC máxima: 2500 W\n• Tensión: 100-250 V~ 50/60 Hz\n• Corriente nominal: 10 A\n• Salida USB-C PD: hasta 20 W (5 V/3 A, 9 V/2,22 A, 12 V/1,67 A)\n• Salida QC3.0: hasta 18 W (5 V/3 A, 9 V/2 A, 12 V/1,5 A)\n• Salida USB-A: hasta 12 W (5 V/2,4 A)\n• Potencia total de la sección USB: 20 W\n• Protecciones: material ignífugo y protección múltiple contra sobrecarga e interferencias\n• Capacidad: hasta 6 dispositivos en simultáneo",
+        "fuente": "https://www.ldnio.com/product/2-ac-outlets-portable-electrical-extension-socket-sc2413.html"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/NOTEBOOKS/ PC/ CONSOLAS||CARGADOR UNIVERSAL P NOTEBOOK IBEK NT-1004 120W",
+        "found": true,
+        "titulo": "IBEK NT-1004 - Cargador universal para notebook 120W con 8 fichas",
+        "specs": "• Tipo de producto: Cargador / fuente universal para notebooks con selector de voltaje\n• Potencia máxima: 120 W\n• Entrada: 100-240 V~ 50/60 Hz\n• Voltajes de salida seleccionables: 12 V, 15 V, 16 V, 18 V, 19 V, 20 V y 24 V\n• Conectores: 8 fichas / puntas intercambiables\n• Protecciones: sobrecarga, cortocircuito y sobrecalentamiento\n• Indicador LED de encendido\n• Contenido: fuente, 8 conectores y cable de alimentación AC\n• Compatibilidad: la mayoría de las marcas de notebooks según la ficha y el voltaje seleccionado\n• Peso aproximado: 0,4 kg",
+        "fuente": "https://hard-8.com.ar/producto/cargador-universal-de-notebooks-ibek-nt-1004-c-selectora-pin-8-fichas-120w/"
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE USB WUW IPHONE X97 CONECTOR 90 GRADOS",
+        "found": true,
+        "titulo": "WUW X97 - Cable USB a Lightning reforzado con conector en 90 grados",
+        "specs": "• Tipo de producto: Cable de datos y carga USB-A a Lightning (iPhone)\n• Longitud: 1 metro\n• Corriente máxima: 2,4 A (soporta carga rápida)\n• Conector: tipo L, en ángulo de 90 grados\n• Material: cobre con aleación de aluminio y malla de algodón trenzado\n• Construcción: cable reforzado, resistente a dobleces y tirones\n• Funciones: carga y transferencia de datos\n• Compatibilidad: dispositivos Apple con conector Lightning",
+        "fuente": "https://baomboe1.com.ar/producto/cable-usb-tipo-c-micro-usb-lightning-wvw-x97/"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/USB||AURICULARES HAVIT H2011D GAMER 3.5MM X 2 Y USB",
+        "found": true,
+        "titulo": "Havit Gamenote H2011d - Auriculares gamer con micrófono e iluminación LED",
+        "specs": "• Tipo de producto: Auriculares gamer over-ear con micrófono, cableados\n• Driver: 40 mm magnético\n• Impedancia: 32 Ω ± 15%\n• Sensibilidad: 109 dB ± 3 dB\n• Respuesta de frecuencia: 20 Hz - 20 kHz\n• Micrófono: cápsula de 6,0 x 5 mm con brazo flexible\n• Conexión: doble plug 3,5 mm (audio y micrófono) + USB para la iluminación LED\n• Longitud del cable: 2,2 m\n• Consumo de la iluminación: ≤ 30 mA\n• Iluminación LED bilateral en los auriculares\n• Almohadillas de espuma viscoelástica y vincha suspendida ajustable\n• Compatibilidad: PC y notebook (audio por plug 3,5 mm)",
+        "fuente": "https://clickapp.ec/producto/headset-havit-hv-h2011d/"
+    },
+    {
+        "grupo": "CONECTIVIDAD/PLACAS RED/ BLUETOOTH/ SONIDO/ VIDEO||PLACA DE SONIDO USB A4TECH G480 5 CANALES",
+        "found": true,
+        "titulo": "A4Tech Bloody G480 - Placa de sonido USB externa (Gaming Tone Controller)",
+        "specs": "• Tipo de producto: Placa de sonido USB externa con control de tono para gaming\n• Interfaz: USB (alimentación por el mismo puerto, sin fuente externa)\n• Modos de audio: 3 seleccionables (Smart 360° Gaming, 2.0 Música y 7.1 Surround virtual)\n• Conectores: jack 3,5 mm de audio y micrófono, contactos dorados\n• Control de volumen integrado en el cuerpo del dispositivo\n• Incluye cable adaptador splitter 3,5 mm hembra a 2x 3,5 mm macho\n• Compatibilidad: Windows, macOS y Linux\n• Uso: PC de escritorio y notebooks con auriculares de 3,5 mm\n• Peso aproximado: 100 g",
+        "fuente": "https://www.amazon.com/Bloody-G480-Gaming-Controller-Radar360/dp/B00VKU3P3I"
+    },
+    {
+        "grupo": "LINTERNAS||ARO DE LUZ FUKUOKA 26CM C TRIPODE Y SOPORTE",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES GTC HSG-604 C MIC P PS4",
+        "found": true,
+        "titulo": "GTC HSG-604 - Auriculares gamer con micrófono y doble plug 3,5 mm",
+        "specs": "• Tipo de producto: Auriculares gamer over-ear con micrófono, cableados\n• Driver: 40 mm\n• Impedancia: 32 Ω\n• Sensibilidad: 105 dB ± 2 dB\n• Respuesta de frecuencia: 20 Hz - 20 kHz\n• Potencia máxima admitida: 100 mW\n• Micrófono: cápsula de 6 x 5 mm, brazo flexible ajustable\n• Impedancia del micrófono: 2,2 kΩ\n• Sensibilidad del micrófono: -50 dB ± 3 dB\n• Respuesta del micrófono: 50 Hz - 10 kHz\n• Conectores: 2x plug 3,5 mm (audio y micrófono)\n• Longitud del cable: 2 metros, con control de volumen en línea",
+        "fuente": "https://www.metodosinformatica.com/index.php/auricular-2-3-5mm-gtc-hsg-604.html"
+    },
+    {
+        "grupo": "BATERIAS/PORTATILES||POWER BANK 3000MAH USB 1A CENTENNIAL",
+        "found": false
+    },
+    {
+        "grupo": "PAPEL||PAPEL AMERIPRINT GLOSSY 150GMS MEDIDA A4",
+        "found": true,
+        "titulo": "Papel fotográfico Ameriprint Glossy adhesivo A4 150 g - 20 hojas",
+        "specs": "• Tipo de producto: Papel fotográfico autoadhesivo con acabado glossy (brillante)\n• Marca: Ameriprint\n• Gramaje: 150 g/m²\n• Medida: A4 (210 x 297 mm)\n• Contenido: 20 hojas por paquete\n• Color: Blanco\n• Dorso: Autoadhesivo (con papel siliconado removible)\n• Acabado: Brillante, realza colores y detalles de la impresión\n• Compatibilidad: Impresoras de inyección de tinta (inkjet) y láser\n• Uso sugerido: Etiquetas, stickers, rótulos y fotografías adhesivas",
+        "fuente": "https://districomp.com.uy/p/papel-fotografico-glossy-adhesivo-a4-x20-150g-ameriprint/313/313"
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||SOPORTE UNIVERSAL P VOLANTE",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE USB MOTOROLA TIPO C A TIPO C 1MT",
+        "found": true,
+        "titulo": "Cable Motorola de datos y carga ultra rápida USB-C a USB-C 1 m",
+        "specs": "• Tipo de producto: Cable de datos y carga USB Tipo C a USB Tipo C\n• Marca: Motorola (original)\n• Longitud: 1 metro\n• Corriente de carga: Hasta 3 A\n• Transferencia de datos: 480 Mbps (USB 2.0)\n• Material: TPE flexible y resistente, libre de PVC\n• Peso: 26 g\n• Garantía oficial: 12 meses\n• Compatibilidad: Motorola Razr 40/40 Ultra/50 Ultra/60/60 Ultra, Edge 40 a 60 Pro, Moto G (G04 a G86 5G), Moto E (E14/E15) y demás equipos con puerto USB-C",
+        "fuente": "https://www.motorola.com.ar/cable-datos-carga-ultra-rapido-un-metro/p"
+    },
+    {
+        "grupo": "CONSUMIBLES/TONER||TONER GTC TN660 P BROTHER L2300 2035",
+        "found": true,
+        "titulo": "Tóner alternativo GTC TN-660 / TN-2370 para Brother (negro)",
+        "specs": "• Tipo de producto: Cartucho de tóner alternativo (no original) para impresoras láser Brother\n• Marca: GTC\n• Equivalencia: Brother TN-660 / TN-2370\n• Color: Negro\n• Rendimiento: 2.600 páginas al 5% de cobertura\n• Estado: Cartucho nuevo, cargado y listo para usar\n• Compatible con: Brother HL-L2300D, HL-L2305W, HL-L2320D, HL-L2340DW, HL-L2360DN, HL-L2380DW\n• Compatible con: Brother DCP-L2500D, DCP-L2520DW, DCP-L2540DN\n• Compatible con: Brother MFC-L2700DW, MFC-L2720DW, MFC-L2740DW",
+        "fuente": "https://alltek.ar/61669-insumos-de-impresion-gtc-toner-alternativo-gtc-tn-660"
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO KOLKE KGT-095 SILVER SERIE DRAGON",
+        "found": true,
+        "titulo": "Teclado gamer Kolke Dragon Series Silver KGT-095",
+        "specs": "• Tipo de producto: Teclado gamer con cable, retroiluminado\n• Cantidad de teclas: 105 teclas\n• Teclas especiales: Multimedia + función FN\n• Retroiluminación: LED azul\n• Construcción: Base metálica, terminación silver\n• Interfaz: USB 1.1 / 2.0\n• Alimentación: 5 V CC ±0,5 V, consumo ≤350 mA\n• Largo del cable: 1,60 m\n• Dimensiones: 470 x 170 x 18 mm\n• Vida útil: 10 millones de pulsaciones\n• Compatibilidad: Windows XP, Vista, 7, 8, 10 y Linux",
+        "fuente": "https://loi.com.uy/informatica/perifericos/teclados-y-ratones/teclado-gamer-kolke-silver-con-luces-led-kgt-095"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES KOLKE KGA-485 APOLO ROJO P PS4",
+        "found": true,
+        "titulo": "Auriculares gamer Kolke Dragon Series Apolo KGA-485 rojo",
+        "specs": "• Tipo de producto: Auriculares gamer de vincha (over-ear) con micrófono, con cable\n• Driver: 40 mm\n• Sonido: Estéreo, con diseño de aislamiento de ruido\n• Conexión: 2 x plug 3,5 mm (audio y micrófono)\n• Adaptador incluido: 2 x 3,5 mm hembra a 1 x 3,5 mm macho\n• Micrófono: Incorporado en el brazo\n• Control de volumen: En línea, sobre el cable\n• Cable: 1,2 m, trenzado\n• Instalación: Plug and play, sin drivers\n• Compatibilidad: PS4, Xbox, PC y notebooks\n• Color: Rojo con negro",
+        "fuente": "https://metodosinformatica.com/auricular-gamer-apolo-kga-485-kolke-verde.html"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES KOLKE KGA-485 APOLO VERDE P PS4",
+        "found": true,
+        "titulo": "Auriculares gamer Kolke Dragon Series Apolo KGA-485 verde",
+        "specs": "• Tipo de producto: Auriculares gamer de vincha (over-ear) con micrófono, con cable\n• Driver: 40 mm\n• Sonido: Estéreo, con diseño de aislamiento de ruido\n• Conexión: 2 x plug 3,5 mm (audio y micrófono)\n• Adaptador incluido: 2 x 3,5 mm hembra a 1 x 3,5 mm macho\n• Micrófono: Incorporado en el brazo\n• Control de volumen: En línea, sobre el cable\n• Cable: 1,2 m, trenzado\n• Instalación: Plug and play, sin drivers\n• Compatibilidad: PS4, Xbox, PC y notebooks\n• Color: Verde con negro",
+        "fuente": "https://metodosinformatica.com/auricular-gamer-apolo-kga-485-kolke-verde.html"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/PIN 3.5MM||AURICULARES ILUV FIT ACTIVE RUN ROJO Y",
+        "found": true,
+        "titulo": "Auriculares deportivos in-ear iLuv FitActive Run con micrófono",
+        "specs": "• Tipo de producto: Auriculares in-ear deportivos con cable y micrófono\n• Marca: iLuv\n• Modelo: FITACTRUNS (código de barras 0639247139565 corresponde a la variante blanca)\n• Conexión: Cableada, plug estéreo 3,5 mm\n• Micrófono: Incorporado, con control remoto en el cable para llamadas y música\n• Diseño: Aletas ergonómicas de sujeción in-ear para actividad física\n• Resistencia: Construcción a prueba de transpiración (sweat-proof)\n• Uso sugerido: Running, gimnasio, trekking y actividades deportivas\n• Medidas del envase: Aprox. 15,2 x 2,3 x 5,8 cm",
+        "fuente": "https://www.upcitemdb.com/upc/639247139565"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/NOTEBOOKS/ PC/ CONSOLAS||FUENTE NOGA ATX 550W 24 PINES",
+        "found": true,
+        "titulo": "Fuente de alimentación para PC Noga ATX-550 P4 550 W",
+        "specs": "• Tipo de producto: Fuente de alimentación ATX para PC de escritorio\n• Marca / modelo: Noga (Noganet) ATX-550 P4\n• Potencia declarada: 550 W\n• Tensión de entrada: 100 - 240 V CA\n• Rieles de salida: +3,3 V 25 A / +5 V 15 A / +12 V 32 A / +5 Vsb 3 A / -12 V 0,5 A\n• Conector placa madre: 1 x ATX 20+4 pines (cable de 400 mm)\n• Conector CPU: 1 x P4 (4 pines)\n• Conectores periféricos: 2 x SATA y 2 x IDE (Molex)\n• Refrigeración: Ventilador silencioso de 80 mm (8 cm)\n• Compatibilidad: Procesadores Intel y AMD\n• Importante: No incluye cable de alimentación de red",
+        "fuente": "https://www.compumanias.com.ar/fuentes-atx-noganet-550w-24-pines-pc-sata-atx-550-p4--det--2708"
+    },
+    {
+        "grupo": "BATERIAS/PORTATILES||POWER BANK DISNEY 5000 MAH VARIOS DISEÃ‘OS",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES KOLKE KGA-481 CRONO P PS4",
+        "found": true,
+        "titulo": "Auriculares gamer Kolke Crono KGA-481 con luz LED",
+        "specs": "• Tipo de producto: Auriculares gamer de vincha (over-ear) con micrófono, con cable\n• Driver: 50 mm\n• Impedancia: 20 Ω\n• Respuesta de frecuencia: 20 Hz - 20 kHz\n• Sensibilidad: 119 dB ±3 dB\n• Conexión: 2 x plug 3,5 mm + USB (el USB alimenta la iluminación)\n• Iluminación: LED RGB\n• Micrófono: Flexible incorporado\n• Control de volumen: Sobre el auricular\n• Cable: 2,1 m\n• Adaptador incluido: 2 x 3,5 mm a 1 x 3,5 mm\n• Compatibilidad: PS4 (directo al joystick), PC y notebooks",
+        "fuente": "https://www.digi.com.py/auriculares/auricular-gamer-kolke-crono-kga-481-133"
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE USB HAVIT IPHONE H672 FICHA 90Âº 1MT LED",
+        "found": true,
+        "titulo": "Havit H672 - Cable USB a Lightning con ficha en 90°, LED indicador y malla de nylon",
+        "specs": "• Tipo de producto: Cable de datos y carga USB-A a Lightning (iPhone / iPad)\n• Conector: Ficha Lightning acodada en 90° (ideal para uso en juego o mientras se carga)\n• Longitud: 1,2 m\n• Corriente de carga: hasta 2,1 A\n• Material: Carcasa de aleación de aluminio con recubrimiento de nylon trenzado\n• Iluminación: Indicador LED de carga en el conector\n• Funciones: Carga y transferencia de datos",
+        "fuente": "https://tienda.composystem.com.uy/cables-cable-lightning-h672-red-havit-rojo"
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE XTRIKE GM-205 7 COLORES 3200 DPI",
+        "found": true,
+        "titulo": "Xtrike Me GM-205 - Mouse gamer óptico USB 3200 DPI con retroiluminación de 7 colores",
+        "specs": "• Tipo de producto: Mouse gamer con cable\n• Sensor: Óptico\n• Resolución: 4 niveles seleccionables - 800 / 1200 / 2400 / 3200 DPI\n• Botones: 6 (incluye botón de cambio de DPI al vuelo)\n• Iluminación: Retroiluminación de 7 colores con efecto respiración (breathing)\n• Switches: vida útil de 3 millones de clics\n• Interfaz: USB 2.0\n• Longitud del cable: 1,5 m\n• Diseño: Ergonómico de perfil alto, con apoyo de palma y pulgar; rueda de scroll iluminada\n• Compatibilidad: Windows XP en adelante",
+        "fuente": "https://manuals.plus/xtrike-me/gm-205-gaming-mouse-manual"
+    },
+    {
+        "grupo": "ACCESORIOS VARIOS||PASTA TERMICA COOLER MASTER MASTER GEL PRO V2",
+        "found": true,
+        "titulo": "Cooler Master MasterGel Pro V2 - Pasta térmica de alta conductividad 9 W/m·K",
+        "specs": "• Tipo de producto: Compuesto térmico (pasta térmica) para CPU y GPU\n• Conductividad térmica: 9 W/m·K\n• Formulación: No conductora eléctricamente\n• Presentación: Jeringa de 1,5 ml\n• Aplicación: Fácil de aplicar y de remover sin dañar la superficie\n• Uso: Mejora la transferencia de calor entre el IHS del procesador y la base o heatpipes del disipador\n• Perfil de usuario: Desde uso regular hasta entusiasta / overclocking",
+        "fuente": "https://legacy.coolermaster.com/en-my/products/mastergel-pro-v2/"
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE THERMALTAKE TALON V2 RGB 3200DPI",
+        "found": true,
+        "titulo": "Thermaltake Tt eSPORTS Talon V2 - Mouse gamer óptico RGB 3200 DPI (MO-TLN-WDOTBK-01)",
+        "specs": "• Tipo de producto: Mouse gamer con cable\n• Sensor: Óptico PIXART PMW-3050\n• Resolución: hasta 3200 DPI - niveles preconfigurados 500 / 750 / 1500 / 2500 / 3200 DPI\n• Velocidad de seguimiento: 60 IPS\n• Aceleración: 20 G\n• Polling rate: 500 Hz (2 ms)\n• Botones: 6\n• Iluminación: RGB de 256 colores, ciclo de 7 colores preconfigurados (rojo, naranja, amarillo, azul, azul oscuro, violeta, verde)\n• Efectos de luz: Pulse, Spectrum Running y Static\n• Switches: vida útil de 30 millones de clics\n• Dimensiones: 123 x 68,71 x 41,13 mm\n• Diseño: Ambidiestro y ergonómico, con recubrimiento mate antideslizante\n• Longitud del cable: 1,8 m\n• Color: Negro",
+        "fuente": "https://thermaltakeusa.com/products/talon-v2-mo-tln-wdotbk-01"
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE ROCCAT LUA 2000 DPI",
+        "found": true,
+        "titulo": "Roccat Lua - Mouse gamer óptico ambidiestro Tri-Button 2000 DPI (ROC-11-310)",
+        "specs": "• Tipo de producto: Mouse gamer con cable\n• Sensor: Óptico Pro-Optic R2\n• Resolución: hasta 2000 DPI, 7 niveles seleccionables (250 / 500 / 1000 / 1250 / 1500 / 1750 / 2000 DPI)\n• Velocidad de seguimiento: 60 IPS\n• Aceleración: 20 G\n• Polling rate: 1000 Hz\n• Botones: 3 (diseño Tri-Button) + botón dedicado de cambio de DPI detrás de la rueda\n• Iluminación: LED azul ártico\n• Interfaz: USB con cable de 1,8 m\n• Dimensiones: 115 x 64 x 34 mm\n• Peso: 70 g\n• Diseño: Ambidiestro y compacto, ideal para grip de dedos (fingertip)",
+        "fuente": "https://mousespecs.org/roccat/roccat-lua/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/ESTABILIZADORES||PROLONGADOR DEAR POWER 6 TOMAS 1.5 MTS",
+        "found": false
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||SOPORTE UNIVERSAL FLEXIBLE CON SOPAPAS",
+        "found": false
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE HAVIT HV-MP861 EXTENDED",
+        "found": true,
+        "titulo": "Pad Mouse Havit HV-MP861 Extended 700 x 300 mm",
+        "specs": "• Tipo de producto: Mouse pad extendido (desk mat) para gaming y oficina\n• Modelo: HV-MP861\n• Marca: Havit\n• Medidas: 700 x 300 mm (70 x 30 cm)\n• Espesor: 3 mm\n• Superficie: tela de malla fina (fine-mesh cloth) optimizada para precisión\n• Base: goma antideslizante\n• Bordes: costura perimetral que protege el borde y evita el deshilachado\n• Tratamiento: recubrimiento repelente al agua\n• Compatibilidad: todos los sensores de mouse (ópticos y láser)\n• Uso: espacio suficiente para teclado y mouse sobre el mismo pad",
+        "fuente": "https://havitsmart.com/products/havit-mp861-mouse-pad"
+    },
+    {
+        "grupo": "CONECTIVIDAD/ROUTER||ROUTER MERCUSYS MW301R DOBLE ANTENA",
+        "found": true,
+        "titulo": "Router Inalámbrico Mercusys MW301R N300 2.4GHz doble antena 5dBi",
+        "specs": "• Tipo de producto: Router inalámbrico N300\n• Modelo: MW301R\n• Marca: Mercusys\n• Estándares: IEEE 802.11n / 802.11g / 802.11b\n• Banda: 2.4 GHz\n• Velocidad inalámbrica: hasta 300 Mbps (802.11n); 54 Mbps (802.11g); 11 Mbps (802.11b)\n• Antenas: 2 antenas omnidireccionales fijas de 5 dBi\n• Puertos: 1 puerto WAN 10/100 Mbps + 2 puertos LAN 10/100 Mbps\n• Botón: RESET (restauración de fábrica)\n• Seguridad inalámbrica: WPA-PSK / WPA2-PSK\n• Funciones: control parental, red de invitados, control de acceso, WDS bridging, IPv6, IPTV (IGMP proxy/snooping), DNS dinámico, reenvío de puertos (port forwarding), UPnP\n• Dimensiones: 114 x 94 x 26 mm\n• Configuración: vía interfaz web",
+        "fuente": "https://www.mercusys.com/en/product/details/mw301r"
+    },
+    {
+        "grupo": "LINTERNAS||LINTERNA ENERGIZER LED COMPACT METAL 3 AAA",
+        "found": true,
+        "titulo": "Linterna Energizer Compact Metal Light LED 80 lúmenes (3 pilas AAA)",
+        "specs": "• Tipo de producto: Linterna de mano LED compacta\n• Marca: Energizer\n• Línea: Compact Metal Light 80\n• Intensidad lumínica: 80 lúmenes\n• Alcance del haz: hasta 80 metros\n• Autonomía: hasta 5,5 horas de uso continuo\n• Alimentación: 3 pilas AAA (no incluidas)\n• Material: construcción metálica duradera\n• Brillo: hasta 5 veces más brillante que la tecnología LED común\n• Incluye: cordón de sujeción (muñequera)",
+        "fuente": "https://energizer.com/lat/peru/product/energizer-compact-metal-light-80/"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES ULTRAPODS MAX",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES KOLKE KGA-487 TROOPER VERDE P PS4",
+        "found": true,
+        "titulo": "Auriculares Gamer Kolke Trooper KGA-487 con micrófono y luz LED verde (PS4/PC)",
+        "specs": "• Tipo de producto: Auriculares gamer over-ear con micrófono\n• Modelo: KGA-487 Trooper\n• Marca: Kolke\n• Driver: 40 mm\n• Potencia: 100 mW\n• Impedancia: 32 Ω ± 10%\n• Respuesta de frecuencia: 20 Hz - 20 kHz\n• Sensibilidad: 110 dB ± 3 dB\n• Conexión: plug auxiliar 3,5 mm (audio) + USB (alimentación de la luz LED)\n• Cable: PVC de 1,6 m\n• Micrófono: omnidireccional incorporado con cancelación de ruido\n• Control de volumen: sobre el cable\n• Vincha: ajustable\n• Almohadillas: de PU (símil cuero)\n• Iluminación: luz LED (verde)\n• Compatibilidad: PS4 (conexión directa al joystick), PC y notebooks\n• Instalación: Plug & Play, no requiere drivers\n• Dimensiones: 18 x 9 x 20 cm",
+        "fuente": "https://www.kolke.net/productos/AURICULAR-GAMER-TROOPER-KGA-487-629285"
+    },
+    {
+        "grupo": "CONSUMIBLES/CARTUCHOS/ TINTAS||CARTUCHO GNEISS 196 AMARILLO P EPSON XP 201",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||CABLE HDMI KOLKE 1.2 MTS V1.4 C FILTRO KCC-2561",
+        "found": true,
+        "titulo": "Cable HDMI Kolke KCC-2561 1,2 m v1.4 con doble filtro",
+        "specs": "• Tipo de producto: Cable HDMI macho a macho\n• Modelo: KCC-2561\n• Version HDMI: 1.4\n• Resolucion soportada: hasta 1080p (Full HD)\n• Longitud: 1,2 metros\n• Filtros: 2 filtros de ferrita supresores de interferencia\n• Conductor: CCS (Copper Clad Steel), diametro exterior OD 7,0 mm\n• Conectores: HDMI tipo A macho en ambos extremos\n• Aplicaciones: TV, monitores, consolas, reproductores y PC con salida HDMI",
+        "fuente": "https://www.kolke.net/productos/Cable-HDMI-1.4V-4K-1.2m-KCC-2561-630171"
+    },
+    {
+        "grupo": "CONSUMIBLES/TONER||TONER GTC ML1640 P SAMSUNG ML1640 41-2240 41",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/USB||MOUSE GENIUS DX-120 USB",
+        "found": true,
+        "titulo": "Mouse Genius DX-120 USB optico blanco",
+        "specs": "• Tipo de producto: Mouse optico con cable\n• Modelo: Genius DX-120\n• Sensor: optico\n• Resolucion: 1200 DPI\n• Botones: 3 (izquierdo, derecho y rueda de scroll con clic)\n• Interfaz: USB tipo A\n• Longitud del cable: 1,5 metros\n• Dimensiones: 105 x 60 x 37 mm\n• Peso: aprox. 75 g\n• Diseno: ambidiestro, apto para zurdos y diestros\n• Compatibilidad: Windows 7 / 8 / 10 / 11 y macOS 10.8 o superior\n• Instalacion: plug and play, no requiere drivers\n• Color: blanco (linea disponible en negro, blanco, azul, rojo y verde)",
+        "fuente": "https://www.geniusnet.com/es/products/view/dx_120"
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||SOPORTE P TABLET Y NOTEBOOK PLEGABLE ALUMINIO",
+        "found": false
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||SOPORTE P TABLET Y NOTEBOOK PLEGABLE ALUMINIO PLA",
+        "found": false
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||SOPORTE UNIVERSAL P REJILLA MAGNETICO 15W",
+        "found": false
+    },
+    {
+        "grupo": "ADAPTADORES/AUDIO Y VIDEO||ADAPTADOR DVI DIGITAL A HDMI TP",
+        "found": false
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/PILAS/BATERIAS||CARGADOR DE PILAS NETMAK AA AAA USB SOPORTA 4 PILAS",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/PIN 3.5MM||AURICULARES KOLKE KAI-742 TIPO C",
+        "found": true,
+        "titulo": "Auriculares in-ear Kolke KAI-742 USB-C con micrófono",
+        "specs": "• Tipo de producto: Auriculares intrauditivos (in-ear) estéreo con cable\n• Conector: USB Tipo-C\n• Micrófono: incorporado, permite atender y cortar llamadas\n• Audio: sonido estéreo de alta calidad, sin pérdidas (señal digital)\n• Diseño: ergonómico, ajuste cómodo para uso prolongado\n• Compatibilidad: dispositivos con puerto USB-C (celulares, tablets y notebooks)\n• Colores disponibles: negro y blanco\n• Código de producto del fabricante: 630808",
+        "fuente": "https://www.kolke.net/productos/auricular-intrauditivo-stereo-con-micr%C3%B3fono-kai-742"
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||CABLE MINIPLUG MALLADO NEG BLA SA10 1.5MTS SEND+",
+        "found": true,
+        "titulo": "Cable auxiliar miniplug 3.5 mm Send+ SA10 1,5 m mallado",
+        "specs": "• Tipo de producto: Cable auxiliar de audio estéreo\n• Marca y modelo: Send+ SA10\n• Conectores: miniplug 3,5 mm macho en ambos extremos\n• Longitud: 1,5 metros\n• Revestimiento: cable mallado (textil trenzado) para mayor resistencia\n• Colores: negro y blanco\n• Uso: conectar celular, tablet o notebook a equipos de audio, parlantes o estéreo de auto",
+        "fuente": "https://esperanzarepuestos.com.ar/products/cable-auxiliar-3-5mm-send-sa10-1-5mt/"
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE PORTATIL NETMAK KIT KARAOKE RGB 6W 1 MICROFONO",
+        "found": true,
+        "titulo": "Parlante portátil karaoke Bluetooth Netmak Buddy (NM-BUDDY) con micrófono",
+        "specs": "• Tipo de producto: Parlante portátil Bluetooth con función karaoke y micrófono incluido\n• Potencia de salida: 5 W\n• Conectividad: Bluetooth 5.3\n• Entradas adicionales: auxiliar 3,5 mm, puerto USB y lector de tarjeta micro SD\n• Batería: recargable de 3,7 V / 800 mAh\n• Carga: puerto USB-C (cable incluido)\n• Iluminación: luces LED con 2 efectos\n• Efectos de voz: cambiador de voz para karaoke\n• Micrófono: 1 micrófono karaoke incluido\n• Dimensiones: 10 x 7 x 9 cm",
+        "fuente": "https://latorretecno.com/producto/parlante-netmak-karaoke-bluetooth-nm-buddy/"
+    },
+    {
+        "grupo": "ADAPTADORES/EXTRAS||ADAPTADOR TIPO C A AUX Y CARGA IBEK",
+        "found": true,
+        "titulo": "Adaptador IBEK IK-A009 USB-C a auricular 3.5 mm + carga rápida PD",
+        "specs": "• Tipo de producto: Adaptador USB Tipo-C 2 en 1 (audio + carga)\n• Marca y modelo: IBEK IK-A009\n• Entrada: conector USB Tipo-C macho al dispositivo\n• Salidas: jack auxiliar 3,5 mm para auriculares + puerto USB Tipo-C hembra para carga\n• Función simultánea: permite escuchar audio y cargar el equipo al mismo tiempo\n• Carga: compatible con carga rápida PD (Power Delivery)\n• Compatibilidad: celulares, tablets y notebooks con puerto USB-C\n• Código de barras: 7790839923610",
+        "fuente": "https://electrogamer.com.ar/product/adaptador-p-auricular-3-5mm-y-cargador-type-c-carga-rapida-pd-ik-a009-ibek/"
+    },
+    {
+        "grupo": "PARLANTES/PORTATIL||PARLANTE PORTATIL X-808 ASTRONAUTA RGB",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||ADAPTADOR DISPLAY PORT A VGA NETMAK 1080P",
+        "found": true,
+        "titulo": "Netmak NM-C105 - Adaptador conversor DisplayPort a VGA 1080p",
+        "specs": "• Tipo de producto: Adaptador conversor de video DisplayPort a VGA\n• Marca y modelo: Netmak NM-C105\n• Conector de entrada: DisplayPort macho (tamaño estándar)\n• Conector de salida: VGA D-Sub 15 pines hembra\n• Resolución máxima: 1920 x 1080 (1080p) a 60 Hz\n• Sentido de conversión: unidireccional (DisplayPort a VGA, no reversible)\n• Longitud del cable: 20 cm\n• Alimentación: no requiere fuente externa, se alimenta por el puerto DisplayPort\n• Audio: no transporta audio (VGA es solo señal de video)\n• Instalación: Plug and Play, no requiere drivers\n• Compatibilidad: Windows, Mac y Linux\n• Peso: 60 g aprox.",
+        "fuente": "https://pccore.com.ar/producto/conversor-netmak-display-porti-a-vga-1080p-nm-c105/"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/ESTABILIZADORES||PROLONGADOR LAMBO TECH PD + 4 USB",
+        "found": false
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH NETMAK LEVEL",
+        "found": true,
+        "titulo": "Netmak NM-LEVEL - Smartwatch Level Negro",
+        "specs": "• Tipo de producto: Reloj inteligente (smartwatch) deportivo\n• Marca y modelo: Netmak NM-LEVEL\n• Pantalla: táctil de 1,50 pulgadas, resolución 240 x 240 píxeles\n• Conectividad: Bluetooth 5.4\n• Batería: 180 mAh con carga magnética (cable incluido)\n• Sensores de salud: ritmo cardíaco, oxígeno en sangre (SpO2), presión arterial y monitoreo de sueño\n• Funciones deportivas: podómetro, kilómetros recorridos, conteo de calorías y cronómetro\n• Llamadas: manos libres, permite atender y recibir llamadas desde el reloj\n• Funciones extra: asistente de voz, control de música, notificaciones, alarma y clima\n• Resistencia: protección contra lluvia, transpiración y polvo\n• Compatibilidad: Android e iOS mediante la app Hryfine\n• Contenido de la caja: reloj, malla de silicona, cable de carga magnético y manual en español",
+        "fuente": "https://metodosinformatica.com/reloj-smart-bt-5-0-nm-level-netmak.html"
+    },
+    {
+        "grupo": "CABLES/CELULAR||CABLE USB IBEK 4 EN 1 1MT",
+        "found": false
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/NOTEBOOKS/ PC/ CONSOLAS||CARGADOR UNIVERSAL P NOTEBOOK OM 120W",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/PC||CABLE DE RED INT.CO CAT 6 20 MTS",
+        "found": true,
+        "titulo": "IntCo UTP-20M-CAT 6 - Cable de red UTP Cat 6 RJ45 de 20 metros",
+        "specs": "• Tipo de producto: Cable de red (patch cord) armado para redes Ethernet\n• Marca y modelo: IntCo UTP-20M-CAT 6\n• Categoría: CAT 6\n• Tipo de cable: UTP, par trenzado sin blindaje\n• Longitud: 20 metros\n• Conectores: fichas RJ45 en ambos extremos, viene armado y listo para usar\n• Velocidad soportada: hasta 1 Gbps (redes Gigabit Ethernet)\n• Color: gris\n• Construcción: diseño flexible que resiste el quiebre al doblarse, apto para uso frecuente\n• Uso previsto: interior, para conectar PC, routers, switches, televisores, cámaras IP y consolas\n• Rendimiento: superior al de cables CAT 5 en estabilidad y velocidad",
+        "fuente": "https://int-co.com.ar/product/cable-de-red-utp-cat6-20-metros-utp20m-cat-6/"
+    },
+    {
+        "grupo": "BASES||BASE CARGADORA P GAMEPAD DE PS5 DUAL",
+        "found": false
+    },
+    {
+        "grupo": "ADAPTADORES/AUDIO Y VIDEO||CARPLAY SMART BOX ANDROID AUTO WIFI 6",
+        "found": false
     }
 ]
