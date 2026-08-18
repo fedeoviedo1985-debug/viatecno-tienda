@@ -6654,5 +6654,284 @@
     {
         "grupo": "ADAPTADORES/AUDIO Y VIDEO||CARPLAY SMART BOX ANDROID AUTO WIFI 6",
         "found": false
+    },
+    {
+        "grupo": "GAMEPAD/ ACCESORIOS GAMER/PC||GAMEPAD LOGITECH F710 INALAMBRICO P PC",
+        "found": true,
+        "titulo": "Logitech F710 Wireless Gamepad - Joystick inalámbrico 2.4 GHz para PC",
+        "specs": "• Tipo de producto: Gamepad (joystick) inalámbrico para PC\n• Conexión: inalámbrica mediante nano receptor USB (USB 1.1 Full Speed)\n• Alcance inalámbrico: hasta 10 m (30 pies)\n• Controles: dos joysticks analógicos, cruceta D-pad, botones de acción y gatillos/botones de hombro radiales\n• Vibración: sí, feedback de vibración dual\n• Modos de entrada: selector XInput / DirectInput (VID_046D&PID_C21F en XInput; PID_C219 en DirectInput)\n• Alimentación: 2 pilas AA alcalinas\n• Dimensiones del gamepad: 142 mm (ancho) x 98 mm (profundidad) x 75 mm (alto)\n• Peso con pilas: 285 g\n• Receptor: 14,4 x 18,7 x 6,1 mm, 1,8 g\n• Compatibilidad: PC (Windows). No compatible con consolas Xbox 360",
+        "fuente": "https://support.logi.com/hc/en-hk/articles/360023465553-Logitech-Wireless-Gamepad-F710-Technical-Specifications"
+    },
+    {
+        "grupo": "TECLADOS/GAMERS||TECLADO LOGITECH G710 MECANICO RETROILUMINADO",
+        "found": true,
+        "titulo": "Logitech G710+ Teclado Mecánico Gamer Retroiluminado (Cherry MX Brown)",
+        "specs": "• Tipo de producto: teclado mecánico gamer con cable, retroiluminado\n• Switches: Cherry MX Brown mecánicos con amortiguadores (dampers)\n• Retroiluminación: color único con zonificación (control de brillo por zonas)\n• Teclas programables: 6 teclas G, 3 teclas M y 1 tecla MR para macros\n• Controles adicionales: teclas multimedia y control de volumen; indicadores de Game Mode, Bloq Mayús, Bloq Num y Bloq Despl\n• Conexión: USB 2.0 con cable (High-speed)\n• Puerto adicional: 1 puerto USB pass-through integrado\n• Longitud del cable: 2 m (6,6 pies)\n• Dimensiones: 508 mm (largo) x 220 mm (profundidad) x 38 mm (alto)\n• Peso: 1460 g\n• Número de parte: 920-003887 (M/N Y-U0018)\n• Compatibilidad: PC y Mac vía USB",
+        "fuente": "https://support.logi.com/hc/en-001/articles/360024548974-G710-Mechanical-Gaming-Keyboard-Technical-Specifications"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/USB||AURICULARES LOGITECH H390 USB",
+        "found": true,
+        "titulo": "Logitech H390 - Auriculares USB de vincha con micrófono con cancelación de ruido",
+        "specs": "• Tipo de producto: auriculares de vincha (headset) estéreo con micrófono, para PC\n• Conexión: USB-A (cable con conector USB)\n• Parlantes: drivers de 30 mm\n• Respuesta de frecuencia (auricular): 20 Hz - 20 kHz\n• Impedancia de entrada: 32 ohm\n• Sensibilidad del auricular: 94 dBV/Pa +/- 3 dB\n• Micrófono: bidireccional con cancelación de ruido, brazo giratorio\n• Respuesta de frecuencia del micrófono: 100 Hz - 10 kHz\n• Sensibilidad del micrófono: -17 dBV/Pa +/- 4 dB\n• Controles en línea: volumen + / volumen - y silencio de micrófono\n• Almohadillas: leatherette acolchadas\n• Longitud del cable: 1,9 m\n• Peso: 197 g\n• Voltaje de operación: 4,75 a 5,25 VDC",
+        "fuente": "https://support.logi.com/hc/en-nz/articles/360024878073-Specifications-USB-Headset-H390"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULAR LOGITECH H111 C MIC",
+        "found": true,
+        "titulo": "Logitech H111 - Auriculares estéreo de vincha con micrófono, plug 3.5 mm",
+        "specs": "• Tipo de producto: auriculares de vincha (headset) estéreo con micrófono\n• Conexión: un único plug de 3,5 mm (audio + micrófono)\n• Respuesta de frecuencia (auricular): 20 Hz - 20 kHz\n• Impedancia de entrada: 32 ohm\n• Sensibilidad del auricular: 100 dB +/- 3 dB\n• Micrófono: brazo giratorio (rotating boom) con cancelación de ruido\n• Respuesta de frecuencia del micrófono: 100 Hz - 16.000 Hz\n• Sensibilidad del micrófono: -58 dBV/µBar, -38 dBV/Pa +/- 4 dB\n• Diseño: vincha ajustable sobre la cabeza, almohadillas acolchadas circumaurales, indicación L/R\n• Longitud del cable: 2,35 m\n• Dimensiones: 210 mm (ancho) x 160 mm (alto) x 50 mm (profundidad)\n• Peso: 73,2 g\n• Modelo (M/N): A-00021",
+        "fuente": "https://support.logi.com/hc/en-150/articles/360023464233-Stereo-Headset-H111-Technical-Specifications"
+    },
+    {
+        "grupo": "TECLADOS/INALAMBRICOS||TECLADO Y MOUSE LOGITECH MK345 COMFORT",
+        "found": true,
+        "titulo": "Logitech MK345 Comfort - Combo inalámbrico de teclado y mouse 2.4 GHz",
+        "specs": "• Tipo de producto: combo inalámbrico de teclado tamaño completo + mouse óptico\n• Conexión: tecnología inalámbrica Logitech Advanced 2.4 GHz con receptor USB\n• Teclado: tamaño completo con teclado numérico, apoyamanos texturado, diseño resistente a derrames (probado hasta 60 ml), acabado brillante e indicador luminoso de Bloq Mayús\n• Teclas de función: 12 teclas F mejoradas para control multimedia (silenciar, saltar canción, pausar video)\n• Mouse: óptico para diestros, rueda de desplazamiento grande, seguimiento suave y preciso, indicador de batería baja\n• Baterías: 2 pilas AAA en el teclado y 1 pila AA en el mouse (preinstaladas)\n• Duración de batería: hasta 36 meses el teclado y hasta 18 meses el mouse\n• Contenido de la caja: teclado inalámbrico, mouse inalámbrico, receptor USB, pilas y documentación\n• Requisitos del sistema: Windows Vista / 7 / 8 o superior, Chrome OS y puerto USB disponible\n• Garantía del fabricante: 2 años",
+        "fuente": "https://www.helptechco.com/files/pdf_files/920-006481_PDF.pdf"
+    },
+    {
+        "grupo": "MOUSE/INALAMBRICOS||MOUSE LOGITECH M280 WIRELESS",
+        "found": true,
+        "titulo": "Logitech M280 - Mouse inalámbrico 2.4 GHz con nano receptor (rojo)",
+        "specs": "• Tipo de producto: mouse óptico inalámbrico para diestros\n• Sensor: óptico, resolución máxima 1000 dpi (sin ajuste de dpi por hardware ni software)\n• Botones: clic izquierdo, clic derecho y botón de rueda (scroll vertical estándar)\n• Conexión inalámbrica: 2,4 GHz con nano receptor USB (USB 2.0 high-speed)\n• Alcance: hasta 10 metros (30 pies)\n• Batería: 1 pila AA alcalina reemplazable, duración de hasta 18 meses\n• Dimensiones: 106,3 mm (largo) x 67,9 mm (ancho) x 38,4 mm (alto)\n• Peso: 70 g sin batería\n• Color: rojo\n• Compatibilidad: Windows, Mac OS 10.5 o superior, Chrome OS y Linux (kernel 2.6+)\n• Número de parte: 910-004286",
+        "fuente": "https://support.logi.com/hc/sv/articles/360023307234-Logitech-Wireless-Mouse-M280-M320-M275-Technical-Specifications"
+    },
+    {
+        "grupo": "MOUSE/INALAMBRICOS||MOUSE LOGITECH M317",
+        "found": true,
+        "titulo": "Logitech M317 - Mouse inalámbrico 2.4 GHz con nano receptor USB",
+        "specs": "• Tipo de producto: mouse óptico inalámbrico compacto, ambidiestro\n• Sensor: seguimiento óptico de alta precisión, 1000 dpi\n• Botones: 3 (clic izquierdo, clic derecho y clic central) con rueda de desplazamiento\n• Conexión inalámbrica: 2,4 GHz (versiones Unifying y no Unifying) con nano receptor USB 2.0\n• Alcance: hasta 10 metros (33 pies)\n• Batería: 1 pila AA reemplazable, duración aproximada de 12 meses\n• Dimensiones: 95 mm (largo) x 55 mm (ancho) x 38,6 mm (alto)\n• Peso: 84 g con batería\n• Compatibilidad: Windows 10 / 11 o superior, macOS 10.5 o superior, ChromeOS y Linux kernel 2.6+\n• Contenido: mouse inalámbrico, receptor USB, pila AA preinstalada y documentación\n• Número de parte: 910-003245",
+        "fuente": "https://support.logi.com/hc/en-150/articles/360023306474-Specification-Wireless-Mouse-M317"
+    },
+    {
+        "grupo": "MOUSE/INALAMBRICOS||PRESENTADOR LOGITECH R400 LASER",
+        "found": true,
+        "titulo": "Logitech R400 - Presentador inalámbrico con puntero láser rojo",
+        "specs": "• Tipo de producto: presentador inalámbrico (control remoto para presentaciones) con puntero láser\n• Puntero láser: Clase 2, luz roja visible de 640-660 nm\n• Conexión inalámbrica: 2,4 GHz con receptor USB (Full Speed, USB 2.0)\n• Alcance: hasta 15 metros (50 pies)\n• Controles: botón láser, anterior, siguiente, F5/ESC (iniciar/salir de la presentación), pantalla en negro y llave de encendido/apagado\n• Alimentación: 2 pilas AAA alcalinas reemplazables (no recargables)\n• Duración de batería: aproximadamente 13 meses\n• Dimensiones del presentador: 115,5 mm (largo) x 37,8 mm (ancho) x 27,4 mm (alto)\n• Peso del presentador: 57 g con pilas\n• Receptor: 58,6 x 16,5 x 7,9 mm, 6 g\n• Compatibilidad: Windows 10 / 11 o superior; soporte mediante software Logi Options+",
+        "fuente": "https://support.logi.com/hc/en-001/articles/360023466513-R400-Technical-Specifications"
+    },
+    {
+        "grupo": "TECLADOS/USB||TECLADO Y MOUSE LOGITECH MK120 USB",
+        "found": true,
+        "titulo": "Logitech MK120 - Combo de teclado y mouse con cable USB (K120 + M100)",
+        "specs": "• Tipo de producto: combo con cable de teclado K120 + mouse óptico M100\n• Conexión: USB 2.0 en ambos dispositivos (low-speed). Teclado VID_PID 046D_C31C, mouse 046D_C05A\n• Teclado: tamaño completo con teclado numérico\n• Indicadores del teclado: luces de Bloq Mayús, Bloq Num y Bloq Despl\n• Dimensiones del teclado: 450 mm (ancho) x 155 mm (profundidad) x 23,5 mm (alto)\n• Peso del teclado: 550 g\n• Mouse: sensor óptico de luz visible roja, resolución máxima 1000 dpi (no ajustable), rueda de desplazamiento estándar\n• Dimensiones del mouse: 113 mm (largo) x 62 mm (ancho) x 38 mm (alto)\n• Peso del mouse: 90 g\n• Compatibilidad: Windows (XP / Vista / 7 o posterior) y Linux kernel 2.6+\n• Modelo del combo: Y-U0009",
+        "fuente": "https://support.logi.com/hc/en-ch/articles/360023302094-MK120-Technical-Specifications"
+    },
+    {
+        "grupo": "CABLES/PC||CABLE TREBOL A 220V P NOTEBOOK",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/USB||MOUSE LOGITECH M90 USB",
+        "found": true,
+        "titulo": "Logitech M90 - Mouse óptico con cable USB, ambidiestro",
+        "specs": "• Tipo de producto: mouse óptico con cable, de tamaño completo\n• Forma: ambidiestra (apto para diestros y zurdos)\n• Sensor: seguimiento óptico de alta definición, 1000 dpi\n• Botones: 2 botones (clic izquierdo y derecho) más rueda de desplazamiento\n• Conexión: USB tipo A, alimentación por el mismo cable\n• Instalación: plug and play, no requiere instalar software\n• Peso: 90 g\n• Compatibilidad: Windows XP / Vista / 7 o posterior, macOS X 10.4 o superior y Linux\n• Requisitos: puerto USB disponible\n• Contenido: mouse y documentación de usuario\n• Garantía del fabricante: 3 años\n• Número de parte de esta variante (negro): 910-004053",
+        "fuente": "https://content.storefront7.co.za/stores/feed-library/TarsusPortal/910-001793/documents/4260489.pdf"
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||CABLE RCA A RCA 3 CANALES VIDEO Y AUDIO",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/USB||MOUSE LOGITECH M100 USB",
+        "found": true,
+        "titulo": "Mouse Logitech M100 USB Óptico con Cable - Gris",
+        "specs": "• Tipo de producto: Mouse óptico con cable\n• Conexión: USB, plug and play (no requiere software)\n• Sensor: Óptico LED rojo visible\n• Resolución: 1000 DPI nominal (rango 893 a 1208 DPI)\n• Botones: 3 (clic izquierdo, clic derecho y clic central sobre la rueda de desplazamiento)\n• Rueda de desplazamiento: Sí\n• Diseño: Tamaño completo, ambidiestro (apto para diestros y zurdos)\n• Largo del cable: 180 cm\n• Dimensiones: 113 mm (largo) x 62 mm (ancho) x 38 mm (alto)\n• Peso: 90 g\n• Compatibilidad: Windows, macOS, Chrome OS y Linux\n• Color: Gris",
+        "fuente": "https://support.logi.com/hc/en-ch/articles/360023466193-M100-Technical-Specifications"
+    },
+    {
+        "grupo": "TECLADOS/USB||TECLADO LOGITECH K120 USB",
+        "found": true,
+        "titulo": "Teclado Logitech K120 USB con Cable - Tamaño Completo",
+        "specs": "• Tipo de producto: Teclado con cable de tamaño completo\n• Conexión: USB (corded), USB 1.1 Low-Speed - plug and play sin software\n• Distribución: Tamaño completo con teclado numérico\n• Teclas: Perfil bajo, silenciosas y de recorrido suave\n• Resistencia a derrames: Sí, diseño resistente a salpicaduras\n• Indicadores LED: Bloq Mayús (Caps Lock), Bloq Num (Num Lock) y Bloq Despl (Scroll Lock)\n• Patas de inclinación ajustables: Sí\n• Largo del cable: 1,5 m (5 pies)\n• Dimensiones: 450 mm (ancho) x 155 mm (profundidad) x 23,5 mm (alto)\n• Peso: 550 g\n• Compatibilidad: Windows (XP en adelante) y Linux (kernel 2.6+)\n• Contenido de la caja: Teclado y documentación del usuario",
+        "fuente": "https://support.logi.com/hc/en-us/articles/360023465193-K120-TAA-Technical-Specifications"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR APPLE ORIGINAL USB-C A2245 20 WATT",
+        "found": true,
+        "titulo": "Cargador Apple Original USB-C 20W - Adaptador de Corriente A2245",
+        "specs": "• Tipo de producto: Adaptador de corriente (cargador de pared) original Apple\n• Potencia de salida: 20 W\n• Puerto: 1 x USB-C\n• Modelo: A2245 (variante regional del adaptador Apple de 20 W, con ficha para Argentina)\n• Carga rápida: Sí, permite carga rápida en iPhone 8 o posterior\n• Compatibilidad: iPhone 8 o posterior, iPad y iPad Pro con puerto USB-C, Apple Watch y cualquier dispositivo con entrada USB-C\n• Uso: Hogar, oficina o viaje\n• Contenido de la caja: Únicamente el adaptador de corriente USB-C de 20 W\n• Cable: No incluye cable, se vende por separado (USB-C a Lightning o USB-C a USB-C según el dispositivo)",
+        "fuente": "https://www.macstation.com.ar/shop/mwvu3le-a-cargador-usb-c-de-20-w-de-apple-90908"
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES FUJITA PRO 6",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/IN-EAR/BLUETOOTH||AURICULARES LENOVO X15 PRO II NEGRO BLUETOOTH",
+        "found": false
+    },
+    {
+        "grupo": "SMART WATCH/ BAND||SMARTWATCH REDMI WATCH 5 ACTIV BLANCO LLAMADAS 5AT",
+        "found": true,
+        "titulo": "Smartwatch Xiaomi Redmi Watch 5 Active - Llamadas Bluetooth, 5 ATM",
+        "specs": "• Tipo de producto: Smartwatch (reloj inteligente)\n• Pantalla: LCD IPS de 2\" con resolución 320 x 385 px (~250 ppi) y brillo pico de 500 nits\n• Sistema: Xiaomi HyperOS\n• Llamadas Bluetooth: Sí, con altavoz integrado y reducción de ruido por doble micrófono\n• Bluetooth: 5.3 (A2DP, LE)\n• Batería: 470 mAh, hasta 18 días de autonomía en uso típico\n• Resistencia al agua: 5 ATM (la ficha de GSMArena la clasifica como IPX8)\n• Sensores: Acelerómetro, sensor de frecuencia cardíaca y sensor de SpO2 (oxígeno en sangre)\n• Funciones de salud: Monitoreo de frecuencia cardíaca, SpO2, sueño, pasos y calorías\n• Modos deportivos: Más de 140\n• Dimensiones: 49,1 x 40,4 x 11,4 mm\n• Peso: 42,2 g\n• Color: Blanco\n• Fecha de lanzamiento: Septiembre de 2024",
+        "fuente": "https://www.gsmarena.com/xiaomi_redmi_watch_5_active-13286.php"
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||GIMBAL STICK Q08",
+        "found": false
+    },
+    {
+        "grupo": "ACCESORIOS VARIOS||MALLA P XIAOMI MI BAND 6 VARIOS COLORES",
+        "found": false
+    },
+    {
+        "grupo": "TELEFONOS/DE LINEA/INALAMBRICO||TELEFONO INTELBRAS INALAMBRICO TS 40ID",
+        "found": true,
+        "titulo": "Teléfono Inalámbrico Intelbras TS 40 ID - DECT 6.0 con Identificador de Llamadas",
+        "specs": "• Tipo de producto: Teléfono inalámbrico digital de línea fija\n• Tecnología: DECT 6.0, banda 1.910 a 1.920 GHz\n• Identificador de llamadas: Sí, compatible con estándares DTMF y FSK\n• Display: Pantalla monocromática alfanumérica en el auricular, con indicadores LED en base y auricular\n• Agenda: Hasta 70 contactos (nombre y número)\n• Rediscado: Lista de los últimos 10 números\n• Registro de llamadas: 35 entradas\n• Expansión: Admite hasta 6 auriculares adicionales (base + 6 ramales)\n• Intercomunicador (intercom) entre auriculares: Sí\n• Función pager (localizar auricular): Sí\n• Silenciar micrófono (mute): Sí\n• Despertador y reloj con calendario: Sí\n• Viva-voz: No (esta versión ID no incluye altavoz manos libres)\n• Batería: Recargable de 300 mAh\n• Autonomía: Hasta 9 horas en conversación y 96 horas en espera\n• Alimentación: Fuente de 7,5 V CA",
+        "fuente": "https://manualpdf.com.br/intelbras/ts-40-id/manual"
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/PC/PIN 3.5MM||AURICULARES HYPERX CLOUD STINGER PS4",
+        "found": true,
+        "titulo": "Auriculares Gamer HyperX Cloud Stinger para PS4 / PS5 - HX-HSCSS-BK/AM",
+        "specs": "• Tipo de producto: Auriculares gamer con vincha, circumaurales (over-ear) de diseño cerrado\n• Modelo / part number: HX-HSCSS-BK/AM (versión licenciada para PlayStation 4 y PlayStation 5)\n• Transductores: Dinámicos de 50 mm con imanes de neodimio\n• Respuesta de frecuencia: 18 Hz a 23.000 Hz\n• Impedancia: 30 ohm\n• Nivel de presión sonora (SPL): 102 dB\n• Distorsión armónica total (THD): menor o igual a 2%\n• Potencia máxima de entrada: 500 mW\n• Micrófono: Boom con cancelación de ruido, patrón unidireccional\n• Respuesta de frecuencia del micrófono: 50 Hz a 18.000 Hz\n• Sensibilidad del micrófono: -40 dB\n• Silenciado del micrófono: Girando el brazo hacia arriba (swivel-to-mute)\n• Control de volumen: Integrado en el auricular\n• Auriculares rotativos 90°: Sí\n• Almohadillas: Espuma viscoelástica (memory foam) con revestimiento de cuero sintético\n• Estructura: Vincha de acero con ajuste deslizante\n• Conexión: Cableada, miniplug 3,5 mm\n• Largo del cable: 1,3 m\n• Peso: 275 g\n• Compatibilidad: PS4, PS5, PC, Mac y Xbox One",
+        "fuente": "https://www.manua.ls/hyperx/cloud-stinger/specifications"
+    },
+    {
+        "grupo": "BASES||BASE KOLKE C COOLER KVC-770 HASTA 15.6\" 6 COOLERS",
+        "found": true,
+        "titulo": "Base Cooler Kolke KVC-770 para Notebook hasta 15.6\" con 6 Ventiladores y Soporte para Celular",
+        "specs": "• Tipo de producto: Base refrigerante (cooler) para notebook con soporte para celular\n• Ventiladores: 6 unidades de 6 cm\n• Velocidad: 2.400 a 3.200 RPM, regulable en 6 modos\n• Caudal de aire: 63 CFM\n• Display: Pantalla LCD para control de la velocidad de ventilación\n• Compatibilidad: Notebooks y tablets de 9\" hasta 15,6\"\n• Puertos USB: 2 puertos USB 2.0 adicionales para conectar periféricos\n• Ángulos de inclinación: 5 posiciones, de 16° a 32°\n• Nivel de ruido: 25 a 28 dBA\n• Iluminación LED: Sí\n• Superficie: Malla metálica, con topes antideslizantes frontales\n• Soporte lateral para celular: Sí\n• Alimentación: Por USB, 5 V CC / 5 W (no requiere fuente externa)\n• Dimensiones: 36 x 27 x 3,2 cm\n• Peso: 700 g\n• Vida útil de los ventiladores: 30.000 horas\n• Contenido de la caja: Base cooler y cable USB de 55 cm",
+        "fuente": "https://www.kolke.net/productos/soporte-cooler-para-notebook-6-ventiladores-y-soporte-para-celular-kvc-770"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE GENIUS G-PAD 230S",
+        "found": true,
+        "titulo": "Mouse Pad Genius G-Pad 230S",
+        "specs": "• Tipo de producto: Mouse pad (alfombrilla para mouse)\n• Marca / modelo: Genius G-Pad 230S\n• Medidas: 230 x 190 x 2,5 mm\n• Superficie: micro textura suave, resistente a derrames\n• Base: goma antideslizante\n• Bordes: costura reforzada para mayor durabilidad\n• Peso: aprox. 33,8 g\n• Colores de la línea: negro y gris-azul\n• Contenido de la caja: mouse pad G-Pad 230S",
+        "fuente": "https://www.geniusnet.com/es/products/view/g_pad_230s"
+    },
+    {
+        "grupo": "CABLES/AUDIO Y VIDEO||CABLE OPTICO NETMAK 2MTS",
+        "found": true,
+        "titulo": "Cable Óptico Digital Toslink Netmak NM-C101 - 2 metros",
+        "specs": "• Tipo de producto: Cable de audio óptico digital (fibra óptica)\n• Marca / modelo: Netmak NM-C101\n• Conectores: Toslink a Toslink\n• Longitud: 2 metros\n• Aplicaciones: conectar reproductores de DVD y CD, TV digital, consolas de juegos y otros equipos con salida de audio digital a dispositivos de sonido como home theater\n• Beneficios declarados por el fabricante: reduce la distorsión en la señal de audio, mantiene la señal más estable y optimiza el rendimiento de la señal de sonido\n• EAN: 7792641881010",
+        "fuente": "https://federsoft.com.ar/productos/cable-optico-toslink-netmak-nm-c101-2-metros/"
+    },
+    {
+        "grupo": "ADAPTADORES/ELECTRICOS||ADAPTADOR DE ENCHUFE AMERICANO GRANDE",
+        "found": false
+    },
+    {
+        "grupo": "CONSUMIBLES/CARTUCHOS/ TINTAS||CARTUCHO GTC 73A P EPSON C79",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo GTC para Epson 73 (T073) Amarillo",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (compatible, no es original Epson)\n• Marca: GTC\n• Equivalencia: Epson 73 / T073\n• Color: amarillo\n• Tipo: no recargable\n• SKU del fabricante: 020ET73GTC6G\n• Impresoras compatibles: Epson Stylus C79 / C90 / C92 / C110 / CX3900 / CX3905 / CX4900 / CX4905 / CX5500 / CX5501 / CX5505 / CX5600 / CX5900 / CX6900F / CX7300 / CX7310 / CX8300 / CX9300Fax / T10 / T11 / T20 / T20E / T21 / TX100 / TX101 / TX105\n• Peso: 0,04 kg",
+        "fuente": "https://gtcshop.com.ar/productos/cartucho-alternativo-gtc-para-epson-t73/"
+    },
+    {
+        "grupo": "ADAPTADORES/OTG||CABLE LIGHTNING A MINIPLUG 1MT",
+        "found": false
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE KOLKE KED-808 C GEL",
+        "found": true,
+        "titulo": "Mouse Pad Kolke KED-808 ergonómico con apoyamuñeca de gel",
+        "specs": "• Tipo de producto: Mouse pad ergonómico con apoyamuñeca de gel\n• Marca / modelo: Kolke KED-808 (código 631033)\n• Medidas: 22 x 24,5 x 0,4 cm\n• Materiales: tela en la superficie y gel en el apoyamuñeca\n• Base: antideslizante\n• Superficie suave, pensada para un deslizamiento fluido del mouse\n• Beneficios: mejora el control y la precisión del mouse; reduce la fatiga muscular y los dolores de muñeca; ayuda a prevenir lesiones por esfuerzo repetitivo (L.E.R.)\n• Compatibilidad: mouse ópticos y láser",
+        "fuente": "https://www.kolke.net/productos/mouse-pad-ergon%C3%B3mico-de-gel-ked-808"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE KOLKE KED-151 NEGRO 22X20",
+        "found": true,
+        "titulo": "Mouse Pad Kolke KED-151 Negro",
+        "specs": "• Tipo de producto: Mouse pad de diseño clásico\n• Marca / modelo: Kolke KED-151 (código 520016)\n• Medidas: 22 x 20 x 0,3 cm\n• Color: negro\n• Base: antideslizante\n• Compatibilidad: mouse ópticos y láser\n• Uso: hogar u oficina",
+        "fuente": "https://www.kolke.net/productos/MOUSE-PAD-KED-151-520016"
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE HP M270 USB 6 BOTONES 2400 DPI",
+        "found": true,
+        "titulo": "Mouse Gamer HP M270 USB 6 botones 2400 DPI",
+        "specs": "• Tipo de producto: Mouse gamer con cable\n• Marca / modelo: HP M270\n• Conexión: cable USB\n• Sensor: óptico\n• Resolución: 4 niveles de DPI seleccionables — 800 / 1200 / 1600 / 2400 DPI\n• Botones: 6\n• Rueda de scroll con textura antideslizante\n• Iluminación: retroiluminación LED con efecto breathing\n• Largo del cable: 1,6 m\n• Medidas: 130 x 67,2 x 35 mm\n• Diseño ergonómico\n• Sistemas operativos: Windows XP / Vista / 7 / 8 / 10\n• EAN: 6948391225609 / 6948391225616",
+        "fuente": "https://www.langtecnologia.com.ar/mouse/gamer/mouse-gamer-m270-800---2400-dpi-gris-hp-1781.html"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE KOLKE KED-150 C GOMA ESPUMA",
+        "found": true,
+        "titulo": "Mouse Pad Kolke KED-150 ergonómico con apoyamuñeca",
+        "specs": "• Tipo de producto: Mouse pad ergonómico con apoyamuñeca\n• Marca / modelo: Kolke KED-150 (código 520015)\n• Color: negro\n• Base: antideslizante\n• Diseño ergonómico: el apoyamuñeca previene la fatiga muscular y ayuda a evitar lesiones y esfuerzos repetitivos\n• Mejora la precisión en el uso del mouse\n• Uso: hogar u oficina",
+        "fuente": "https://www.kolke.net/productos/MOUSE-PAD-ERGON%C3%93MICO-KED-150-520015"
+    },
+    {
+        "grupo": "BASES||BASE KOLKE C COOLER KVC-585 HASTA 17\"",
+        "found": true,
+        "titulo": "Base Notebook Kolke KVC-585 con Cooler 1 Ventilador hasta 17\"",
+        "specs": "• Tipo de producto: Base refrigerante (cooler) para notebook\n• Compatibilidad: notebooks de 9\" a 17\"\n• Ventiladores: 1 ventilador de 160 x 160 x 20 mm\n• Flujo de aire: 53 CFM\n• Nivel de ruido: 19 dB (funcionamiento silencioso)\n• Altura: 5 niveles de altura ajustable\n• Alimentación: 5V DC por USB\n• Dimensiones: 370 x 265 x 55 mm\n• Peso: 850 g",
+        "fuente": "https://www.kolke.net/productos/Cooler-1-ventilador--KVC-585-630253"
+    },
+    {
+        "grupo": "CARGADORES/FUENTES/CELULARES/TABLETS||CARGADOR XIAOMI 33W TIPO C Y USB",
+        "found": true,
+        "titulo": "Cargador Xiaomi Mi 33W Wall Charger USB-C + USB-A Blanco",
+        "specs": "• Tipo de producto: Cargador de pared (fuente) con carga rápida\n• Potencia máxima: 33 W\n• Puertos: 1x USB-C + 1x USB-A\n• Entrada: 90~264 V CA, 47/63 Hz, 1,1 A\n• Salida USB-C: 5V/3A, 9V/3A, 11V/3A, 12V/2,5A, 15V/2A, 20V/1,65A — 33 W máx.\n• Salida USB-A: 5V/3A, 9V/3A, 12V/2,25A — 27 W máx.\n• Compatible con carga rápida USB Power Delivery (PD) y Quick Charge\n• Permite cargar dos dispositivos en simultáneo\n• Dimensiones: 83,7 x 48 x 28 mm\n• Color: Blanco\n• Contenido: cargador, manual de usuario y certificado de garantía",
+        "fuente": "https://mistore.pk/pages/mi-33w-wall-charger-type-a-type-c-specs"
+    },
+    {
+        "grupo": "CONECTIVIDAD/PLACAS RED/ BLUETOOTH/ SONIDO/ VIDEO||PLACA BLUETOOTH V5.0 USB",
+        "found": false
+    },
+    {
+        "grupo": "AURICULARES/VINCHA/CELULAR/MP3/INALAMBRICO||AURICULARES NETMAK VOLT NEGRO 10HS BT MICRO SD",
+        "found": true,
+        "titulo": "Auriculares Vincha Bluetooth Netmak NM-VOLT Negro con Micro SD",
+        "specs": "• Tipo de producto: Auriculares de vincha (over-ear) inalámbricos con modo cableado\n• Conectividad: Bluetooth 5.0 + EDR\n• Uso dual: inalámbrico por Bluetooth o con cable auxiliar 3.5 mm\n• Ranura para tarjeta micro SD: sí (reproducción directa de música)\n• Driver / bocina: 40 mm\n• Sensibilidad: 105 dB\n• Impedancia: 32 Ohm\n• Micrófono incorporado: sí (manos libres)\n• Batería: 360 mAh recargable\n• Autonomía: aprox. 10 horas de uso\n• Puerto de carga: USB Tipo C\n• Alimentación: 5 Vcc 1 A\n• Almohadillas acolchadas y vincha ajustable\n• Color: Negro\n• Contenido: auricular, cable de carga, cable auxiliar 3.5 mm y manual",
+        "fuente": "https://bioscomputacion.com.ar/364884-auriculares-netmak-auricular-inalambrico-bluetooth-nm-volt-blanco-dual"
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/CELULAR||SOPORTE UNIVERSAL M10",
+        "found": false
+    },
+    {
+        "grupo": "CABLES/PC||CABLE DE RED NOGA 20MTS CAT 5",
+        "found": true,
+        "titulo": "Cable de Red Noga Patch Cord UTP Cat 5e 20 Metros RJ45",
+        "specs": "• Tipo de producto: Cable de red Ethernet armado (patch cord)\n• Marca: Noga\n• Categoría: Cat 5e\n• Tipo de cable: UTP (par trenzado sin blindaje), 4 pares trenzados\n• Conectores: RJ45 macho en ambos extremos, moldeados\n• Longitud: 20 metros\n• Color: Gris\n• Compatible con cualquier placa de red estándar\n• Aplicaciones: conectar PC, notebooks, routers, módems, switches, cámaras IP y consolas a la red o a Internet",
+        "fuente": "https://fyazelectronica.com/producto/cable-red-patchcord-noga-20mts/"
+    },
+    {
+        "grupo": "SOPORTES/TRIPODES/TABLET||SOPORTE P TABLET DE AUTO C ENGANCHE",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/INALAMBRICOS||MOUSE GENIUS NX-8000S WIRELESS",
+        "found": true,
+        "titulo": "Mouse Inalámbrico Genius NX-8000S Silent 2.4GHz Negro/Rojo",
+        "specs": "• Tipo de producto: Mouse óptico inalámbrico\n• Conexión: Inalámbrica 2.4 GHz con nano receptor USB\n• Alcance: hasta 10 metros\n• Resolución: 1200 DPI\n• Botones: 3 (izquierdo, derecho y rueda central con clic)\n• Switches: silenciosos (Silent Click)\n• Alimentación: 1 pila AA (incluida)\n• Interruptor de encendido/apagado para ahorro de batería\n• Diseño ambidiestro, apto para diestros y zurdos\n• Dimensiones: 100 x 62,8 x 39,8 mm\n• Peso: aprox. 53 g (con receptor)\n• Compatibilidad: Windows 7 / 8 / 8.1 / 10, macOS 10.7.4 o posterior, Linux\n• Instalación: Plug & Play, no requiere drivers\n• Color: Negro con detalles en rojo",
+        "fuente": "https://www.geniusnet.com/es/products/view/nx_8000s"
+    },
+    {
+        "grupo": "RADIOS||RADIO DAIHATSU D-RK2 NEGRO AM FM PILA",
+        "found": true,
+        "titulo": "Radio Portátil Daihatsu D-RK2 Pocket AM/FM a Pilas Negro",
+        "specs": "• Tipo de producto: Radio portátil analógica de bolsillo\n• Sintonizador: AM / FM\n• Sintonía: analógica por dial\n• Parlante incorporado con sonido claro y potente\n• Alimentación: 2 pilas AA\n• Diseño: compacto y liviano, tipo pocket, ideal para viajes, paseos o uso en casa\n• Peso: aprox. 150 g\n• Color: Negro",
+        "fuente": "https://daihatsu.com.ar/productos/radio-daihatsu-d-rk2-negro/"
+    },
+    {
+        "grupo": "CABLES/PC||CABLE DIVISOR DE AUDIO 1 A 2 3.5MM",
+        "found": false
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE BLOODY T50 METAL XGLIDE ULTRA CORE 4",
+        "found": true,
+        "titulo": "Mouse Gamer Bloody T50 Terminator Metal X'Glide Ultra Core 4 - Cableado USB",
+        "specs": "• Tipo de producto: Mouse gamer cableado\n• Marca / Modelo: Bloody (A4Tech) T50 Terminator\n• Motor óptico: Extreme Core 4, hasta 4000 CPI ajustables\n• Velocidad de seguimiento: 60~160 pulgadas/segundo\n• Aceleración: 20~23 g\n• Tasa de cuadros: 6666 fps\n• Respuesta de tecla: menos de 0,2 ms\n• Botones: 9 botones programables, diseño ambidiestro\n• Switches: Infrared Micro Switch, más de 20 millones de clics, tecnología zero-bouncing (sin doble clic accidental)\n• Rueda: infrarroja, más de 1.000.000 de scrolls\n• Patines: Metal X'Glide Armor Boot, más de 300 km de vida útil\n• Report rate ajustable: 125 / 250 / 500 / 1000 Hz\n• Memoria interna: 160K (perfiles sin necesidad de driver)\n• Funciones gamer: 6 modos sniper, 4 modos de disparo, soporte de macros MMO\n• Cable: USB 1,8 m (compatible USB 2.0 / 3.0)\n• Sistemas compatibles: Windows XP o superior",
+        "fuente": "http://bloodyusa.com/product.php?pid=10&id=101"
+    },
+    {
+        "grupo": "PENDRIVE||PENDRIVE SP 16GB TOUCH T03",
+        "found": true,
+        "titulo": "Pendrive Silicon Power Touch T03 16GB USB 2.0 - Acero inoxidable plata",
+        "specs": "• Tipo de producto: Memoria flash USB (pendrive)\n• Marca / Modelo: Silicon Power Touch T03\n• Capacidad: 16 GB\n• Interfaz: USB 2.0 (retrocompatible con USB 1.1)\n• Material: acero inoxidable, terminación plata\n• Diseño: cap-less (sin tapa que se pierda)\n• Tecnología Micro COB: resistente al agua, al polvo y a las vibraciones\n• Dimensiones: 31,5 x 12,2 x 4,6 mm\n• Peso: 3,3 g\n• Temperatura de operación: 0 °C a 70 °C\n• Sistemas compatibles: Windows 11/10/8.1/8/7/Vista/XP, Mac OS 10.3.x o superior, Linux 2.6.x o superior\n• Software incluido: SP Widget (backup, encriptación AES 256-bit, cloud)\n• Certificaciones: BSMI / CE / FCC / EAC\n• Garantía del fabricante: 5 años",
+        "fuente": "https://www.silicon-power.com/en/product-detail/Touch_T03/"
+    },
+    {
+        "grupo": "MOUSE/GAMERS||MOUSE BLOODY N50 GAMER USB NEON",
+        "found": true,
+        "titulo": "Mouse Gamer Bloody N50 Neon USB - Óptico 4000 CPI con retroiluminación",
+        "specs": "• Tipo de producto: Mouse gamer cableado\n• Marca / Modelo: Bloody (A4Tech) N50 Neon\n• Sensor: óptico, hasta 4000 CPI ajustables\n• Velocidad de seguimiento: 60~160 pulgadas/segundo\n• Aceleración: 20~23 g\n• Switches: Infrared Micro Switch (respuesta de tecla ultra rápida)\n• Patines: Metal X'Glide Armor Boot\n• Retroiluminación: sistema Neon\n• Conexión: USB, cable de 1,8 m\n• Peso: 133 g\n• Dimensiones: 125 x 65 x 40 mm\n• Color: blanco",
+        "fuente": "https://www.gamergear.net/product.php?a=INFO&prod=1070"
     }
 ]
