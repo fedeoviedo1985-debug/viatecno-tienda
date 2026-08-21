@@ -7353,5 +7353,467 @@
         "titulo": "Router Nano Wi-Fi TP-Link TL-WR702N N150 Portátil 5 en 1",
         "specs": "• Tipo de producto: Router inalámbrico nano \/ portátil\n• Marca \/ Modelo: TP-Link TL-WR702N\n• Estándares: IEEE 802.11n \/ 802.11g \/ 802.11b\n• Frecuencia: 2.4 - 2.4835 GHz\n• Velocidad inalámbrica: hasta 150 Mbps (802.11n), 54 Mbps (802.11g), 11 Mbps (802.11b)\n• Modos de operación: AP, Router, Cliente, Repetidor y Bridge (5 modos)\n• Puertos: 1 puerto 10\/100 Mbps WAN\/LAN + 1 puerto Micro USB para alimentación\n• Alimentación: por adaptador externo o directamente desde un puerto USB de PC\n• Antena: interna integrada en la placa\n• Seguridad: WEP 64\/128\/152-bit, WPA\/WPA2, WPA-PSK\/WPA2-PSK\n• Dimensiones: 57 x 57 x 18 mm\n• Nota: modelo discontinuado por el fabricante (End of Life)",
         "fuente": "https:\/\/www.tp-link.com\/us\/home-networking\/wifi-router\/tl-wr702n\/"
+    },
+    {
+        "grupo": "CABLES\/PC||CABLE DE RED NOGA 5 MTS CAT 5",
+        "found": true,
+        "titulo": "Cable de Red Noga Patch Cord UTP 5 Metros RJ45",
+        "specs": "• Tipo: cable de red Ethernet patch cord UTP\n• Longitud: 5 metros\n• Conectores: dos fichas RJ45 inyectadas\n• Revestimiento: PVC, cable de forma circular\n• Color: blanco\n• Uso: conexión de PC, notebooks, routers, módems, consolas y Smart TV",
+        "fuente": "https:\/\/pglelectronica.com.ar\/tienda\/cable-de-red-utp-noga-patch-5-rj45-ethernet\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T73M MAGENTA EPSON TX115",
+        "found": true,
+        "titulo": "Cartucho Alternativo GTC E-T73 Magenta para Epson",
+        "specs": "• Tipo: cartucho de tinta alternativo (compatible, no original)\n• Color: magenta\n• Capacidad: 13 ml\n• Tinta: pigmentada\n• Rendimiento: hasta 1.000 páginas\n• Compatibilidad: Epson Stylus C79, C90, C92, C110, CX3900, CX3905, CX4900, CX4905, CX5500, CX5501, CX5505, CX5600, CX5900, CX6900F, CX7300, CX7310, CX8300, CX9300 Fax, T10, T11, T20, T20E, T21, TX100, TX101, TX105\n• Presentación: unidad, no recargable",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/cartucho-alternativo-gtc-para-epson-t73\/"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE CORSAIR MM100 MEDIUM",
+        "found": true,
+        "titulo": "Corsair MM100 Cloth Gaming Mouse Pad (Medium)",
+        "specs": "• Tipo: mouse pad gamer de tela\n• Medidas: 320 x 270 x 3 mm\n• Superficie: tela de micro-tejido optimizada para control y precisión\n• Base: caucho natural antideslizante\n• Bordes: costura anti-deshilachado\n• Color: negro\n• Peso: 153 g\n• Garantía del fabricante: 2 años",
+        "fuente": "https:\/\/www.corsair.com\/us\/en\/p\/mousepads\/ch-9100020-ww\/mm100-cloth-gaming-mouse-pad-ch-9100020-ww"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/PIN 3.5MM||AURICULARES XIAOMI MI BASIC",
+        "found": true,
+        "titulo": "Xiaomi Mi In-Ear Headphones Basic",
+        "specs": "• Tipo: auriculares in-ear con cable\n• Conector: plug 3.5 mm chapado en níquel\n• Impedancia: 32 ohm\n• Longitud del cable: 125 cm, revestido en kevlar y anti-enredos\n• Micrófono: integrado con control en línea\n• Construcción: cámara de aluminio con membrana metálica\n• Contenido: auriculares y 2 pares de almohadillas adicionales (S\/L)",
+        "fuente": "https:\/\/xiaomistore.com.ar\/accesorios-smartphones-\/97-auriculares-ie-in-ear-xiaomi-basic-35mm-.html"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T117 NEGRO P EPSON T23 TX115",
+        "found": true,
+        "titulo": "Cartucho Alternativo GTC T117 Negro para Epson",
+        "specs": "• Tipo: cartucho de tinta alternativo (compatible, no original)\n• Color: negro\n• Capacidad: 13 ml\n• Compatibilidad: Epson Stylus T23, T24, TX105 y TX115\n• Presentación: unidad, no recargable\n• Garantía del distribuidor: 12 meses",
+        "fuente": "https:\/\/www.megacom.com.ar\/productos\/cartucho-gtc-p-epson-t117-negro-13ml-stylus-t23-t24-tx105-tx115\/"
+    },
+    {
+        "grupo": "CABLES\/AUDIO Y VIDEO||CABLE MINIPLUG NOGA M H 1.8MTS",
+        "found": true,
+        "titulo": "Cable Alargue de Audio Miniplug 3.5 mm Macho a Hembra Noga AC-56 (1,80 m)",
+        "specs": "• Tipo: cable alargue \/ prolongador de audio estéreo\n• Longitud: 1,80 metros\n• Extremo macho: miniplug 3.5 mm de 3 contactos\n• Extremo hembra: minijack 3.5 mm de 3 contactos\n• Modelo: Noga AC-56\n• Compatibilidad: auriculares, parlantes portátiles, celulares, tablets, notebooks y equipos de audio",
+        "fuente": "https:\/\/www.xn--lacaadacomputacion-q0b.com.ar\/productos\/cable-alargue-audio-miniplug-3-5mm-macho-hembra-x1-80m-noga-ac-56\/"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/BLUETOOTH||AURICULARES SEND+ QW29 TWS",
+        "found": true,
+        "titulo": "Auriculares Bluetooth SEND+ TWS QW29",
+        "specs": "• Tipo: auriculares in-ear inalámbricos TWS con estuche de carga\n• Conectividad: Bluetooth 5.0\n• Autonomía: 2 a 3 horas de música continua y hasta 4 horas de llamadas\n• Tiempo de carga: aproximadamente 70 minutos\n• Micrófono: integrado para llamadas manos libres\n• Diseño: compacto y liviano\n• Compatibilidad: celulares, tablets, notebooks y otros dispositivos Bluetooth",
+        "fuente": "https:\/\/sendmaslp.com.ar\/productos\/auriculares-bluetoohth-send-tws-qw29\/"
+    },
+    {
+        "grupo": "PILAS||PILA PHILCO D BLISTER X 2 ALCALINA",
+        "found": true,
+        "titulo": "Pilas Philco Alcalinas Tamaño D (LR20) Blister x 2",
+        "specs": "• Tipo: pilas alcalinas no recargables\n• Tamaño: D (grande), denominación IEC LR20\n• Voltaje: 1,5 V por unidad\n• Forma: cilíndrica\n• Presentación: blister con 2 unidades\n• Marca: Philco",
+        "fuente": "https:\/\/www.conforma.com.ar\/productos\/pilas-d-blister-x-2-philco\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC 73C P EPSON CIAN",
+        "found": true,
+        "titulo": "Cartucho Alternativo GTC E-T73 Cyan para Epson",
+        "specs": "• Tipo: cartucho de tinta alternativo (compatible, no original)\n• Color: cyan\n• Capacidad: 13 ml\n• Compatibilidad: Epson Stylus C79, C90, C92, C110, CX3900, CX3905, CX4900, CX4905, CX5500, CX5501, CX5505, CX5600, CX5900, CX6900F, CX7300, CX7310, CX8300, CX9300 Fax, T10, T11, T20, T20E, T21, TX100, TX101, TX105\n• Presentación: unidad, no recargable",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/cartucho-alternativo-gtc-para-epson-t73\/"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/PIN 3.5MM||AURICULARES MOTOROLA EARBUDS 2 NEGRO IN-EAR",
+        "found": true,
+        "titulo": "Auriculares Motorola Earbuds 2 (SH006) In-Ear con Cable, Negro",
+        "specs": "• Tipo: auriculares in-ear con cable\n• Conector: plug 3.5 mm estéreo\n• Parlantes: drivers de 10 mm\n• Longitud del cable: 1,2 metros\n• Micrófono: integrado en el cable, con control para atender y cortar llamadas (manos libres)\n• Construcción: cuerpo metálico ultraliviano con aislamiento pasivo de ruido\n• Contenido: auriculares y 2 pares adicionales de almohadillas de silicona\n• Color: negro",
+        "fuente": "https:\/\/www.proton-elec.com.ar\/producto\/auricular-motorola-sh006-white\/"
+    },
+    {
+        "grupo": "GRIP PARA CELULARES||PORTASUBE BY RINGO DISEÑOS POP CREAM",
+        "found": true,
+        "titulo": "Portasube Ringo diseño Pop Cream",
+        "specs": "• Tipo: porta tarjeta SUBE \/ porta credencial\n• Material: plástico inyectado con impresión sobre PVC\n• Uso: protege y transporta la tarjeta sin que se raye ni se doble\n• Compatibilidad: tarjeta SUBE, MOVI y otras credenciales del mismo formato\n• Diseño: línea Pop Cream, una de las variantes gráficas de la marca Ringo\n• Marca: Ringo",
+        "fuente": "https:\/\/articulo.mercadolibre.com.ar\/MLA-868479813-porta-sube-tarjeta-ringo-variedad-de-disenos-polotecno-_JM"
+    },
+    {
+        "grupo": "GRIP PARA CELULARES||PORTASUBE BY RINGO DISEÑOS MAGIC",
+        "found": true,
+        "titulo": "Portasube Ringo diseño Magic",
+        "specs": "• Tipo: porta tarjeta SUBE \/ porta credencial\n• Material: plástico inyectado con impresión sobre PVC\n• Uso: protege y transporta la tarjeta sin que se raye ni se doble\n• Compatibilidad: tarjeta SUBE, MOVI y otras credenciales del mismo formato\n• Diseño: línea Magic, una de las variantes gráficas de la marca Ringo\n• Marca: Ringo",
+        "fuente": "https:\/\/articulo.mercadolibre.com.ar\/MLA-868479813-porta-sube-tarjeta-ringo-variedad-de-disenos-polotecno-_JM"
+    },
+    {
+        "grupo": "ACCESORIOS GOPRO||SOPORTE GOPRO STRAP 360º",
+        "found": true,
+        "titulo": "GoPro The Strap - soporte para mano, muñeca, brazo y pierna",
+        "specs": "• Tipo: soporte de sujeción con correa para cámaras de acción\n• Zonas de montaje: mano, muñeca, brazo y pierna\n• Movimiento: rotación de 360° e inclinación regulable sin desmontar la cámara\n• Fijación: base rotativa con enganche a presión (snap-on)\n• Contenido: soporte rotativo, correa para mano\/muñeca y correa extendida para brazo y pierna\n• Compatibilidad: todas las cámaras GoPro\n• Color: negro\n• Código de fabricante: AHWBM-001",
+        "fuente": "https:\/\/www.upcitemdb.com\/upc\/818279013979"
+    },
+    {
+        "grupo": "BATERIAS\/PORTATILES||POWER BANK DISNEY 5000 MAH VARIOS DISEÑOS",
+        "found": true,
+        "titulo": "Power bank Disney 5000 mAh",
+        "specs": "• Tipo: cargador portátil (power bank) con licencia Disney\n• Capacidad: 5000 mAh\n• Entrada: Micro USB 5 V \/ 2 A\n• Salida: USB 5 V \/ 2 A\n• Medidas: 9,15 x 6,2 x 1,25 cm\n• Diseños: varios personajes Disney (Mickey, Minnie, Stitch, entre otros)\n• Incluye: cable Micro USB",
+        "fuente": "https:\/\/articulo.mercadolibre.com.ar\/MLA-1381683788-cargador-portatil-powerbank-disney-original-5000mah-microusb-_JM"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE NOGA USB A MINI 2MTS",
+        "found": true,
+        "titulo": "Cable Noga USB-A a Mini USB 5 pines 2 metros",
+        "specs": "• Tipo: cable de datos y carga USB-A a Mini USB\n• Conectores: USB-A macho a Mini USB macho de 5 pines\n• Longitud: 2 metros\n• Estándar: USB 2.0\n• Compatibilidad: cámaras digitales, GPS, reproductores MP3, joysticks y consolas con puerto Mini USB\n• Funciones: transferencia de datos y carga\n• Color: negro",
+        "fuente": "https:\/\/parquelectro.com.ar\/products\/cable-usb-a-mini-usb-noga-2-metros"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/CELULAR\/MP3\/PIN 3.5MM||AURICULARES MOTOROLA PULSE 2",
+        "found": true,
+        "titulo": "Auriculares Motorola Pulse 2 con micrófono",
+        "specs": "• Tipo: auriculares de vincha on-ear con cable\n• Drivers: 36 mm\n• Conexión: plug 3.5 mm\n• Cable: 1,2 metros plano, con micrófono en línea para llamadas\n• Diseño: plegable, con auriculares rotativos y vincha ajustable\n• Almohadillas: acolchadas de tela suave\n• Impedancia: 32 ohm",
+        "fuente": "https:\/\/www.fravega.com\/p\/auriculares-motorola-pulse-2-990007031\/"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/PIN 3.5MM||AURICULARES LG I-SOUND MANOS LIBRES",
+        "found": true,
+        "titulo": "Auriculares LG i-Sound MC002 manos libres",
+        "specs": "• Tipo: auriculares in-ear con manos libres\n• Conexión: plug 3.5 mm\n• Micrófono: integrado en el cable, con botón para atender y cortar llamadas\n• Sonido: estéreo\n• Compatibilidad: celulares LG (G3, G3S, G4, G5, G8, L90, V10, línea K) y cualquier equipo con conector 3.5 mm\n• Código de fabricante: EAB64168758\n• Color: blanco",
+        "fuente": "https:\/\/www.amazon.it\/-\/en\/TPC%C2%A9-Original-i-sound-EAB64168758-Headphones\/dp\/B01N0A3LHA"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE USB HAVIT IPHONE H672 FICHA 90º 1MT LED",
+        "found": true,
+        "titulo": "Cable Havit H672 USB a Lightning con ficha en 90° y LED",
+        "specs": "• Tipo: cable de carga y datos USB-A a Lightning\n• Ficha: conector lateral en 90°, pensado para usar el celular mientras se carga\n• Iluminación: luz LED indicadora de carga\n• Corriente de carga: 2,1 A\n• Longitud: 1,2 metros\n• Compatibilidad: iPhone y demás dispositivos con conector Lightning\n• Marca y modelo: Havit H672",
+        "fuente": "https:\/\/shenzhenelectronicsbd.com\/product\/havit-h672-lightning-iphone-data-charging-cable\/"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/CELULAR\/MP3\/PIN 3.5MM||AURICULAR SKULLCANDY UPROCK S5URDY-003",
+        "found": true,
+        "titulo": "Auriculares Skullcandy Uprock S5URDY-003 negro",
+        "specs": "• Tipo: auriculares de vincha on-ear con cable\n• Drivers: 40 mm\n• Respuesta de frecuencia: 20 Hz a 20 kHz\n• Impedancia: 32 ohm\n• Potencia máxima de entrada: 120 mW\n• Cable: plano de TPE antienredos de 1,3 m con ficha 3.5 mm dorada\n• Micrófono: integrado, con control de pista en el cable\n• Color: negro",
+        "fuente": "https:\/\/www.mac-ave.com\/product\/skullcandy-uprock-black\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T135N NEGRO EPSON TX135",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo GTC T135N negro para Epson",
+        "specs": "• Tipo: cartucho de tinta alternativo (no original)\n• Color: negro\n• Capacidad: 13 ml\n• Equivalencia: Epson T135 \/ T135N\n• Compatibilidad: Epson Stylus T25, TX123, TX125, TX133 y TX135\n• Marca: GTC",
+        "fuente": "https:\/\/www.mercadolibre.com.ar\/cartucho-alternativo-gtc-para-epson-t135\/up\/MLAU158936875"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC 122XL COLOR P HP1000 50 2000 50",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo GTC 122XL color para HP",
+        "specs": "• Tipo: cartucho de tinta alternativo (no original)\n• Color: tricolor (cian, magenta y amarillo)\n• Capacidad: 21 ml\n• Equivalencia: HP 122XL color\n• Compatibilidad: HP DeskJet 1000, 1050, 2000, 2050, 3000 y 3050\n• Marca: GTC",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/cartucho-de-tinta"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/BLUETOOTH||AURICULARES WUW R193 TWS",
+        "found": true,
+        "titulo": "Auriculares inalámbricos WUW R193 TWS",
+        "specs": "• Tipo: auriculares in-ear inalámbricos TWS (true wireless stereo)\n• Conectividad: Bluetooth 5.0\n• Alcance: hasta 10 metros\n• Autonomía: 3 a 4 horas de música o llamadas\n• Batería: 30 mAh por auricular\n• Incluye: estuche de carga portátil\n• Color: blanco",
+        "fuente": "https:\/\/www.confortdacar.com.ar\/productos\/auricular-wuw-r193-in-ear-tws-earbuds\/"
+    },
+    {
+        "grupo": "CONSOLAS||CONSOLA PORTATIL SUONO CONX A TV Y 400 JUEG",
+        "found": true,
+        "titulo": "Consola Retro Portátil Suono 400 Juegos con Joysticks y Conexión a TV",
+        "specs": "• Tipo: consola portátil retro de 8 bits con salida a televisor\n• Pantalla: LCD TFT color de 3 pulgadas, resolución 320 x 240 px\n• Juegos: 400 títulos clásicos precargados (tipo NES)\n• Memoria: 128 MB\n• Batería: recargable de litio, autonomía aproximada de 6 horas\n• Conexión a TV: salida AV mediante cable incluido\n• Contenido de la caja: consola, cable AV, batería recargable y manual\n• Conectividad: no tiene Wi-Fi",
+        "fuente": "https:\/\/www.megatone.net\/producto\/consola-retro-portatil-suono-400-juegos-mas-joysticks-y-conexion-a-tv-8bits_MKT0149TRG\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO NJ 56 P HP 450 5150 1110 4105 1240",
+        "found": true,
+        "titulo": "Cartucho de Tinta NJ 56 Negro Alternativo (equivalente a HP 56 \/ C6656A)",
+        "specs": "• Tipo: cartucho de tinta alternativo, equivalente al HP 56 (C6656A)\n• Color: negro\n• Capacidad de referencia del original: 19 ml\n• Rendimiento de referencia del original: aproximadamente 520 páginas al 5% de cobertura\n• Compatibilidad (según lista del original HP 56): HP Deskjet 450cbi, 450ci, 5150, 5550 y 9680gp\n• Compatibilidad (continuación): HP PSC 1210, 1216, 1315, 1350, 2105, 2110, 2175 y 2210\n• Tecnología: inyección de tinta",
+        "fuente": "https:\/\/www.pmc.es\/es\/articulo\/tinta-y-toner\/cartuchos-originales\/cartuchos-y-toners-hp\/C6656A-cartucho-de-tinta-original-hp-56-negro"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE CARGADOR P MI BAND 3",
+        "found": true,
+        "titulo": "Cable Cargador USB para Xiaomi Mi Band 3",
+        "specs": "• Tipo: cable \/ base de carga de repuesto para pulsera de actividad\n• Compatibilidad: exclusivamente Xiaomi Mi Band 3\n• Conector: USB tipo A, se enchufa a PC, notebook o cualquier fuente USB\n• Largo del cable: aproximadamente 8 cm\n• Color: negro\n• Uso: la cápsula de la Mi Band 3 se retira de la malla y se encastra en la base",
+        "fuente": "https:\/\/www.pccomponentes.com\/xiaomi-mi-band-3-cable-cargador-original-usb-negro"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GNEISS 94",
+        "found": true,
+        "titulo": "Cartucho de Tinta Gneiss 94 Negro Alternativo (equivalente a HP 94 \/ C8765WN)",
+        "specs": "• Tipo: cartucho de tinta alternativo, equivalente al HP 94 (C8765WN)\n• Color: negro pigmentado\n• Capacidad: 13 ml (versión alternativa Gneiss)\n• Rendimiento de referencia del original: aproximadamente 480 páginas\n• Compatibilidad Deskjet: 460, 5740, 5940, 6520, 6540, 6620, 6830, 6840 y 9800\n• Compatibilidad Officejet: 100, 150, H470, 6200, 6210, 7210, 7310 y 7410\n• Compatibilidad Photosmart \/ PSC: 2610, 2710, 8450 y PSC 1610",
+        "fuente": "https:\/\/www.hp.com\/uy-es\/products\/ink-toner\/product-details\/397357"
+    },
+    {
+        "grupo": "CABLES\/AUDIO Y VIDEO||CABLE MINIPLUG HEMBRA A 2 MACHOS MIC + AURI",
+        "found": true,
+        "titulo": "Cable Adaptador Miniplug 3.5 mm Hembra a 2 Machos (Micrófono + Auriculares)",
+        "specs": "• Tipo: cable adaptador \/ divisor de audio analógico\n• Entrada: 1 ficha miniplug 3.5 mm hembra de 4 contactos (TRRS, audio + micrófono)\n• Salidas: 2 fichas miniplug 3.5 mm macho, verde para auriculares y rosa para micrófono\n• Uso: permite conectar auriculares con micrófono de celular o de PS4 a una PC o notebook con entradas separadas\n• Largo: cable corto, del orden de 18 a 20 cm según el fabricante\n• Alimentación: no requiere, es un adaptador pasivo",
+        "fuente": "https:\/\/noganet.ar\/productos\/ac-3-5a2-cable-adaptador-miniplug-hembra-a-2-miniplug-macho-para-pc\/"
+    },
+    {
+        "grupo": "GRIP PARA CELULARES\/POP SOCKET||POP SOCKET ASTRONAUTA",
+        "found": true,
+        "titulo": "Pop Socket Soporte Adhesivo para Celular con Diseño 3D de Astronauta",
+        "specs": "• Tipo: soporte \/ grip adhesivo para celular con diseño 3D de astronauta\n• Función principal: mejora el agarre del equipo y evita caídas\n• Función secundaria: hace de apoyo para ver videos o hacer videollamadas\n• Adhesivo: fuerte y reutilizable, se pega al dorso del celular o de la funda\n• Compatibilidad: universal, sirve para cualquier modelo de celular\n• Colores de la línea: negro, blanco, verde, rosa y celeste\n• Formato: compacto y liviano",
+        "fuente": "https:\/\/tivaprocesos.com\/producto\/pop-socket-para-celular-con-diseno-astronauta\/"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/BLUETOOTH||AURICULARES SUONO E65",
+        "found": true,
+        "titulo": "Auriculares Bluetooth Inalámbricos Suono E65 (True Wireless)",
+        "specs": "• Tipo: auriculares in-ear inalámbricos true wireless stereo (TWS)\n• Conectividad: Bluetooth 5.0 + EDR\n• Alcance: hasta 10 metros sin obstáculos\n• Perfiles soportados: A2DP, AVRCP, HSP y HFP\n• Micrófono: integrado, permite atender llamadas\n• Emparejamiento: automático entre ambos auriculares al encenderlos\n• Material: ABS\n• Contenido: par de auriculares y estuche de carga",
+        "fuente": "https:\/\/articulo.mercadolibre.com.ar\/MLA-1412259885-auriculares-bluetooth-inalambricos-suono-e65-_JM"
+    },
+    {
+        "grupo": "PARLANTES\/PORTATIL||PARLANTE PORTATIL KOLKE KPM-438 LOOK YELLOW",
+        "found": true,
+        "titulo": "Parlante portátil Kolke Look KPM-438 Bluetooth 10W Amarillo",
+        "specs": "• Tipo: parlante portátil recargable con Bluetooth\n• Potencia: 10 W\n• Conectividad: Bluetooth V5.0 con alcance de hasta 10 m\n• Entradas: puerto USB, lector de tarjeta SD y auxiliar 3.5 mm\n• Radio: sintonizador FM incorporado\n• Batería: 1500 mAh recargable\n• Parlante: driver de 57 mm, respuesta 20 Hz - 20 kHz\n• Medidas: 17,5 x 7,6 x 7,6 cm",
+        "fuente": "https:\/\/www.solotodo.cl\/products\/220541-kolke-kpm-438 y https:\/\/articulo.mercadolibre.com.ar\/MLA-898233727-parlante-portatil-kpm-438-kolke-bluetooth-usb-sd-radio-fm-_JM"
+    },
+    {
+        "grupo": "LINTERNAS||ARO DE LUZ PROFESIONAL 26CM C TRIPODE Y SOPORTE",
+        "found": true,
+        "titulo": "Aro de luz LED 26 cm (10\") con trípode y soporte para celular",
+        "specs": "• Tipo: aro de luz LED para fotografía, video y streaming\n• Diámetro: 26 cm (10 pulgadas)\n• Tonos de luz: 3 modos (cálida, blanca y neutra), 3000K a 6000K\n• Regulación: 10 niveles de intensidad por modo\n• Alimentación: USB 5V, cable de aprox. 2 m (funciona con cargador o power bank)\n• Soporte de celular: giratorio 360°, admite equipos de 6 a 9,5 cm de ancho\n• Trípode: plegable, extensible de aprox. 50 cm a 1,6 m con patas antideslizantes\n• Contenido: aro de luz, trípode, soporte para celular y cable USB",
+        "fuente": "https:\/\/tecnoimportaciones.com\/accesorios\/aro-de-luz-led-de-26-cm\/"
+    },
+    {
+        "grupo": "MOUSE\/INALAMBRICOS||MOUSE GTC MIG-802 INALAMBRICO",
+        "found": true,
+        "titulo": "Mouse inalámbrico GTC MIG-802 Negro",
+        "specs": "• Tipo: mouse óptico inalámbrico\n• Conexión: 2.4 GHz con nano receptor USB\n• Resolución: 800 \/ 1200 \/ 1600 DPI conmutables\n• Alcance: hasta 10 metros\n• Botones: 2 botones más rueda de scroll\n• Alimentación: 2 pilas AAA (no incluidas)\n• Extras: función de ahorro de energía e indicador de nivel de batería\n• Diseño: ergonómico ambidiestro con superficie antideslizante",
+        "fuente": "https:\/\/articulo.mercadolibre.com.ar\/MLA-823012555-mouse-inalambrico-optico-24ghz-gtc-negro-mig-802-_JM"
+    },
+    {
+        "grupo": "SMART WATCH\/ BAND||MALLA MILANESE METALICA MI BAND 5",
+        "found": true,
+        "titulo": "Malla metálica tipo Milanese para Xiaomi Mi Band 5 \/ 6 - Plateada",
+        "specs": "• Tipo: malla de repuesto metálica tipo Milanese\n• Compatibilidad: Xiaomi Mi Band 5 y Mi Band 6\n• Material: acero inoxidable con tejido tipo malla milanesa\n• Ancho: 14 mm\n• Cierre: broche magnético de agarre firme, largo regulable\n• Terminación: bordes pulidos para evitar roces\n• Colocación: sin herramientas, la unidad se encastra en la malla\n• Contenido: 1 malla (no incluye la pulsera Mi Band)",
+        "fuente": "https:\/\/celugadgets.com.ar\/productos\/malla-metalica-tipo-milanese-para-xiaomi-mi-band-5-6\/"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/CELULARES\/TABLETS||CARGADOR 12V SEND+ 20W NEGRO TIPO C Y 1 USB",
+        "found": true,
+        "titulo": "Cargador para auto Send 20W PD con puerto Tipo C y USB - Negro",
+        "specs": "• Tipo: cargador para auto (toma de encendedor de 12V)\n• Potencia: 20 W totales\n• Puertos: 1 USB tipo C y 1 USB tipo A\n• Carga rápida: soporta PD (Power Delivery) por el puerto tipo C\n• Uso: carga simultánea de dos equipos (celulares, tablets, GPS)\n• Color: negro",
+        "fuente": "https:\/\/www.novocell.com.ar\/product-page\/cargador-auto-turbo-send-doble-puerto-usb y https:\/\/articulo.mercadolibre.com.ar\/MLA-1507752183-cargador-by-send-de-auto-smart-charger-pd-20w-turbo-tipo-c-_JM"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE USB VOXFON 1.2 MTS BP01 TIPO C NEGRO 2.1A",
+        "found": true,
+        "titulo": "Cable USB a Tipo C Voxfon (Somostel) BP01 1,2 m 2.1A - Negro",
+        "specs": "• Tipo: cable de datos y carga USB-A a USB tipo C\n• Modelo: BP01 (Somostel SMS-BP01, comercializado como Voxfon)\n• Largo: 1,2 metros\n• Corriente máxima: 2.1 A\n• Conductor: cobre puro\n• Materiales: revestimiento de PVC y conectores de ABS\n• Certificación: CE-EMC\n• Uso: celulares, tablets, power banks, cámaras y auriculares con puerto tipo C\n• Color: negro",
+        "fuente": "https:\/\/romy.uy\/producto\/cable-usb-a-tipo-c-somostel-1-2mt-sms-bp01\/ y https:\/\/www.somostel.hk\/product\/sms-bp01\/"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE USB VOXFON 1.2 MTS BP01 IPHONE",
+        "found": true,
+        "titulo": "Cable USB a Lightning Voxfon (Somostel) BP01 1,2 m 2.1A - Blanco",
+        "specs": "• Tipo: cable de datos y carga USB-A a Lightning\n• Modelo: BP01 (Somostel SMS-BP01, comercializado como Voxfon)\n• Compatibilidad: iPhone, iPad y iPod con conector Lightning\n• Largo: 1,2 metros\n• Corriente máxima: 2.1 A\n• Conductor: cobre puro\n• Materiales: revestimiento de PVC y conectores de ABS\n• Certificación: CE-EMC\n• Color: blanco",
+        "fuente": "https:\/\/www.somostel.hk\/product\/sms-bp01\/ y https:\/\/romy.uy\/producto\/cable-usb-a-tipo-c-somostel-1-2mt-sms-bp01\/"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/CELULAR\/MP3\/PIN 3.5MM||AURICULARES OFA STARWARS BB-8 A2DI2",
+        "found": true,
+        "titulo": "Auriculares de vincha One For All Star Wars Disney Edition BB-8",
+        "specs": "• Tipo: auriculares de vincha (over-ear) con cable\n• Diseño: motivo de BB-8 de Star Wars grabado en la cara externa, licencia Disney\n• Driver: 40 mm\n• Respuesta de frecuencia: 20 Hz - 20 kHz\n• Conector: plug 3.5 mm con contactos dorados\n• Largo del cable: 1,5 metros\n• Volumen limitado para proteger la audición de los chicos\n• Confort: vincha ajustable y almohadillas acolchadas con auriculares giratorios\n• Medidas: 15,5 x 7,5 x 17 cm",
+        "fuente": "https:\/\/articulo.mercadolibre.com.ar\/MLA-753972407-auriculares-star-wars-disney-edition-bb-8-one-for-all-_JM y https:\/\/cellplay.com.ar\/137826-auriculares-disney-star-wars-auricular-con-vincha-bb-8"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/CELULARES\/TABLETS||CARGADOR BLACKBERRY P CELU USB 220V C CABLE",
+        "found": true,
+        "titulo": "Cargador de pared BlackBerry ASY-18080 con puerto USB y cable micro USB",
+        "specs": "• Tipo: cargador de pared (220V) para celular\n• Modelo: línea original BlackBerry ASY-18080\n• Entrada: 100-240V ~ 50\/60 Hz\n• Salida: 5 V - 700 mA (0,7 A)\n• Conexión: cabezal con puerto USB tipo A\n• Cable: incluye cable de carga micro USB\n• Compatibilidad: BlackBerry Curve, Bold y Storm (8520, 8530, 8900, 9100, 9300, 9500, 9530, 9800) y cualquier equipo con puerto micro USB\n• Formato: cabezal compacto de viaje",
+        "fuente": "https:\/\/www.tecnophonia.com\/blackberry\/5550-cargador-blackberry-asy-18083-asy-18080-micro-usb.html y https:\/\/www.newegg.com\/p\/359-005U-00133"
+    },
+    {
+        "grupo": "MOUSE\/INALAMBRICOS||MOUSE KOLKE WIRELESS VERTICAL KEM-248 NEGRO 6 BOT.",
+        "found": true,
+        "titulo": "Mouse inalámbrico vertical Kolke KEM-248 negro",
+        "specs": "• Tipo: mouse óptico inalámbrico con diseño vertical ergonómico\n• Conexión: 2.4 GHz con nano receptor USB\n• Sensor: KA8 con DPI ajustable 800 \/ 1200 \/ 1600\n• Botones: 6 botones\n• Batería: recargable de 400 mAh, 3.7 V\n• Dimensiones: 113 x 79 x 62 mm\n• Compatibilidad: Windows y Mac, instalación plug and play",
+        "fuente": "https:\/\/www.kolke.net\/productos\/MOUSE-INAL%C3%81MBRICO-VERTICAL-KEM-248-506013"
+    },
+    {
+        "grupo": "BATERIAS\/CELULAR\/ORIGINAL\/SAMSUNG||BATERIA SAMSUNG CORE I8260 1800MAH",
+        "found": true,
+        "titulo": "Batería Samsung B150AE 1800 mAh para Galaxy Core GT-I8260",
+        "specs": "• Tipo: batería de repuesto para celular, ion de litio (Li-Ion)\n• Modelo: B150AE\n• Capacidad: 1800 mAh\n• Voltaje: 3.8 V\n• Energía: 6.8 Wh\n• Dimensiones: 59.1 x 46.1 x 5.3 mm\n• Compatibilidad: Galaxy Core GT-I8260 \/ GT-I8262, Core Duos, Core Plus SM-G350, Trend 3 Duos SM-G3502",
+        "fuente": "https:\/\/www.reguerobaterias.es\/p90012769_bateria-para-galaxy-core-gt-i8260-para-telefonos-samsung-li-ion-3-8v-1800mah-6-8wh.html"
+    },
+    {
+        "grupo": "MOUSE\/INALAMBRICOS||MOUSE LOGITECH M196 WIRELESS BT",
+        "found": true,
+        "titulo": "Mouse inalámbrico Logitech M196 Bluetooth blanco",
+        "specs": "• Tipo: mouse óptico inalámbrico compacto, diseño ambidiestro\n• Conexión: Bluetooth, sin receptor USB\n• Botones: 3 botones no personalizables, con clics silenciosos\n• Alimentación: 1 pila AA, hasta 12 meses de autonomía\n• Dimensiones: 105 x 67 x 38 mm\n• Peso: 70,5 g sin pila\n• Compatibilidad: Windows, macOS, ChromeOS y otros sistemas con Bluetooth\n• Material: fabricado con plástico reciclado",
+        "fuente": "https:\/\/www.logitech.com\/en-in\/shop\/p\/m196-bluetooth-mouse"
+    },
+    {
+        "grupo": "CALCULADORAS||CALCULADORA CASIO HL-820LV CON TAPA",
+        "found": true,
+        "titulo": "Calculadora de bolsillo Casio HL-820LV-BK con tapa",
+        "specs": "• Tipo: calculadora básica portátil de bolsillo con tapa protectora\n• Pantalla: LCD grande de 8 dígitos con separador de miles\n• Funciones: cálculo básico, porcentaje, raíz cuadrada y memoria independiente\n• Alimentación: 1 pila LR54, autonomía aproximada de 6.500 horas\n• Dimensiones: 104 x 127 x 7,5 mm\n• Peso: 45 g\n• Color: negro",
+        "fuente": "https:\/\/casiocalculadoras.mx\/HL-820LV-BK.html"
+    },
+    {
+        "grupo": "CONSUMIBLES\/TONER||TONER PREMIUM HP594A P HP 1160",
+        "found": true,
+        "titulo": "Toner alternativo Premium equivalente a HP 49A (Q5949A) negro para HP LaserJet 1160",
+        "specs": "• Tipo: cartucho de tóner láser alternativo (no original)\n• Equivalencia: HP 49A \/ Q5949A\n• Color: negro\n• Rendimiento: aproximadamente 2.500 páginas al 5% de cobertura, según la especificación del cartucho original\n• Impresoras compatibles: HP LaserJet 1160, 1320, 1320n, 1320nw, 1320t, 1320tn, 3390 y 3392\n• Contenido: 1 cartucho de tóner",
+        "fuente": "https:\/\/www.hp.com\/us-en\/shop\/pdp\/hp-49a-black-original-laserjet-toner-cartridge"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/CELULARES\/TABLETS||CARGADOR KOSMO DOBLE USB 4.2A CABLE TIPO C",
+        "found": true,
+        "titulo": "Cargador de pared Kosmo 2 puertos USB 4.2A con cable USB tipo C",
+        "specs": "• Tipo: cargador de pared para celulares y tablets\n• Entrada: 220 V CA\n• Salida: 4.2 A totales\n• Puertos: 2 puertos USB, permite cargar dos dispositivos a la vez\n• Protecciones: contra sobrecarga y cortocircuito\n• Contenido: cargador + cable USB a tipo C",
+        "fuente": "https:\/\/www.rosarioalcosto.com\/productos\/cargador-kosmo-2-puertos-usb-cable-tipo-c-4-2a\/"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/CELULARES\/TABLETS||CARGADOR NETMAK TIPO C 25W",
+        "found": true,
+        "titulo": "Cargador de pared Netmak NM-CP5 USB-C PD 25W",
+        "specs": "• Tipo: cargador de pared para celulares y tablets\n• Modelo: NM-CP5\n• Potencia: 25 W\n• Puerto: 1 puerto USB tipo C\n• Carga rápida: Power Delivery (PD)\n• Entrada: 220 V CA\n• Compatibilidad: universal, cualquier equipo que cargue por USB-C",
+        "fuente": "https:\/\/www.ryrcomputacion.com\/perifericos-y-accesorios\/adaptadores\/cargador-220v-tipo-c-netmak-25w-nm-cp5-238881.html"
+    },
+    {
+        "grupo": "PENDRIVE||PENDRIVE KINGSTON DT100 32GB USB 3.0",
+        "found": true,
+        "titulo": "Pendrive Kingston DataTraveler 100 G3 32GB USB 3.0",
+        "specs": "• Tipo: Memoria flash USB (pendrive) de 32 GB\n• Interfaz: USB tipo A 3.2 Gen 1 (USB 3.0), compatible con puertos USB 2.0\n• Velocidad de lectura: hasta 100 MB\/s\n• Diseño: sin tapa, con mecanismo deslizante que protege el conector\n• Medidas: 60 x 21,2 x 10 mm\n• Parte del fabricante: DT100G3\/32GB\n• Garantía: 5 años de fábrica",
+        "fuente": "https:\/\/www.kingston.com\/datasheets\/DT100G3_us.pdf + https:\/\/icecat.biz\/p\/kingston+technology\/dt100g3-32gb\/datatraveler-usb+flash+drives-0740617211719-100+g3-18135651.html"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/CELULAR\/MP3\/INALAMBRICO||AURICULARES NOGA ARIS C473BT ROSA OREJITAS",
+        "found": true,
+        "titulo": "Auriculares inalámbricos Noga Aris NG-C473BT con orejitas de gato LED - Rosa",
+        "specs": "• Tipo: Auriculares de vincha (over-ear) inalámbricos con micrófono integrado\n• Conectividad: Bluetooth 5.0, alcance de hasta 10 metros\n• Modo con cable: entrada auxiliar miniplug 3,5 mm\n• Batería: litio recargable de 400 mAh, autonomía aproximada de 5 horas\n• Diseño: vincha plegable y regulable con orejitas de gato iluminadas por LED RGB\n• Almohadillas: cuero sintético acolchado sobre las cápsulas\n• Controles: volumen, reproducción\/pausa, encendido y manejo de las luces\n• Contenido: auricular, cable de carga USB y cable miniplug 3,5 mm",
+        "fuente": "https:\/\/www.casamartinezaudio.com.ar\/product-noga-c-473bt-2302231758039229.h"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/CELULAR\/MP3\/INALAMBRICO||AURICULARES NOGA ARIS C473BT NEGRO OREJITAS",
+        "found": true,
+        "titulo": "Auriculares inalámbricos Noga Aris NG-C473BT con orejitas de gato LED - Negro",
+        "specs": "• Tipo: Auriculares de vincha (over-ear) inalámbricos con micrófono integrado\n• Conectividad: Bluetooth 5.0, alcance de hasta 10 metros\n• Modo con cable: entrada auxiliar miniplug 3,5 mm\n• Batería: litio recargable de 400 mAh, autonomía aproximada de 5 horas\n• Diseño: vincha plegable y regulable con orejitas de gato iluminadas por LED RGB\n• Almohadillas: cuero sintético acolchado sobre las cápsulas\n• Controles: volumen, reproducción\/pausa, encendido y manejo de las luces\n• Contenido: auricular, cable de carga USB y cable miniplug 3,5 mm",
+        "fuente": "https:\/\/www.casamartinezaudio.com.ar\/product-noga-c-473bt-2302231758039229.h"
+    },
+    {
+        "grupo": "TECLADOS\/USB||TECLADO Y MOUSE GENIUS KM-200 USB",
+        "found": true,
+        "titulo": "Kit teclado y mouse Genius Smart KM-200 USB",
+        "specs": "• Tipo: Combo de teclado y mouse con cable, conexión USB plug and play\n• Teclado: teclas de perfil bajo y superficie cóncava, con 12 teclas de función (8 de audio y 4 de internet)\n• Resistencia: teclado con protección contra derrames de líquido\n• Mouse: sensor óptico de 1000 DPI y 3 botones (izquierdo, derecho y rueda)\n• Cables: 1,5 m en cada dispositivo\n• Medidas: teclado 449,9 x 178,6 x 25,2 mm (510,5 g); mouse 122 x 66 x 39 mm (119,5 g)\n• Compatibilidad: Windows 7, 8, 8.1, 10 y macOS 10.10 a 10.15",
+        "fuente": "https:\/\/www.geniusnet.com\/es\/products\/view\/smart_km_200"
+    },
+    {
+        "grupo": "MOUSE\/GAMERS||MOUSE MARVO M316 7 COLORES 2400 DPI",
+        "found": true,
+        "titulo": "Mouse gamer Marvo Scorpion M316 con iluminación de 7 colores",
+        "specs": "• Tipo: Mouse gamer con cable, sensor óptico\n• Resolución: 4 niveles de DPI seleccionables (800 \/ 1200 \/ 1600 \/ 2400) mediante botón bajo la rueda\n• Botones: 6 botones; los principales están certificados para 3 millones de clics\n• Iluminación: LED con ciclo de 7 colores\n• Ergonomía: forma orientada a diestros\n• Conexión: USB 2.0 con cable de 1,5 m\n• Compatibilidad: Windows XP o superior, sin software de configuración ni memoria interna",
+        "fuente": "https:\/\/marvo.ro\/mouse-gaming-m316"
+    },
+    {
+        "grupo": "TECLADOS\/CONTROL REMOTO\/ COMPLETO||CONTROL REMOTO NOGA MOUSE Y TECLADO NKB-AIRM",
+        "found": true,
+        "titulo": "Control remoto Noga NKB-AIRM RGB - teclado y air mouse inalámbrico para Smart TV",
+        "specs": "• Tipo: Control remoto inalámbrico con teclado QWERTY completo y air mouse, para Smart TV, PC, tablets y decodificadores\n• Conectividad: receptor nano USB inalámbrico de 2,4 GHz, plug and play\n• Alcance: hasta 10 metros\n• Air mouse: sensor de movimiento y giroscopio con tecnología antivibración; también se puede usar como gamepad\n• Retroiluminación: LED con 3 colores seleccionables\n• Alimentación: batería de litio recargable con sistema de ahorro de energía\n• Compatibilidad: Android, Windows, Linux y Mac OS\n• Contenido: mini teclado, receptor USB, cable USB, batería y manual",
+        "fuente": "https:\/\/pcshows.com.ar\/product\/tecl-noga-air-mouse-nkb-airm\/ + https:\/\/depot.com.ar\/productos\/teclado-smart-tv-noga-nkb-air-rgb-android-inalambrico-g26bb\/ + https:\/\/www.casasilvia.com\/teclado-inalambr-air-mous-nkb-air-rgb-0138880352\/p"
+    },
+    {
+        "grupo": "SOPORTES\/TRIPODES\/CELULAR||VIDEO MAKING KIT AY-49",
+        "found": true,
+        "titulo": "Kit de video making AY-49 con trípode, luz LED de 49 leds y micrófono",
+        "specs": "• Tipo: Kit de grabación y streaming para celular, con trípode, luz LED y micrófono\n• Trípode: 2 en 1, se usa como agarre manual o apoyado sobre la mesa, con patas plegables\n• Luz LED: panel de 49 leds, 5 W, temperatura de color de 6500 K\n• Alimentación de la luz: 3 pilas AA (no incluidas)\n• Micrófono: direccional cardioide con cancelación de ruido, conexión miniplug 3,5 mm (TRRS)\n• Soporte de celular: pinza regulable de 5,4 a 8,3 cm, con zapata fría en la parte superior\n• Control remoto: disparador Bluetooth con alcance de hasta 10 metros y pila CR2032 incluida\n• Contenido: lámpara LED, micrófono, soporte de celular, control remoto Bluetooth, cable 3,5 mm y trípode 2 en 1",
+        "fuente": "https:\/\/www.tiendaoi.com\/producto\/estabilizador-video-making-ay-49\/"
+    },
+    {
+        "grupo": "CABLES\/AUDIO Y VIDEO||CABLE HDMI NOGA 10MTS V2.0",
+        "found": true,
+        "titulo": "Cable HDMI 2.0 Noga HDMI-10M\/M de 10 metros",
+        "specs": "• Tipo: Cable HDMI versión 2.0, macho a macho\n• Largo: 10 metros\n• Resolución soportada: hasta 4K a 60 fps\n• Ancho de banda: 18 Gbps\n• Profundidad de color: 12 bits\n• Conectores: enchapados en oro\n• Compatibilidad: reproductores DVD y Blu-Ray, televisores 3D, PC, monitores y consolas\n• Código del fabricante: HDMI-10M 2.0",
+        "fuente": "https:\/\/noganet.ar\/productos\/hdmi-10m-m-2-0-cable-hdmi-2-0-de-10-metros\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GNEISS 196 CIAN P EPSON XP 201",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo Gneiss GN-EP196CXL cian para Epson 196",
+        "specs": "• Tipo: Cartucho de tinta alternativo (compatible) para impresoras de inyección Epson\n• Marca y modelo: Gneiss GN-EP196CXL\n• Color: Cian\n• Equivalencia: reemplaza al cartucho Epson 196 \/ T196\n• Compatibilidad: Epson Expression XP-101, XP-201, XP-211, XP-401 y XP-411\n• Presentación: unidad individual de un solo color",
+        "fuente": "https:\/\/pascalonline.com.ar\/producto\/cart-gneiss-t196-cian-epson-xp201211401411\/ + https:\/\/articulo.mercadolibre.com.ar\/MLA-871295930-cartucho-196-gneiss-gn-ep196cxl-cian-_JM"
+    },
+    {
+        "grupo": "MOUSE\/GAMERS||MOUSE GTC MGG-014 GAMER 7 COL 6 BOTONES 2400 DPI",
+        "found": true,
+        "titulo": "Mouse gamer GTC MGG-014 USB con iluminación de 7 colores",
+        "specs": "• Tipo: Mouse gamer con cable, sensor óptico\n• Resolución: DPI seleccionable en 800 \/ 1200 \/ 2400\n• Botones: 6 botones programables\n• Iluminación: logo con siete colores intercambiables\n• Interfaz: USB plug and play, sin necesidad de drivers\n• Diseño: ergonómico, con superficie antideslizante\n• Medidas y peso: 125 x 63 x 39 mm, 205 g\n• Compatibilidad: Windows 2000, XP, ME, Vista, 8 y 10",
+        "fuente": "https:\/\/digercominformatica.mitiendanube.com\/productos\/mouse-gamer-gtc-usb-p-pc-play-notebook-mgg-014\/"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/PIN 3.5MM||AURICULARES SKULLCANDY JIB S2DUY-L675",
+        "found": true,
+        "titulo": "Skullcandy Jib - Auriculares in-ear con cable y micrófono",
+        "specs": "• Tipo: auriculares in-ear con cable\n• Conector: plug 3.5 mm (AUX)\n• Micrófono: integrado en el cable, con control de llamadas y de pistas\n• Diseño: ajuste con aislamiento de ruido pasivo\n• Construcción: liviana, para uso prolongado\n• Modelo: S2DUY-L675",
+        "fuente": "https:\/\/www.upcitemdb.com\/upc\/878615092471"
+    },
+    {
+        "grupo": "BATERIAS\/CELULAR\/ORIGINAL\/ALCATEL||BATERIA ALCATEL TLI019B2 PARA C7 1900MAH",
+        "found": true,
+        "titulo": "Batería Alcatel TLi019B2 1900 mAh para One Touch Pop C7",
+        "specs": "• Tipo: batería interna de litio para celular\n• Modelo: TLi019B2\n• Capacidad: 1900 mAh\n• Tensión: 3.8 V\n• Compatibilidad: Alcatel One Touch Pop C7 (OT-7040, OT-7041, OT-7041D)",
+        "fuente": "https:\/\/cwretailsales.com\/products\/battery-tli019b2-internal-1900-mah-3-8-v-original-for-alcatel-one-touch-pop-c7"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T47C CIAN P EPSON C65",
+        "found": true,
+        "titulo": "Cartucho de tinta GTC T47 Cian alternativo para Epson (T0472)",
+        "specs": "• Tipo: cartucho de tinta alternativo (no original)\n• Color: cian\n• Equivalencia: Epson T0472 \/ T47\n• Contenido: 12 ml de tinta\n• Compatibilidad: Epson Stylus C63, C65, C83, C85, CX3500, CX4500, CX6300 y CX6500\n• Marca: GTC",
+        "fuente": "https:\/\/www.compumanias.com.ar\/cartucho-tinta-compatible-gtc-t47-cyan-c63-c65-t0472--det--371"
+    },
+    {
+        "grupo": "CONSUMIBLES\/TONER||TONNER GTC CF279A P HP PRO M12A PRO M26A",
+        "found": true,
+        "titulo": "Tóner GTC CF279A (79A) negro alternativo para HP LaserJet Pro",
+        "specs": "• Tipo: cartucho de tóner alternativo (no original)\n• Color: negro\n• Equivalencia: HP CF279A \/ 79A\n• Rendimiento: hasta 1.000 páginas (A4 al 5% de cobertura)\n• Compatibilidad: HP LaserJet Pro M12a y M12w; MFP M26a, M26w y M26nw\n• Marca: GTC",
+        "fuente": "https:\/\/compumaster.com.ar\/producto\/toner-alternativo-cf279a-gp-gtc\/ | https:\/\/www.inktechnologies.com\/hp-79a-black-toner-cartridge-cf279a-genuine-oem"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/CELULAR\/MP3\/INALAMBRICO||AURICULARES GTC HSG-178 VERDE VINTAGE BT V4.2",
+        "found": true,
+        "titulo": "Auriculares GTC HSG-178 Vintage Style Bluetooth",
+        "specs": "• Tipo: auriculares de vincha (on-ear) inalámbricos y plegables\n• Bluetooth: versión 4.2, alcance de hasta 10 metros\n• Parlantes: 40 mm, respuesta de frecuencia 20 Hz - 20 kHz\n• Batería: 300 mAh, hasta 7 horas de reproducción, carga en 1,5 horas\n• Funciones extra: radio FM y lector de tarjetas microSD\n• Entrada auxiliar: 3.5 mm para usarlos con cable\n• Manos libres: micrófono incorporado",
+        "fuente": "https:\/\/evolutiongames.com.ar\/shop\/gtc-hsg-178-vintage-style\/"
+    },
+    {
+        "grupo": "CABLES\/AUDIO Y VIDEO||CABLE KOLKE MINIPLUG A RCA 1.8MTS",
+        "found": true,
+        "titulo": "Cable Kolke plug 3.5 mm estéreo a 2 RCA - 1.8 m",
+        "specs": "• Tipo: cable de audio auxiliar\n• Conectores: 1 plug estéreo 3.5 mm macho a 2 fichas RCA macho\n• Largo: 1.8 metros\n• Uso: conectar celular, notebook o reproductor a equipos de audio, amplificadores o TV\n• Marca: Kolke\n• Código EAN: 7730922068477",
+        "fuente": "https:\/\/www.langtecnologia.com.ar\/cables-y--adaptadores\/audio\/cable-audio-auxiliar-plug-3.5mm-a-2-rca-1.8m-kolke-898.html"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/CELULARES\/TABLETS||CARGADOR KODIAK USB 1A C CABLE MICRO",
+        "found": true,
+        "titulo": "Cargador de pared Kodiak KO-WCS10-MI01 USB 1A con cable Micro USB",
+        "specs": "• Tipo: cargador de pared (de viaje) para celulares y tablets\n• Salida: 5 V \/ 1 A\n• Puertos: 1 x USB tipo A\n• Contenido: cargador + cable Micro USB de 1.2 m\n• Color: negro\n• Modelo: KO-WCS10-MI01",
+        "fuente": "https:\/\/hsi.com.co\/producto\/cargador-pared-kodiak-1-amp\/"
+    },
+    {
+        "grupo": "GAMEPAD\/ ACCESORIOS GAMER\/CELULAR||GATILLOS P CELULAR UNIVERSAL DINAX R Y L",
+        "found": true,
+        "titulo": "Gatillos gamer Dinax DX-PUGAT para celular (par L y R)",
+        "specs": "• Tipo: gatillos L1\/R1 para juegos en celular\n• Contenido: par de 2 gatillos (izquierdo y derecho)\n• Material: plástico ABS\n• Compatibilidad: celulares de 4.5 a 7.5 pulgadas, Android y iPhone\n• Sujeción: pinza con lengüeta trasera regulable que se baja para apoyar sobre la pantalla\n• Alimentación: no usa pilas ni batería, funciona por contacto con la pantalla táctil\n• Juegos: PUBG, Call of Duty Mobile, Free Fire, Fortnite, Rules of Survival, Critical Ops\n• Medidas: 3.8 x 0.29 x 1 cm cada uno",
+        "fuente": "https:\/\/www.artedigitalinsumos.com.ar\/productos\/gatillo-gamepad-par-de-botones-para-celular\/"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/BLUETOOTH||AURICULARES KOLKE KAB-482 BLUETOOTH TWS",
+        "found": true,
+        "titulo": "Auriculares Kolke KAB-482 TWS Bluetooth con estuche de carga",
+        "specs": "• Tipo: auriculares in-ear inalámbricos TWS (True Wireless Stereo)\n• Bluetooth: versión 5.0, alcance efectivo de 10 metros\n• Batería de los auriculares: 40 mAh cada uno, hasta 4 horas de reproducción\n• Estuche de carga: 300 mAh con display LCD indicador de carga\n• Tiempo de carga: aproximadamente 1 hora\n• Micrófono: incorporado para llamadas manos libres\n• Contenido: auriculares, estuche de carga, cable de carga y almohadillas de repuesto",
+        "fuente": "https:\/\/articulo.mercadolibre.com.ar\/MLA-911516151"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED MERCUSYS N300 MW300UM",
+        "found": true,
+        "titulo": "Mercusys MW300UM - Mini adaptador USB inalámbrico N300",
+        "specs": "• Tipo: adaptador de red Wi-Fi por USB, formato mini\n• Velocidad: hasta 300 Mbps en 802.11n\n• Estándares: IEEE 802.11n\/g\/b en banda de 2.4 GHz (2.400-2.4835 GHz)\n• Interfaz: USB 2.0\n• Antena: interna\n• Seguridad: WEP, WPA\/WPA2, WPA-PSK\/WPA2-PSK\n• Sistemas operativos: Windows 11\/10\/8.1\/8\/7\/XP (32 y 64 bits)\n• Medidas: 42.9 x 17.2 x 8.5 mm",
+        "fuente": "https:\/\/www.mercusys.com\/es\/product\/adapter\/mw300um\/v3\/"
+    },
+    {
+        "grupo": "PENDRIVE||PENDRIVE KINGSTON DT20 64GB USB 2.0",
+        "found": true,
+        "titulo": "Kingston DataTraveler 20 64GB USB 2.0",
+        "specs": "• Tipo: memoria flash USB (pendrive)\n• Capacidad: 64 GB\n• Interfaz: USB 2.0\n• Diseño: sin tapa (capless), cuerpo compacto\n• Compatibilidad: notebooks, PC de escritorio y consolas\n• Modelo: DT20\/64GB",
+        "fuente": "https:\/\/www.upcitemdb.com\/upc\/740617298260"
     }
 ]
