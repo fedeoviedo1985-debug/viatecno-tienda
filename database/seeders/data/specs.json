@@ -9341,5 +9341,47 @@
         "titulo": "Pasta térmica Halnziye HY880 gris",
         "specs": "• Tipo: compuesto térmico siliconado, no conductor de electricidad\n• Color: gris\n• Conductividad térmica: 5,15 W\/m-K\n• Impedancia térmica: 0,004 °C-in²\/W\n• Densidad: mayor a 2,79 g\/cm³\n• Temperatura de trabajo: -20 °C a 130 °C (resiste de -30 °C a 150 °C)\n• Composición: 10% siliconas, 45% compuestos de carbono, 45% óxidos metálicos\n• Uso: interfaz térmica entre CPU o GPU y el disipador",
         "fuente": "https:\/\/www.halnziye.net\/HY880xilie\/355.html"
+    },
+    {
+        "grupo": "CABLES\/AUDIO Y VIDEO||CABLE NOGA SATA POWER",
+        "found": true,
+        "titulo": "Noga TR-1005 Cable adaptador Molex a SATA Power 15 cm",
+        "specs": "• Marca: Noga\n• Modelo: TR-1005\n• Tipo: Cable adaptador de alimentación interna para PC\n• Conector de entrada: Molex 4 pines macho\n• Conector de salida: SATA power hembra\n• Largo: 15 cm\n• Uso: Alimentar discos rígidos y unidades SATA desde una fuente con salidas Molex\n• EAN: 7798137704368",
+        "fuente": "https:\/\/shiftdigital.com.ar\/productos\/17538\/noga+cable+sata+power+15cm+tr1005"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE USB A MICROUSB GTC 0.2 MTS",
+        "found": true,
+        "titulo": "GTC Cable USB 2.0 a Micro USB 0.20 metros (230)",
+        "specs": "• Marca: GTC\n• Código: 230\n• Tipo: Cable USB 2.0\n• Conectores: USB tipo A macho a Micro USB macho\n• Largo: 0,20 metros (20 cm)\n• Uso: Carga y transferencia de datos\n• Compatibilidad: Celulares y tablets con puerto Micro USB",
+        "fuente": "https:\/\/www.altavistasa.com.ar\/adaptadores-cables\/748-cable-gtc-usb-20-a-micro-020-metros-230.html"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO NJ T39 COLOR EPSON C41 C43 C45 CX1500",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo Epson T039 (T039020) color",
+        "specs": "• Tipo: Cartucho de tinta inkjet alternativo (no original)\n• Código equivalente: Epson T039 \/ T039020\n• Color: Tricolor (un solo cartucho con los tres colores)\n• Impresoras compatibles: Epson Stylus C43SX, C43UX, C45 y Stylus CX1500\n• Tecnología: Inyección de tinta",
+        "fuente": "https:\/\/www.deliverycartuchos.com.ar\/productos\/cartucho-de-tinta-inkjet-alternativo-para-epson-t039-t039020-color\/"
+    },
+    {
+        "grupo": "CABLES\/PC||CABLE KOLKE DIVISOR DE AUDIO 3.5MM",
+        "found": true,
+        "titulo": "Kolke KCA-314 Adaptador divisor de audio 3.5 mm tipo Y",
+        "specs": "• Marca: Kolke\n• Modelo: KCA-314\n• Tipo: Adaptador divisor (splitter) de audio tipo Y\n• Conector de entrada: 1 plug 3.5 mm macho\n• Conectores de salida: 2 jacks 3.5 mm hembra (audio y micrófono)\n• Contactos: Bronce niquelado\n• Uso: Separar audio y micrófono en equipos con entradas independientes, o compartir el audio entre dos auriculares\n• Color: Negro",
+        "fuente": "https:\/\/www.seel.com.ar\/productos\/adaptador-tipo-y-kca314-plug-3-5-a-1-jack-mic-1-jack-audio\/"
+    },
+    {
+        "grupo": "PILAS||PILA ENERGIZER AA MAX ALKALINA TIRA X 10",
+        "found": true,
+        "titulo": "Energizer MAX AA alcalina - tira x 10 unidades",
+        "specs": "• Marca: Energizer\n• Línea: MAX\n• Tamaño: AA (doble A)\n• Química: Alcalina\n• Presentación: Pack de 10 unidades\n• Tecnología PowerSeal: protege el equipo contra derrames hasta 2 años después de agotada la pila\n• Vida útil en depósito: Hasta 12 años\n• Uso: Juguetes, joysticks, controles remotos y dispositivos de consumo general",
+        "fuente": "https:\/\/energizer.com\/product\/power\/energizer-max-aa-batteries\/"
+    },
+    {
+        "grupo": "SMARTPHONES\/FRIK\/SPIGEN\/TOUGH ARMOR||SPIGEN TOUGH ARMOR PARA SAMSUNG S8 PLUS",
+        "found": true,
+        "titulo": "Spigen Tough Armor para Samsung Galaxy S8 Plus",
+        "specs": "• Marca: Spigen\n• Línea: Tough Armor\n• Compatibilidad: Samsung Galaxy S8 Plus\n• Construcción: Doble capa, interior de TPU con patrón de red y carcasa exterior de policarbonato\n• Tecnología Air Cushion: Amortiguación en las cuatro esquinas contra golpes y caídas\n• Borde elevado: Labio de 2 mm que protege la pantalla apoyada boca abajo\n• Soporte: Parante integrado (kickstand)\n• Aberturas: Calados precisos para puertos, botones y cámara",
+        "fuente": "https:\/\/www.mobilefun.com\/spigen-tough-armor-samsung-galaxy-s8-plus-case-blue-63046"
     }
 ]
