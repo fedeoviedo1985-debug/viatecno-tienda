@@ -20,7 +20,9 @@ class FotosDesdeFuentes extends Command
 
     public function handle(): int
     {
-        $grupos = Producto::whereNotNull('spec_fuente')->where('spec_fuente', '!=', '')
+        // Solo fuentes que son una URL de verdad: el generador de fichas genericas deja
+        // spec_fuente = 'generada-desde-catalogo', que no tiene og:image que buscar.
+        $grupos = Producto::where('spec_fuente', 'like', 'http%')
             ->orderBy('grupo')->orderBy('id')
             ->get()
             ->groupBy('grupo');
