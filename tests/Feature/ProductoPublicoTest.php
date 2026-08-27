@@ -120,6 +120,27 @@ class ProductoPublicoTest extends TestCase
         $this->assertSame(0, Carrito::cantidadTotal());
     }
 
+    public function test_la_marca_basura_de_tango_no_sale_publicada(): void
+    {
+        // 6 de cada 11 artículos tienen marca "otras" o vacía: publicarla como marca
+        // real ensucia los datos estructurados y confunde al cliente.
+        $p = $this->producto('A1', 'CABLE HDMI RARISIMO NEGRO', ['marca' => 'otras']);
+
+        $html = $this->get($p->urlPublica())->assertOk()->getContent();
+
+        $this->assertStringNotContainsString('"brand"', $html);
+        $this->assertStringNotContainsString('· otras', $html);
+    }
+
+    public function test_la_marca_real_si_sale_publicada(): void
+    {
+        $p = $this->producto('A1', 'CABLE HDMI RARISIMO NEGRO', ['marca' => 'Kolke']);
+
+        $html = $this->get($p->urlPublica())->assertOk()->getContent();
+
+        $this->assertStringContainsString('"name":"Kolke"', $html);
+    }
+
     public function test_el_sitemap_lista_el_indice_las_paginas_y_los_productos(): void
     {
         $p = $this->producto('A1', 'CABLE HDMI RARISIMO NEGRO');

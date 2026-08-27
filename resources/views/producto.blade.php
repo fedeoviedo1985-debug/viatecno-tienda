@@ -7,6 +7,13 @@
     $specs   = trim((string) $rep->descripcion_tecnica);
     $foto    = $rep->fotoUrl() ?? optional($vars->first(fn ($v) => $v->fotoUrl()))->fotoUrl();
     $precio  = $rep->precioVigentePesos();
+
+    // El campo `marca` de Tango trae basura como "otras" o "-" en la mayoria de los
+    // articulos: eso NO puede salir publicado como marca real (ni en pantalla ni en los
+    // datos estructurados). Ver docs/correcciones-catalogo-tango.md.
+    $marca   = in_array(mb_strtolower(trim((string) $rep->marca)), ['', '-', 'otras', 'otra', 'sin marca', 'varios'], true)
+        ? null
+        : trim((string) $rep->marca);
     $waLink  = \App\Support\Ajustes::get('empresa_whatsapp_link', '5492235300130');
     $waTexto = rawurlencode('Hola! Vi en la web "' . $nombre . '" (cod. ' . $rep->codigo . ')'
         . ($hayStock ? '. Quería consultar por este artículo.' : ' y figura sin stock. ¿Lo consiguen?'));
@@ -15,7 +22,7 @@
     // producto, no relleno. Si no hay ficha, se arma con lo que sí sabemos.
     $resumen = $specs !== ''
         ? Str::limit(trim(preg_replace('/\s+/', ' ', str_replace('•', '', $specs))), 155)
-        : Str::limit($nombre . ($rep->marca ? ' — ' . $rep->marca : '') . '. Disponible en Via Tecno, Mar del Plata. Envíos a todo el país.', 155);
+        : Str::limit($nombre . ($marca ? ' — ' . $marca : '') . '. Disponible en Via Tecno, Mar del Plata. Envíos a todo el país.', 155);
     // Datos estructurados: es lo que le dice a Google el precio y si hay stock.
     $jsonLd = json_encode(array_filter([
         '@context'    => 'https://schema.org',
@@ -24,7 +31,7 @@
         'sku'         => $rep->codigo,
         'description' => $resumen,
         'image'       => $foto ? [$foto] : null,
-        'brand'       => $rep->marca ? ['@type' => 'Brand', 'name' => $rep->marca] : null,
+        'brand'       => $marca ? ['@type' => 'Brand', 'name' => $marca] : null,
         'offers'      => [
             '@type'         => 'Offer',
             'url'           => $rep->urlPublica(),
@@ -79,7 +86,7 @@
             <h1 class="text-2xl font-extrabold text-tinta leading-tight">{{ $nombre }}</h1>
 
             <p class="mt-1 text-xs text-gray-400">
-                Código {{ $rep->codigo }}@if ($rep->marca) · {{ $rep->marca }}@endif
+                Código {{ $rep->codigo }}@if ($marca) · {{ $marca }}@endif
             </p>
 
             <div class="mt-3">
