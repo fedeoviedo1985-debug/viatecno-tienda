@@ -1,2 +1,14 @@
 User-agent: *
-Disallow:
+Disallow: /gestion
+Disallow: /carrito
+Disallow: /mis-pedidos
+Disallow: /mi-cuenta
+Disallow: /mis-comprobantes
+Disallow: /datos-de-pago
+Disallow: /devoluciones
+Disallow: /login
+Disallow: /registro
+Disallow: /recuperar
+Allow: /
+
+Sitemap: https://viatecno.com.ar/sitemap.xml

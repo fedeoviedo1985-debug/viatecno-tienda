@@ -44,6 +44,17 @@ Route::get('/archivo/retencion/{pedido}/{i}', [ArchivoController::class, 'retenc
 // --- Catálogo (público; los precios se ven solo logueado) ---
 Route::view('/productos', 'catalogo')->name('productos');
 
+// Pagina propia de cada producto: es la unica forma de que Google indexe un articulo
+// (el catalogo es Livewire con modales). El id va al final del slug: "-p123".
+Route::get('/producto/{slug}', [\App\Http\Controllers\ProductoPublicoController::class, 'show'])
+    ->where('slug', '[A-Za-z0-9\-]+')
+    ->name('producto');
+
+Route::get('/sitemap.xml', [\App\Http\Controllers\SitemapController::class, 'index'])->name('sitemap');
+Route::get('/sitemap-paginas.xml', [\App\Http\Controllers\SitemapController::class, 'paginas'])->name('sitemap.paginas');
+Route::get('/sitemap-productos-{tramo}.xml', [\App\Http\Controllers\SitemapController::class, 'productos'])
+    ->whereNumber('tramo')->name('sitemap.productos');
+
 // --- Listado completo de una colección de la home (el "ver todo" de cada carrusel) ---
 Route::get('/coleccion/{clave}', function (string $clave) {
     abort_unless(\App\Support\Colecciones::existe($clave), 404);

@@ -70,7 +70,10 @@
             </template>
         </div>
         <div class="flex flex-col flex-1 p-3">
-            <p class="text-sm font-semibold text-tinta leading-tight line-clamp-2" title="{{ $rep->nombreComercial() }}">{{ $rep->nombreComercial() }}</p>
+            {{-- Link real (no un modal): es lo que sigue el buscador para llegar al producto. --}}
+            <a href="{{ $rep->urlPublica() }}" wire:navigate
+               class="text-sm font-semibold text-tinta leading-tight line-clamp-2 hover:text-marca-600 transition"
+               title="{{ $rep->nombreComercial() }}">{{ $rep->nombreComercial() }}</a>
 
             {{-- Colores disponibles. Con varios: swatches + conteo. Con uno solo:
                  swatch + nombre del color (antes no se explicitaba, p.ej. A25 solo Rosa). --}}

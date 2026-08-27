@@ -264,20 +264,47 @@ class Producto extends Model
             ->where(fn ($w) => $w->where('precio_usd', '>', 0)->orWhere('precio_pesos', '>', 0));
     }
 
+    /**
+     * URL propia e indexable del producto. Termina en "-p{id}" para que sea estable
+     * aunque cambie el nombre: el id es lo que resuelve, el texto es para Google y
+     * para que el link se entienda cuando alguien lo pega en WhatsApp.
+     */
+    public function slugPublico(): string
+    {
+        $texto = \Illuminate\Support\Str::slug($this->nombreComercial());
+
+        return ($texto !== '' ? $texto . '-' : '') . 'p' . $this->id;
+    }
+
+    public function urlPublica(): string
+    {
+        return route('producto', ['slug' => $this->slugPublico()]);
+    }
+
     /** ¿Se puede comprar ahora mismo, o solo mirarlo y consultar? */
     public function hayStock(): bool
     {
         return $this->estaPublicable();
     }
 
-    /** Condición SQL (agregada por grupo) equivalente a hayStock(), para poder ordenar. */
-    public static function sqlHayStock(): string
+    /** Condición SQL equivalente a hayStock(), para poder filtrar y ordenar en la base. */
+    public static function sqlCondicionStock(): string
     {
-        $cond = \App\Support\Reservas::activo()
+        return \App\Support\Reservas::activo()
             ? "disponibilidad = 'disponible' and (web_only = 1 or stock - reservado > 0)"
             : "disponibilidad = 'disponible'";
+    }
 
-        return "max(case when {$cond} then 1 else 0 end)";
+    /** 1/0 por fila. */
+    public static function sqlHayStockFila(): string
+    {
+        return 'case when ' . self::sqlCondicionStock() . ' then 1 else 0 end';
+    }
+
+    /** 1/0 por GRUPO (agregado): sirve para ordenar el catálogo con lo comprable arriba. */
+    public static function sqlHayStock(): string
+    {
+        return 'max(' . self::sqlHayStockFila() . ')';
     }
 
     /** Versión a nivel instancia del scope publicable: ¿este artículo se puede comprar
