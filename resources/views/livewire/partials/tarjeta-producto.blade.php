@@ -8,8 +8,12 @@
     @include('livewire.partials.tarjeta-vidrio', ['rep' => $rep])
 @elseif ($rep)
     @php
+        $hayStock  = $vars->contains(fn ($v) => $v->hayStock());
+        $waLink    = \App\Support\Ajustes::get('empresa_whatsapp_link', '5492235300130');
+        $waTexto   = rawurlencode('Hola! Vi en la web "' . $rep->nombreComercial() . '" (cod. ' . $rep->codigo . ') y figura sin stock. ¿Lo consiguen?');
         $data = $vars->map(fn ($v) => [
             'codigo'    => $v->codigo,
+            'stock'     => $v->hayStock(),
             'color'     => $v->colorLabel(),
             'sw'        => $v->swatchCss(),
             'foto'      => $v->fotoUrl(),
@@ -31,15 +35,16 @@
              qty: {},
              sel: null,
              galeria() { return [...new Set([this.fotoActual(), ...this.extras].filter(Boolean))] },
-             init() { this.sel = (this.v[0] || {}).codigo },
+             init() { let d = this.v.find(x => x.stock) || this.v[0] || {}; this.sel = d.codigo },
+             comprables() { return this.v.filter(x => x.stock) },
              fotoFallback() { let it = this.v.find(x => x.foto); return it ? it.foto : null },
              fotoActual() { let it = this.v.find(x => x.codigo === this.sel); return (it && it.foto) ? it.foto : this.fotoFallback() },
-             unidades() { return this.v.reduce((s, it) => s + (parseInt(this.qty[it.codigo]) || 0), 0) },
-             total() { return this.v.reduce((s, it) => s + ((parseInt(this.qty[it.codigo]) || 0) * it.precioNum), 0) },
+             unidades() { return this.comprables().reduce((s, it) => s + (parseInt(this.qty[it.codigo]) || 0), 0) },
+             total() { return this.comprables().reduce((s, it) => s + ((parseInt(this.qty[it.codigo]) || 0) * it.precioNum), 0) },
              fmt(n) { return n.toLocaleString('es-AR') },
              enviar() {
                  let p = {};
-                 this.v.forEach(it => { let q = parseInt(this.qty[it.codigo]) || 0; if (q > 0) p[it.codigo] = q });
+                 this.comprables().forEach(it => { let q = parseInt(this.qty[it.codigo]) || 0; if (q > 0) p[it.codigo] = q });
                  if (!Object.keys(p).length) return;
                  $wire.agregarVarios(p);
                  this.open = false; this.qty = {};
@@ -90,9 +95,15 @@
             </div>
 
             <div class="mt-2 flex items-center gap-1.5 flex-wrap">
-                <span class="inline-flex items-center gap-1 rounded-full bg-lima-50 text-lima-700 text-[10px] font-bold px-2 py-0.5">
-                    <span class="h-1.5 w-1.5 rounded-full bg-lima-500"></span> Disponible
-                </span>
+                @if ($hayStock)
+                    <span class="inline-flex items-center gap-1 rounded-full bg-lima-50 text-lima-700 text-[10px] font-bold px-2 py-0.5">
+                        <span class="h-1.5 w-1.5 rounded-full bg-lima-500"></span> Disponible
+                    </span>
+                @else
+                    <span class="inline-flex items-center gap-1 rounded-full bg-amber-50 text-amber-700 text-[10px] font-bold px-2 py-0.5">
+                        <span class="h-1.5 w-1.5 rounded-full bg-amber-500"></span> Sin stock — consultanos
+                    </span>
+                @endif
                 @if ($specs !== '')
                     <button @click="ficha = true"
                             class="inline-flex items-center gap-1 rounded-full bg-marca-50 text-marca-700 hover:bg-marca-100 text-[10px] font-bold px-2 py-0.5 transition">
@@ -108,11 +119,21 @@
                     <span class="text-lg font-extrabold" :class="v[0].precioAnt ? 'text-amber-600' : 'text-marca-700'">$<span x-text="v[0].precio"></span></span>
                 </p>
                 <p class="text-[10px] text-gray-400 mt-0.5">Precio sin imp. nac.: $<span x-text="v[0].sinImp"></span></p>
-                <button @click="open = true"
-                    class="mt-2 w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-lima-500 hover:bg-lima-600 active:scale-95 text-white font-bold py-2.5 text-sm shadow-sm shadow-lima-500/30 transition">
-                    <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
-                    Agregar al pedido
-                </button>
+                @if ($hayStock)
+                    <button @click="open = true"
+                        class="mt-2 w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-lima-500 hover:bg-lima-600 active:scale-95 text-white font-bold py-2.5 text-sm shadow-sm shadow-lima-500/30 transition">
+                        <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke-width="2.2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/></svg>
+                        Agregar al pedido
+                    </button>
+                @else
+                    {{-- Agotado: no entra al carrito. Se ofrece la consulta, que es lo que
+                         convierte la visita en una venta por WhatsApp. --}}
+                    <a href="https://wa.me/{{ $waLink }}?text={{ $waTexto }}" target="_blank" rel="noopener"
+                       class="mt-2 w-full inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#25D366] hover:bg-[#1da851] active:scale-95 text-white font-bold py-2.5 text-sm shadow-sm transition">
+                        <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4-.1-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.4.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2z"/></svg>
+                        Consultar por WhatsApp
+                    </a>
+                @endif
             </div>
         </div>
 
@@ -150,13 +171,16 @@
                 </div>
                 <div class="overflow-y-auto p-4 space-y-2.5">
                     <template x-for="item in v" :key="item.codigo">
-                        <div class="flex items-center gap-3">
+                        <div class="flex items-center gap-3" :class="item.stock ? '' : 'opacity-50'">
                             <span class="h-6 w-6 rounded-full border border-black/10 shrink-0" :style="`background:${item.sw}`"></span>
                             <div class="flex-1 min-w-0">
                                 <p class="text-sm font-medium text-tinta truncate" x-text="item.color"></p>
-                                <p class="text-[11px] text-gray-400">$<span x-text="item.precio"></span></p>
+                                <p class="text-[11px] text-gray-400">
+                                    <span x-show="item.stock">$<span x-text="item.precio"></span></span>
+                                    <span x-show="!item.stock" class="text-amber-600 font-semibold">Sin stock</span>
+                                </p>
                             </div>
-                            <div class="flex items-center gap-1.5 shrink-0">
+                            <div class="flex items-center gap-1.5 shrink-0" x-show="item.stock">
                                 <button type="button" @click="qty[item.codigo] = Math.max(0, (parseInt(qty[item.codigo]) || 0) - 1)" class="h-8 w-8 grid place-items-center rounded-full border-2 border-gray-200 text-tinta text-lg leading-none">−</button>
                                 <input type="number" min="0" inputmode="numeric" x-model.number="qty[item.codigo]" placeholder="0"
                                        class="w-12 text-center border-2 border-gray-200 rounded-lg py-1 text-sm outline-none focus:border-marca-400">

@@ -94,12 +94,21 @@
                                     <span class="h-4 w-4 rounded-full border border-black/10 shrink-0" style="background:{{ $c['sw'] }}" title="{{ $c['color'] }}"></span>
                                     <span class="text-xs text-gray-500">{{ $c['color'] }}</span>
                                 @endif
+                                @if ($c['stock'])
                                 <div class="flex items-center gap-1">
                                     <button type="button" @click="qty['{{ $c['codigo'] }}'] = Math.max(0, (parseInt(qty['{{ $c['codigo'] }}']) || 0) - 1)" class="h-7 w-7 grid place-items-center rounded-full border-2 border-gray-200 text-tinta text-lg leading-none">−</button>
                                     <input type="number" min="0" inputmode="numeric" x-model.number="qty['{{ $c['codigo'] }}']" placeholder="0"
                                            class="w-12 text-center border-2 border-gray-200 rounded-lg py-1 text-sm outline-none focus:border-marca-400">
                                     <button type="button" @click="qty['{{ $c['codigo'] }}'] = (parseInt(qty['{{ $c['codigo'] }}']) || 0) + 1" class="h-7 w-7 grid place-items-center rounded-full border-2 border-gray-200 text-tinta text-lg leading-none">+</button>
                                 </div>
+                                @else
+                                    {{-- Agotado: se muestra igual (vidriera) pero no se puede pedir. --}}
+                                    <a href="https://wa.me/{{ \App\Support\Ajustes::get('empresa_whatsapp_link', '5492235300130') }}?text={{ rawurlencode('Hola! Vi en la web ' . $modelo['label'] . ' ' . $c['color'] . ' (cod. ' . $c['codigo'] . ') y figura sin stock. ¿Lo consiguen?') }}"
+                                       target="_blank" rel="noopener"
+                                       class="inline-flex items-center gap-1 rounded-full bg-amber-50 text-amber-700 hover:bg-amber-100 text-[11px] font-bold px-2.5 py-1 transition">
+                                        Sin stock — consultar
+                                    </a>
+                                @endif
                             </div>
                         @endforeach
                     </div>

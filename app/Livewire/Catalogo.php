@@ -66,7 +66,7 @@ class Catalogo extends Component
 
     public function render()
     {
-        $base = Producto::publicable();
+        $base = Producto::enVidriera();
 
         if ($this->categoria !== '') {
             $base->where('categoria', $this->categoria);
@@ -108,13 +108,15 @@ class Catalogo extends Component
         } else {
             // Una tarjeta por GRUPO (producto-base): paginamos los grupos, no las variantes.
             $grupos = $base->selectRaw('grupo, COUNT(*) as variantes')
+                ->selectRaw(Producto::sqlHayStock() . ' as hay_stock')
                 ->groupBy('grupo')
+                ->orderByDesc('hay_stock')   // lo que se puede comprar va primero; lo agotado queda de vidriera
                 ->orderBy('grupo')
                 ->paginate(24);
 
             // Todas las variantes disponibles de los grupos visibles (todos los colores,
             // aunque la búsqueda haya matcheado solo uno).
-            $variantes = Producto::publicable()
+            $variantes = Producto::enVidriera()
                 ->whereIn('grupo', $grupos->pluck('grupo'))
                 ->orderBy('descripcion')
                 ->get()
@@ -122,7 +124,7 @@ class Catalogo extends Component
         }
 
         // Conteos por categoría (en GRUPOS, que es lo que ve el cliente).
-        $conteos = Producto::publicable()
+        $conteos = Producto::enVidriera()
             ->selectRaw('categoria, COUNT(DISTINCT grupo) as c')
             ->groupBy('categoria')
             ->pluck('c', 'categoria');
@@ -141,7 +143,7 @@ class Catalogo extends Component
         // 2º nivel: subcategorías (con conteo en grupos) de la categoría activa, si se subdivide.
         $subcategorias = collect();
         if ($this->categoria !== '' && Categoria::subcategorias($this->categoria)) {
-            $subConteos = Producto::publicable()
+            $subConteos = Producto::enVidriera()
                 ->where('categoria', $this->categoria)
                 ->selectRaw('subcategoria, COUNT(DISTINCT grupo) as c')
                 ->groupBy('subcategoria')

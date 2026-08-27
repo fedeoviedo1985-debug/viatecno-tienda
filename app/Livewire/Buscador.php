@@ -38,7 +38,7 @@ class Buscador extends Component
             return collect();
         }
 
-        $query = Producto::query()->publicable();
+        $query = Producto::query()->enVidriera();
         BuscadorInteligente::aplicar($query, $q);
 
         return $query->orderBy('descripcion')->limit(40)->get()

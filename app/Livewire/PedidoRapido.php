@@ -23,7 +23,7 @@ class PedidoRapido extends Component
     public function mount(string $familia): void
     {
         // 'familia' es el slug del rubro. Resolvemos contra los rubros publicables.
-        $prod = Producto::publicable()
+        $prod = Producto::enVidriera()
             ->get(['rubro', 'categoria'])
             ->first(fn ($p) => Str::slug($p->rubro) === $familia);
 
@@ -36,8 +36,8 @@ class PedidoRapido extends Component
 
     public function render()
     {
-        // Todos los productos publicables de la familia.
-        $productos = Producto::publicable()
+        // Toda la familia: lo comprable y lo agotado (esto ultimo es vidriera, se consulta).
+        $productos = Producto::enVidriera()
             ->where('rubro', $this->rubro)
             ->orderBy('descripcion')
             ->get();
@@ -66,9 +66,11 @@ class PedidoRapido extends Component
                     'foto'   => $v->fotoUrl(),
                     'precio' => $v->precioPesos(),
                     'precioFmt' => number_format($v->precioPesos(), 0, ',', '.'),
+                    'stock'  => $v->hayStock(),
                 ])->values(),
             ];
-        })->values();
+        })->sortByDesc(fn ($m) => $m['colores']->contains(fn ($c) => $c['stock']) ? 1 : 0)
+          ->values();
 
         // Filtro por marca SOLO cuando la familia se diferencia por modelo de teléfono
         // (en universales/tablets el eje es el tamaño → no hay marcas). El filtrado es

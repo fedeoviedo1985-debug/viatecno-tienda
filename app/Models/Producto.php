@@ -247,6 +247,39 @@ class Producto extends Model
         return $q;
     }
 
+    /**
+     * VIDRIERA: todo lo que el cliente puede VER, tenga stock o no.
+     *
+     * A propósito es más amplio que publicable(): un artículo sin stock igual se muestra
+     * (marcado como sin stock, con botón de consulta por WhatsApp) para que la gente lo
+     * encuentre buscando y pregunte. Lo que se puede COMPRAR lo sigue decidiendo
+     * publicable()/estaPublicable(), que es lo que valida el carrito.
+     *
+     * El único interruptor para sacar algo de la vista sigue siendo `activo` (o dejarlo
+     * sin precio).
+     */
+    public function scopeEnVidriera(Builder $q): Builder
+    {
+        return $q->where('activo', true)
+            ->where(fn ($w) => $w->where('precio_usd', '>', 0)->orWhere('precio_pesos', '>', 0));
+    }
+
+    /** ¿Se puede comprar ahora mismo, o solo mirarlo y consultar? */
+    public function hayStock(): bool
+    {
+        return $this->estaPublicable();
+    }
+
+    /** Condición SQL (agregada por grupo) equivalente a hayStock(), para poder ordenar. */
+    public static function sqlHayStock(): string
+    {
+        $cond = \App\Support\Reservas::activo()
+            ? "disponibilidad = 'disponible' and (web_only = 1 or stock - reservado > 0)"
+            : "disponibilidad = 'disponible'";
+
+        return "max(case when {$cond} then 1 else 0 end)";
+    }
+
     /** Versión a nivel instancia del scope publicable: ¿este artículo se puede comprar
      *  ahora mismo? Lo usa el carrito persistente para avisar si un renglón guardado dejó
      *  de estar disponible mientras esperaba. */
