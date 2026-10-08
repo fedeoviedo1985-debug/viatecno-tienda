@@ -12,7 +12,7 @@ class FichaGenerica
 {
     /** Prefijos de marca que aparecen abreviados en las descripciones de Tango. */
     private const MARCAS = [
-        'SAMSUNG' => 'Samsung', 'SAMS' => 'Samsung', 'SAM' => 'Samsung',
+        'SAMSUNG' => 'Samsung', 'SAMS' => 'Samsung', 'SAM' => 'Samsung', 'SA' => 'Samsung',
         'MOTOROLA' => 'Motorola', 'MOTO' => 'Motorola', 'MOT' => 'Motorola', 'MO' => 'Motorola', 'MT' => 'Motorola',
         'IPHONE' => 'iPhone', 'IPH' => 'iPhone', 'IP' => 'iPhone',
         'IPAD' => 'iPad',
@@ -35,13 +35,18 @@ class FichaGenerica
         'EDGE', 'POWER', 'POWE', 'POW', 'PLAY', 'PRIME', 'CORE', 'NEO', 'SE', 'GO',
         'ONE', 'ACTION', 'FUSION', 'HYPER', 'MACRO', 'ZOOM', 'STYLUS', 'TAB', 'MI',
         'BAND', 'WATCH', 'REDMI', 'POCO', '5G', '4G', 'XR', 'XS', '/', '+',
+        'AIR', 'EDG',
         'A', 'C', 'E', 'G', 'J', 'K', 'M', 'S', 'T', 'U', 'X', 'Y', 'Z',
     ];
 
     /** Abreviaturas del maestro que se escriben completas en la ficha. */
     private const EXPANDIR = [
         'NT' => 'Note', 'POWE' => 'Power', 'POW' => 'Power', 'PROMAX' => 'Pro Max',
+        'EDG' => 'Edge',
     ];
+
+    /** Sufijos de modelo que Tango a veces pega al numero: 16PLUS, M7PRO, S23FE. */
+    private const SUFIJOS_PEGADOS = 'PROMAX|PLUS|PRO|MAX|ULTRA|FE|AIR';
 
     /** Colores que Tango pone al final de la descripción. */
     private const COLORES = [
@@ -162,7 +167,9 @@ class FichaGenerica
 
             case 'agenda':
                 $b[] = 'Formato: tapa abatible tipo libro que cubre la pantalla';
-                $b[] = 'Interior: ranuras para tarjetas y bolsillo';
+                if (! self::esTablet($desc) && ! str_contains($desc, 'SMART CASE')) {
+                    $b[] = 'Interior: ranuras para tarjetas y bolsillo';
+                }
                 $b[] = 'Uso adicional: la tapa plegada funciona como soporte';
                 $b[] = 'Accesos: calados para cámara, botones y conectores';
                 break;
@@ -265,11 +272,23 @@ class FichaGenerica
         // Marca pegada al modelo: IPH11PMAX, I16PROMAX, SAMA32.
         foreach ($tokens as $i => $tk) {
             if (preg_match('/^(IPH|IP|I)(\d{1,2}.*)$/', trim($tk, '.,-'), $m) && preg_match('/^\d/', $m[2])) {
-                $tokens[$i] = $m[1];
+                $tokens[$i] = "IPH";   // I16PLUS: la I sola no es marca, se normaliza
                 array_splice($tokens, $i + 1, 0, [$m[2]]);
                 break;
             }
         }
+
+        // Sufijo pegado al numero: 16PLUS -> 16 PLUS, M7PRO -> M7 PRO, S23FE -> S23 FE.
+        $sep = [];
+        foreach ($tokens as $tk) {
+            if (preg_match('/^([A-Z]?\d+)(' . self::SUFIJOS_PEGADOS . ')$/', trim($tk, '.,-'), $m)) {
+                $sep[] = $m[1];
+                $sep[] = $m[2];
+            } else {
+                $sep[] = $tk;
+            }
+        }
+        $tokens = $sep;
 
         $inicio = null;
         $marca  = null;
@@ -281,7 +300,23 @@ class FichaGenerica
                 break;
             }
         }
+
+        // Sin marca escrita, S20..S29 es la linea Galaxy S de Samsung (VIDRIO 9D S25 PLUS).
         if ($inicio === null) {
+            foreach ($tokens as $i => $tk) {
+                if (preg_match('/^S2\d$/', trim($tk, '.,-'))) {
+                    $marca  = 'Samsung';
+                    $inicio = $i;
+                    break;
+                }
+            }
+        }
+        if ($inicio === null) {
+            return null;
+        }
+
+        // IP/I en un articulo de tablet es iPad, no iPhone: sin certeza, sin compatibilidad.
+        if ($marca === 'iPhone' && self::esTablet($desc)) {
             return null;
         }
 
@@ -313,6 +348,11 @@ class FichaGenerica
         $modelo = preg_replace('/\s+\/\s+/', ' / ', implode(' ', $partes));
 
         return trim($marca . ' ' . $modelo);
+    }
+
+    private static function esTablet(string $desc): bool
+    {
+        return str_contains($desc, 'TABLET') || str_contains($desc, 'IPAD');
     }
 
     /** ONE -> One, PLUS -> Plus; A32, S20, 5G y siglas de 2 letras quedan como están. */

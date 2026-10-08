@@ -152,4 +152,42 @@ class FichaGenericaTest extends TestCase
 
         $this->assertSame('• Ficha de la investigacion web', $p->fresh()->descripcion_tecnica);
     }
+    /** @dataProvider modelosAbreviados */
+    public function test_reconoce_modelos_abreviados_del_maestro(string $desc, string $compat): void
+    {
+        $f = FichaGenerica::para($desc, '');
+
+        $this->assertNotNull($f);
+        $this->assertStringContainsString('Compatibilidad: ' . $compat . "\n", $f['specs'] . "\n");
+    }
+
+    public static function modelosAbreviados(): array
+    {
+        return [
+            'air no se pierde'     => ['VIDRIO TEMPLADO 18D IP 17 AIR NEGRO', 'iPhone 17 Air'],
+            'galaxy s sin marca'   => ['VIDRIO 9D S25 PLUS', 'Samsung S25 Plus'],
+            'edge abreviado'       => ['VIDRIO 9D SA S25 EDG', 'Samsung S25 Edge'],
+            'sufijo pegado iphone' => ['VIDRIO TEMPLADO 18D I16PLUS NEGRO', 'iPhone 16 Plus'],
+            'sufijo pegado poco'   => ['VIDRIO TEMPLADO 9D POCO M7PRO NEGRO', 'Poco M7 Pro'],
+            'fe pegado'            => ['VIDRIO 9D SAMS S23FE', 'Samsung S23 FE'],
+        ];
+    }
+
+    public function test_ip_en_un_articulo_de_tablet_no_se_toma_como_iphone(): void
+    {
+        $f = FichaGenerica::para('VIDRIO TEMPLADO TABLET IP AIR 3', '');
+
+        $this->assertNotNull($f);
+        $this->assertStringNotContainsString('iPhone', $f['specs']);
+        $this->assertStringNotContainsString('Compatibilidad', $f['specs']);
+    }
+
+    public function test_la_agenda_de_tablet_no_promete_ranuras_para_tarjetas(): void
+    {
+        $f = FichaGenerica::para('FUNDA PARA TABLET IPAD 11 A16', 'SMARTPHONES/AGENDA||FUNDA PARA TABLET IPAD 11 A16');
+
+        $this->assertSame('agenda', $f['familia']);
+        $this->assertStringContainsString('Compatibilidad: iPad 11 A16', $f['specs']);
+        $this->assertStringNotContainsString('tarjetas', $f['specs']);
+    }
 }
