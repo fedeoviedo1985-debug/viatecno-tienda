@@ -9495,5 +9495,138 @@
         "titulo": "Soporte de pared Wallbox M2 para control remoto y celular",
         "specs": "• Tipo de producto: soporte organizador de pared\n• Modelo: Wallbox M2\n• Uso: guardar a mano el control remoto, el celular y objetos chicos\n• Colores: varios (surtidos)\n• Marca: Wallbox",
         "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "MICROFONOS\/PC||MICROFONO HYPERX QUADCAST P PC PS4 Y MAC",
+        "found": true,
+        "titulo": "HyperX QuadCast",
+        "specs": "• Tipo de producto: micrófono USB de condensador para streaming, podcast y gaming\n• Cápsulas: tres cápsulas de condensador electret de 14 mm\n• Patrones polares: estéreo, omnidireccional, cardioide y bidireccional\n• Respuesta en frecuencia: 20 Hz a 20 kHz\n• Sensibilidad: -36 dB (1 V\/Pa a 1 kHz)\n• Conexión: USB (Mini-B) y salida de auriculares de 3,5 mm\n• Silenciado: sensor táctil Tap-to-Mute con indicador LED\n• Montaje: soporte antivibración integrado\n• Compatibilidad: PC, Mac, PS5 y PS4\n• Peso: 250 g (solo micrófono)\n• Incluye: micrófono, cable USB y adaptador de montaje\n• Garantía del fabricante: 2 años",
+        "fuente": "https:\/\/hyperx.com\/products\/hyperx-quadcast-usb-microphone"
+    },
+    {
+        "grupo": "MOUSE\/GAMERS||MOUSE RAZER DEATHADDER ESSENTIAL",
+        "found": true,
+        "titulo": "Razer DeathAdder Essential",
+        "specs": "• Tipo de producto: mouse gamer con cable\n• Sensor: óptico de 6.400 DPI\n• Botones: 5 programables (Hyperesponse)\n• Switches: mecánicos, vida útil de hasta 10 millones de clicks\n• Diseño: ergonómico para mano derecha\n• Color: negro\n• Marca: Razer",
+        "fuente": "https:\/\/www.razer.com\/gaming-mice\/razer-deathadder-essential"
+    },
+    {
+        "grupo": "TECLADOS\/GAMERS||TECLADO CORSAIR K55 RGB SOFT RUBBER",
+        "found": true,
+        "titulo": "Corsair K55 RGB",
+        "specs": "• Tipo de producto: teclado gamer de membrana con cable\n• Teclas: tipo domo de goma, 110 teclas\n• Iluminación: RGB en 3 zonas con memoria interna\n• Teclas macro: 6 dedicadas y programables\n• Controles multimedia y de volumen dedicados, bloqueo de tecla Windows\n• Anti-ghosting: rollover selectivo de 8 teclas\n• Tasa de sondeo: 1.000 Hz\n• Resistencia a polvo y derrames: IP42\n• Apoyamuñecas desmontable de goma suave\n• Conexión: USB 2.0 tipo A\n• Software: Corsair iCUE\n• Garantía del fabricante: 2 años",
+        "fuente": "https:\/\/www.corsair.com\/us\/en\/p\/keyboards\/ch-9206015-na\/k55-rgb-gaming-keyboard-ch-9206015-na"
+    },
+    {
+        "grupo": "TECLADOS\/GAMERS||TECLADO THERMALTAKE X1 RGB CHERRY BLUE",
+        "found": true,
+        "titulo": "Thermaltake TT Premium X1 RGB Cherry MX Blue",
+        "specs": "• Tipo de producto: teclado mecánico gamer\n• Modelo: KB-TPX-BLBRUS-01\n• Switches: Cherry MX RGB Blue (táctiles con click), 50 millones de pulsaciones\n• Actuación: 2,2 mm, fuerza de 50 g\n• Iluminación: RGB de 16,8 millones de colores, 12 efectos\n• Teclas multimedia: 6\n• Anti-ghosting: N-key rollover por USB\n• Tasa de sondeo: 1.000 Hz\n• Pass-through: USB 2.0 y audio de 3,5 mm\n• Cable: mallado de 1,8 m, conector bañado en oro\n• Apoyamuñecas magnético desmontable\n• Dimensiones: 465 × 171 × 40 mm\n• Peso: 1.598 g",
+        "fuente": "https:\/\/www.thermaltake.com\/tt-premium-x1-rgb-cherry-mx-blue-keyboard.html"
+    },
+    {
+        "grupo": "MOUSE\/GAMERS||MOUSE THERMALTAKE VENTUS RGB",
+        "found": true,
+        "titulo": "Thermaltake Tt eSPORTS Ventus R RGB",
+        "specs": "• Tipo de producto: mouse gamer con cable\n• Modelo: Tt eSPORTS Ventus R RGB (MO-VER-WDOOBK-01)\n• Sensor: óptico PixArt PMW-3310, hasta 5.000 DPI\n• Botones: 5 programables\n• Perfiles: 5 perfiles de juego en memoria interna\n• Iluminación: RGB\n• Diseño: ergonómico con ventilación\n• Color: negro",
+        "fuente": "https:\/\/reseller.thermaltake.com.au\/index.php?product_id=366&route=product%2Fproduct"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/ROUTER||ROUTER TP-LINK ARCHER C60 DUAL BAND 5 ANTENAS",
+        "found": true,
+        "titulo": "TP-Link Archer C60 AC1350",
+        "specs": "• Tipo de producto: router Wi-Fi doble banda AC1350\n• Velocidad: 450 Mbps en 2,4 GHz y 867 Mbps en 5 GHz\n• Estándares: 802.11ac\/n\/a (5 GHz) y 802.11b\/g\/n (2,4 GHz)\n• Antenas: 5 externas (3 de 2,4 GHz y 2 de 5 GHz)\n• Puertos: 1 WAN y 4 LAN de 10\/100 Mbps\n• Funciones: red de invitados en ambas bandas, control parental, IPv6\n• Seguridad: WPA\/WPA2\n• Gestión: interfaz web y app TP-Link Tether\n• Alimentación: 12 V \/ 1 A\n• Dimensiones: 230 × 144 × 37 mm",
+        "fuente": "https:\/\/www.tp-link.com\/uk\/home-networking\/wifi-router\/archer-c60\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED TP-LINK WIFI USB WN822N",
+        "found": true,
+        "titulo": "TP-Link TL-WN822N",
+        "specs": "• Tipo de producto: adaptador Wi-Fi USB de alta ganancia\n• Velocidad: hasta 300 Mbps (802.11n)\n• Banda: 2,4 GHz\n• Antenas: 2 externas de 3 dBi\n• Interfaz: USB 2.0, con cable extensor USB de 1,5 m\n• Seguridad: WEP, WPA-PSK\/WPA2-PSK, botón WPS\n• Compatibilidad: Windows, Mac OS X y Linux\n• Dimensiones: 90 × 68 × 17 mm",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/home-networking\/adapter\/tl-wn822n\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED WIFI TP-LINK WN8200ND 300MBPS",
+        "found": true,
+        "titulo": "TP-Link TL-WN8200ND",
+        "specs": "• Tipo de producto: adaptador Wi-Fi USB de alta potencia\n• Velocidad: hasta 300 Mbps de recepción y 150 Mbps de transmisión\n• Banda: 2,4 GHz (802.11b\/g\/n)\n• Antenas: 2 desmontables de 5 dBi (conector RP-SMA)\n• Interfaz: USB, con cable extensor de 1,5 m\n• Seguridad: WEP, WPA\/WPA2, botón WPS\n• Compatibilidad: Windows, Mac OS X y Linux\n• Dimensiones: 91 × 61 × 24 mm",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/home-networking\/adapter\/tl-wn8200nd\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/ROUTER||ROUTER TP-LINK TL-WR740N 150MB PS",
+        "found": true,
+        "titulo": "TP-Link TL-WR740N",
+        "specs": "• Tipo de producto: router Wi-Fi N de 150 Mbps\n• Banda: 2,4 GHz (802.11b\/g\/n)\n• Antena: 1 fija omnidireccional de 5 dBi\n• Puertos: 1 WAN y 4 LAN de 10\/100 Mbps\n• Funciones: red de invitados, control parental, puente WDS, control de ancho de banda, IPv6\n• Seguridad: WEP, WPA\/WPA2, firewall SPI, botón WPS\n• Alimentación: 5 V \/ 0,6 A\n• Dimensiones: 174 × 118 × 33 mm",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/home-networking\/wifi-router\/tl-wr740n\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/ROUTER||ROUTER TP-LINK WR720N 150MBPS ANT. INTERNA",
+        "found": true,
+        "titulo": "TP-Link TL-WR720N",
+        "specs": "• Tipo de producto: router Wi-Fi N de 150 Mbps\n• Banda: 2,4 GHz (802.11b\/g\/n)\n• Antena: interna\n• Puertos: 1 WAN y 2 LAN de 10\/100 Mbps\n• Funciones: hasta 4 redes (SSID), control parental, puente WDS, control de ancho de banda\n• Seguridad: WEP, WPA\/WPA2, firewall SPI, botón WPS\n• Alimentación: 5 V \/ 0,6 A\n• Dimensiones: 158 × 122 × 32 mm",
+        "fuente": "https:\/\/www.tp-link.com\/us\/home-networking\/wifi-router\/tl-wr720n\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/SWITCH||SWITCH TP-LINK TL-SF1008D 8 PUERTOS 100MBPS",
+        "found": true,
+        "titulo": "TP-Link TL-SF1008D",
+        "specs": "• Tipo de producto: switch de escritorio no administrable\n• Puertos: 8 RJ45 de 10\/100 Mbps con auto MDI\/MDIX\n• Instalación: plug and play, sin configuración\n• Ahorro de energía: Green Ethernet, hasta 60% menos consumo\n• Control de flujo: IEEE 802.3x\n• Funcionamiento: sin ventilador, silencioso\n• Alimentación: fuente externa 5 V \/ 0,6 A\n• Gabinete: plástico, de escritorio\n• Dimensiones: 134,5 × 79 × 22,5 mm",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/business-networking\/unmanaged-switch\/tl-sf1008d\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED MERCUSYS 2.4 GHZ MW300UH 130MBPS",
+        "found": true,
+        "titulo": "Mercusys MW300UH",
+        "specs": "• Tipo de producto: adaptador Wi-Fi USB de alta ganancia\n• Velocidad: hasta 300 Mbps (802.11n)\n• Banda: 2,4 GHz (802.11b\/g\/n)\n• Antenas: 2 externas de 5 dBi\n• Interfaz: USB 2.0, con cable para ubicarlo sobre el escritorio\n• Seguridad: WPA-PSK\/WPA2-PSK\n• Compatibilidad: Windows 11, 10, 8.1, 8, 7 y XP",
+        "fuente": "https:\/\/www.mercusys.com\/en\/product\/details\/mw300uh\/"
+    },
+    {
+        "grupo": "TECLADOS\/USB||TECLADO GENIUS KB-118 CLASSIC USB",
+        "found": true,
+        "titulo": "Genius KB-118",
+        "specs": "• Tipo de producto: teclado de escritorio con cable\n• Formato: tamaño completo con teclado numérico\n• Teclas: cóncavas con serigrafía láser\n• Resistente a derrames: el líquido drena fuera del teclado\n• Conexión: USB, plug and play\n• Cable: 1,4 m\n• Compatibilidad: Windows 7, 8, 8.1 y 10; Mac OS X 10.8 o superior\n• Dimensiones: 462 × 167 × 26 mm\n• Peso: 467 g\n• Color: negro",
+        "fuente": "https:\/\/www.westbrookcomputers.co.uk\/4917-genius-kb-118-usb-desktop-keyboard-4710268257233.html"
+    },
+    {
+        "grupo": "PADMOUSE||MOUSE + PAD MARVO M315 + G1 7 BOTONES 1600 DPI",
+        "found": true,
+        "titulo": "Combo Marvo Scorpion M315 + pad G1",
+        "specs": "• Tipo de producto: combo gamer de mouse con cable y pad\n• Mouse: sensor óptico, 800 \/ 1.200 \/ 1.600 DPI\n• Botones: 7\n• Switches: 3 millones de clicks\n• Iluminación: 3 colores\n• Conexión: USB, cable de 1,6 m\n• Pad G1: 287 × 244 × 3 mm, base de goma antideslizante",
+        "fuente": "https:\/\/csnetgames.com\/en\/product\/645"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE RAZER GOLIATHUS GRAVITY CONTROL LARG",
+        "found": true,
+        "titulo": "Razer Goliathus Control Gravity Large",
+        "specs": "• Tipo de producto: pad de mouse gamer de tela\n• Superficie: Control, tejido con microtextura y fricción moderada para mayor precisión\n• Tamaño: Large, 444 × 355 mm\n• Espesor: 3 mm\n• Base: goma antideslizante\n• Bordes: cosidos, antidesgaste\n• Diseño: Gravity Edition",
+        "fuente": "https:\/\/www.razer.com\/newsroom\/product-news\/the-razer-goliathus-meaner-greener-slicker-than-before"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T196 AMARILLO P EPSON XP201 211",
+        "found": true,
+        "titulo": "Cartucho alternativo GTC T196 amarillo para Epson",
+        "specs": "• Tipo de producto: cartucho de tinta alternativo (no original Epson)\n• Modelo: GTC E-T196A\n• Color: amarillo\n• Contenido: 11,6 ml\n• Compatibilidad: Epson XP-101, XP-201, XP-204, XP-211, XP-214, XP-401, XP-411 y XP-702",
+        "fuente": "https:\/\/ddr.com.ar\/producto\/cartucho-alternativo-gtc-para-epson-e-t196a-195a-amarillo-116ml-xp-101-xp-201-xp204-xp-211-xp214-xp-401-xp-411-xp-702-w\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/TONER||TONER GTC TN1060 P BROTHER MFC1810 DCP1510",
+        "found": true,
+        "titulo": "Tóner alternativo GTC TN-1060 para Brother",
+        "specs": "• Tipo de producto: tóner alternativo (no original Brother)\n• Modelo: GTC TN-1060\n• Color: negro\n• Compatibilidad: Brother HL-1110, HL-1112, HL-1118, DCP-1510, DCP-1512, MFC-1810 y MFC-1815",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/toner-alternativo-gtc-para-brother-tn1060-1030-1070-175\/"
+    },
+    {
+        "grupo": "CABLES\/PC||CABLE USB A IMPRESORA GTC #229 1.8 MTS",
+        "found": true,
+        "titulo": "Cable USB para impresora GTC 229 1,8 m",
+        "specs": "• Tipo de producto: cable para impresora\n• Modelo: GTC 229\n• Conectores: USB-A a USB-B\n• Norma: USB 2.0\n• Largo: 1,8 m",
+        "fuente": "https:\/\/zettacomputacion.com.ar\/tienda\/marcas\/gtc\/cable-de-impresora-usb-2-0-18-mts-gtc-229\/"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/ESTABILIZADORES||PROLONGADOR TRV 4 TOMAS 1.5 M",
+        "found": true,
+        "titulo": "Prolongador TRV 4 tomas 1,5 m",
+        "specs": "• Tipo de producto: prolongador eléctrico (zapatilla)\n• Tomas: 4\n• Largo del cable: 1,5 m\n• Color: blanco\n• Marca: TRV",
+        "fuente": "redactada-desde-catalogo"
     }
 ]
