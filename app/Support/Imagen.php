@@ -49,7 +49,7 @@ class Imagen
         imagedestroy($img);
 
         $relativa = 'productos/' . Str::slug($codigo) . '.webp';
-        Storage::disk('public')->put($relativa, $webp);
+        self::escribir('public', $relativa, $webp);
 
         return $relativa;
     }
@@ -122,9 +122,28 @@ class Imagen
         $bytes = ob_get_clean();
         imagedestroy($img);
 
-        Storage::disk($disco)->put($relativa, $bytes);
+        self::escribir($disco, $relativa, $bytes);
 
         return $relativa;
+    }
+
+    /**
+     * Escribe el archivo REEMPLAZANDO el anterior aunque lo haya creado otro usuario
+     * del sistema (p.ej. una foto bajada por consola, de solo lectura para la web):
+     * primero lo borra (alcanza con permiso sobre la carpeta) y después lo crea.
+     * Si no se pudo escribir, falla en voz alta: el disco tiene throw=false y antes
+     * el panel decía "guardado" mientras seguía la foto vieja.
+     */
+    private static function escribir(string $disco, string $relativa, string $bytes): void
+    {
+        $fs = Storage::disk($disco);
+        if ($fs->exists($relativa)) {
+            $fs->delete($relativa);
+        }
+        if (! $fs->put($relativa, $bytes)) {
+            throw new \RuntimeException("No se pudo guardar la imagen ({$relativa}). Revisá permisos de storage.");
+        }
+        @chmod($fs->path($relativa), 0664);   // que la web y la consola puedan reemplazarla
     }
 
     /** PNG con paleta indexada → truecolor (imagewebp no soporta paleta). */

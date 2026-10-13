@@ -160,7 +160,18 @@ class Producto extends Model
         $ruta = $this->foto
             ?: FotoColor::rutaPara((string) $this->rubro, (string) $this->grupo, $this->colorLabel());
 
-        return $ruta ? asset('storage/' . $ruta) : null;
+        return $ruta ? self::urlVersionada($ruta) : null;
+    }
+
+    /**
+     * URL pública con ?v=<fecha de modificación>. Al reemplazar una foto se guarda con
+     * el MISMO nombre; sin la versión el navegador seguía mostrando la vieja (caché).
+     */
+    public static function urlVersionada(string $ruta): string
+    {
+        $v = @filemtime(\Illuminate\Support\Facades\Storage::disk('public')->path($ruta));
+
+        return asset('storage/' . $ruta) . ($v ? '?v=' . $v : '');
     }
 
     /** Fotos EXTRA del modelo (compartidas por todos los colores del grupo), ordenadas. */
