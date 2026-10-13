@@ -9525,7 +9525,7 @@
         "fuente": "https:\/\/www.thermaltake.com\/tt-premium-x1-rgb-cherry-mx-blue-keyboard.html"
     },
     {
-        "grupo": "MOUSE\/GAMERS||MOUSE THERMALTAKE VENTUS RGB",
+        "grupo": "MOUSE\/GAMERS||MOUSE THERMALTAKE VENTUS R RGB",
         "found": true,
         "titulo": "Thermaltake Tt eSPORTS Ventus R RGB",
         "specs": "• Tipo de producto: mouse gamer con cable\n• Modelo: Tt eSPORTS Ventus R RGB (MO-VER-WDOOBK-01)\n• Sensor: óptico PixArt PMW-3310, hasta 5.000 DPI\n• Botones: 5 programables\n• Perfiles: 5 perfiles de juego en memoria interna\n• Iluminación: RGB\n• Diseño: ergonómico con ventilación\n• Color: negro",
@@ -9546,7 +9546,7 @@
         "fuente": "https:\/\/www.tp-link.com\/ar\/home-networking\/adapter\/tl-wn822n\/"
     },
     {
-        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED WIFI TP-LINK WN8200ND 300MBPS",
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED WIFI TP-LINK WN8200ND 150 300MBPS",
         "found": true,
         "titulo": "TP-Link TL-WN8200ND",
         "specs": "• Tipo de producto: adaptador Wi-Fi USB de alta potencia\n• Velocidad: hasta 300 Mbps de recepción y 150 Mbps de transmisión\n• Banda: 2,4 GHz (802.11b\/g\/n)\n• Antenas: 2 desmontables de 5 dBi (conector RP-SMA)\n• Interfaz: USB, con cable extensor de 1,5 m\n• Seguridad: WEP, WPA\/WPA2, botón WPS\n• Compatibilidad: Windows, Mac OS X y Linux\n• Dimensiones: 91 × 61 × 24 mm",
@@ -9574,7 +9574,7 @@
         "fuente": "https:\/\/www.tp-link.com\/ar\/business-networking\/unmanaged-switch\/tl-sf1008d\/"
     },
     {
-        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED MERCUSYS 2.4 GHZ MW300UH 130MBPS",
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED MERCUSYS 2.4 GHZ MW300UH 300MBPS",
         "found": true,
         "titulo": "Mercusys MW300UH",
         "specs": "• Tipo de producto: adaptador Wi-Fi USB de alta ganancia\n• Velocidad: hasta 300 Mbps (802.11n)\n• Banda: 2,4 GHz (802.11b\/g\/n)\n• Antenas: 2 externas de 5 dBi\n• Interfaz: USB 2.0, con cable para ubicarlo sobre el escritorio\n• Seguridad: WPA-PSK\/WPA2-PSK\n• Compatibilidad: Windows 11, 10, 8.1, 8, 7 y XP",
