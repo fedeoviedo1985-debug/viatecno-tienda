@@ -8027,7 +8027,7 @@
         "fuente": "https:\/\/www.fonejoy.com\/official-lg-ead63849203-type-c-usb-data-cable-nexus-5x-g5-h850-q8-h970-v30-h930.html"
     },
     {
-        "grupo": "MOUSE\/GAMERS||MOUSE MARVO G920 SCORPION 8 BOTONES 4000DPI",
+        "grupo": "MOUSE\/GAMERS||MOUSE MARVO G920 8 BOTONES 4000DPI",
         "found": true,
         "titulo": "Mouse gamer Marvo Scorpion G920",
         "specs": "• Tipo: Mouse gamer con cable, diseño ergonómico para diestros\n• Sensor: Óptico Avago A3050\n• Resolución: 6 niveles ajustables, de 500 a 4000 DPI\n• Botones: 8 programables, incluye botón sniper\n• Tasa de reporte: 125 \/ 250 \/ 500 \/ 1000 Hz\n• Iluminación: RGB con 16 millones de colores\n• Switches: Vida útil de 10 millones de pulsaciones\n• Conexión: USB 2.0 con cable de 1,8 m\n• Compatibilidad: Windows XP o superior, con software de configuración",
@@ -9880,5 +9880,12 @@
         "titulo": "Adaptador USB-C a auxiliar 3,5 mm Teky",
         "specs": "• Tipo de producto: adaptador de audio\n• Conectores: USB-C macho a jack auxiliar 3,5 mm hembra\n• Uso: conectar auriculares o cables auxiliares de 3,5 mm a un celular con puerto USB-C\n• Marca: Teky",
         "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "MOUSE\/GAMERS||MOUSE MARVO G920 8 BOTONES 4000 DPI",
+        "found": true,
+        "titulo": "Mouse gamer Marvo Scorpion G920",
+        "specs": "• Tipo: Mouse gamer con cable, diseño ergonómico para diestros\n• Sensor: Óptico Avago A3050\n• Resolución: 6 niveles ajustables, de 500 a 4000 DPI\n• Botones: 8 programables, incluye botón sniper\n• Tasa de reporte: 125 \/ 250 \/ 500 \/ 1000 Hz\n• Iluminación: RGB con 16 millones de colores\n• Switches: Vida útil de 10 millones de pulsaciones\n• Conexión: USB 2.0 con cable de 1,8 m\n• Compatibilidad: Windows XP o superior, con software de configuración",
+        "fuente": "https:\/\/www.marvo.ro\/index.php?route=product\/product&product_id=103"
     }
 ]
