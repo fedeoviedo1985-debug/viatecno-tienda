@@ -185,6 +185,49 @@ class GestionFichasTest extends TestCase
         $this->assertFalse($p->specs_manual);
     }
 
+    public function test_specs_seeder_saca_el_color_del_titulo_si_el_grupo_tiene_varios_colores(): void
+    {
+        [$negro, $rojo] = $this->grupoConVariantes();
+        // Un nombre viejo que este mismo seeder había puesto con el color de la otra variante.
+        $negro->update(['nombre_comercial' => 'JBL Go 4 Rojo']);
+
+        $json = tempnam(sys_get_temp_dir(), 'specs');
+        file_put_contents($json, json_encode([
+            ['grupo' => $negro->grupo, 'found' => true, 'titulo' => 'JBL Go 4 Rojo', 'specs' => '• Investigada', 'fuente' => 'https://y.com'],
+        ]));
+        SpecsSeeder::$ruta = $json;
+        try {
+            $this->artisan('db:seed', ['--class' => SpecsSeeder::class]);
+        } finally {
+            SpecsSeeder::$ruta = null;
+            @unlink($json);
+        }
+
+        // La web agrega " · Negro" / " · Rojo": el nombre no puede traer el color de otra variante.
+        $this->assertSame('JBL Go 4', $negro->refresh()->nombre_comercial);
+        $this->assertSame('JBL Go 4', $rojo->refresh()->nombre_comercial);
+    }
+
+    /** @dataProvider titulosConColor */
+    public function test_sin_color_limpia_los_formatos_de_titulo(string $titulo, string $esperado): void
+    {
+        $this->assertSame($esperado, SpecsSeeder::sinColor($titulo));
+    }
+
+    public static function titulosConColor(): array
+    {
+        return [
+            ['Parlante Ultimate Ears Wonderboom 2 Rojo', 'Parlante Ultimate Ears Wonderboom 2'],
+            ['Cargador de auto Tecnocel DF008 22,5W USB y USB-C — gris', 'Cargador de auto Tecnocel DF008 22,5W USB y USB-C'],
+            ['Mouse Pad Noga 3D con Gel Apoya Muneca Antideslizante - Violeta', 'Mouse Pad Noga 3D con Gel Apoya Muneca Antideslizante'],
+            ['Raptor Inferno Pro X 7.1 Wireless (blanco)', 'Raptor Inferno Pro X 7.1 Wireless'],
+            ['Smartwatch Kolke KVR-716 1.91" IP68 con llamadas Bluetooth (plata)', 'Smartwatch Kolke KVR-716 1.91" IP68 con llamadas Bluetooth'],
+            ['Auriculares GTC HSG-175 Bluetooth 4.2 Negro/Rojo - Vincha con micrófono', 'Auriculares GTC HSG-175 Bluetooth 4.2 - Vincha con micrófono'],
+            ['Logitech K250 - Teclado compacto Bluetooth (rosa, distribución español)', 'Logitech K250 - Teclado compacto Bluetooth (rosa, distribución español)'],
+            ['Pasta térmica Halnziye HY880 30 g', 'Pasta térmica Halnziye HY880 30 g'],
+        ];
+    }
+
     public function test_filtro_prioridad_muestra_con_foto_y_sin_ficha(): void
     {
         $this->actingAs($this->dev(), 'staff');

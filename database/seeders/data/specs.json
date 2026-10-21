@@ -7637,7 +7637,7 @@
     {
         "grupo": "MOUSE\/INALAMBRICOS||MOUSE LOGITECH M196 WIRELESS BT",
         "found": true,
-        "titulo": "Mouse inalámbrico Logitech M196 Bluetooth blanco",
+        "titulo": "Mouse inalámbrico Logitech M196 Bluetooth",
         "specs": "• Tipo: mouse óptico inalámbrico compacto, diseño ambidiestro\n• Conexión: Bluetooth, sin receptor USB\n• Botones: 3 botones no personalizables, con clics silenciosos\n• Alimentación: 1 pila AA, hasta 12 meses de autonomía\n• Dimensiones: 105 x 67 x 38 mm\n• Peso: 70,5 g sin pila\n• Compatibilidad: Windows, macOS, ChromeOS y otros sistemas con Bluetooth\n• Material: fabricado con plástico reciclado",
         "fuente": "https:\/\/www.logitech.com\/en-in\/shop\/p\/m196-bluetooth-mouse"
     },
@@ -9802,6 +9802,83 @@
         "found": true,
         "titulo": "Adaptador Lightning a miniplug 3,5 mm",
         "specs": "• Tipo de producto: adaptador de audio\n• Conectores: Lightning macho a jack 3,5 mm hembra\n• Uso: conectar auriculares con cable 3,5 mm a un iPhone con puerto Lightning",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "TECLADOS\/INALAMBRICOS||TECLADO LOGITECH K250 BLUETOOTH NEGRO ESP",
+        "found": true,
+        "titulo": "Teclado Logitech K250 Bluetooth compacto negro",
+        "specs": "• Tipo de producto: teclado inalámbrico Bluetooth compacto\n• Modelo: Logitech K250\n• Distribución: compacta con teclado numérico; idioma español\n• Conexión: Bluetooth Low Energy, sin receptor USB\n• Alcance: 10 m\n• Pilas: 2 AAA incluidas, hasta 12 meses de duración\n• Patas inclinables (7°)\n• Compatibilidad: Windows 10\/11, macOS 12 o posterior, ChromeOS, Linux, iPadOS e iOS 15 o posterior, Android 12 o posterior\n• Dimensiones: 369,9 × 136,9 × 22,8 mm\n• Peso: 380 g\n• Color: negro",
+        "fuente": "https:\/\/www.logitech.com\/es-ar\/shop\/p\/k250"
+    },
+    {
+        "grupo": "ADAPTADORES\/AUDIO Y VIDEO||ADAPTADOR BLUETOOTH TP-LINK UB600 BT 6.0",
+        "found": true,
+        "titulo": "Adaptador Bluetooth 6.0 TP-Link UB600 USB nano",
+        "specs": "• Tipo de producto: adaptador Bluetooth USB nano\n• Modelo: TP-Link UB600\n• Versión: Bluetooth 6.0\n• Conecta hasta 7 dispositivos Bluetooth a la vez\n• Conexión: puerto USB de la PC o notebook\n• Compatibilidad: Windows 11\/10\/8.1\/7 (Windows 7 requiere instalar el driver)\n• Dimensiones: 14,8 × 6,8 × 18,9 mm",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/home-networking\/adapter\/ub600\/"
+    },
+    {
+        "grupo": "CAMARAS\/WEBCAM||CAMARA IP TAPO C500 1080P PARA EXTERIOR WIFI MOVIMIENTO",
+        "found": true,
+        "titulo": "Cámara IP Wi-Fi TP-Link Tapo C500 para exterior 1080p motorizada",
+        "specs": "• Tipo de producto: cámara de seguridad Wi-Fi para exterior, motorizada\n• Modelo: TP-Link Tapo C500\n• Resolución: 1080p Full HD (1920 × 1080)\n• Movimiento: giro horizontal de 360° y vertical de 131° (cobertura)\n• Lente: 3,89 mm, F2.0, campo visual de 85,5° diagonal\n• Visión nocturna infrarroja (LED IR de 850 nm)\n• Detección de movimiento, de personas y de manipulación\n• Audio bidireccional (micrófono y parlante) y sirena de 90 dB\n• Almacenamiento: ranura microSD (tarjeta no incluida)\n• Wi-Fi 2,4 GHz (802.11b\/g\/n)\n• Protección: IP65 contra polvo y agua\n• Alimentación: adaptador 12 V \/ 1 A incluido\n• Dimensiones: 123,8 × 123 × 90 mm\n• App: Tapo (iOS y Android)",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/home-networking\/cloud-camera\/tapo-c500\/"
+    },
+    {
+        "grupo": "MOUSE\/INALAMBRICOS||MOUSE GENIUS NX-7000X INALAMBRICO",
+        "found": true,
+        "titulo": "Mouse inalámbrico Genius NX-7000X negro",
+        "specs": "• Tipo de producto: mouse inalámbrico\n• Modelo: Genius NX-7000X\n• Sensor: óptico, 1200 DPI\n• Botones: 3 (izquierdo, derecho y rueda con clic)\n• Conexión: 2,4 GHz con receptor USB-A, alcance hasta 10 m\n• Pila: 1 AA (incluida)\n• Compatibilidad: Windows 8, 10 y 11; macOS 10.8 o posterior\n• Dimensiones: 105 × 59,1 × 37,6 mm\n• Peso: 51,7 g aprox. (con receptor)\n• Color: negro",
+        "fuente": "https:\/\/www.geniusnet.com\/en\/products\/view\/nx_7000x"
+    },
+    {
+        "grupo": "GAMEPAD\/ ACCESORIOS GAMER\/CONSOLA||GAMEPAD RAPTOR APEX RGB NEGRO PS3 PC",
+        "found": true,
+        "titulo": "Control inalámbrico Raptor Apex RGB negro",
+        "specs": "• Tipo de producto: control (gamepad) inalámbrico\n• Modelo: Raptor Apex\n• Conexión: inalámbrica Bluetooth, alcance 8 m\n• Compatibilidad: PlayStation, PC, Nintendo Switch y Android (según el fabricante)\n• Iluminación RGB\n• Funciones: turbo y botones programables\n• Batería: 600 mAh, más de 10 h de uso continuo, carga en 3 h\n• Carga: USB-C, cable incluido\n• Color: negro",
+        "fuente": "https:\/\/www.raptor-gaming.com.ar\/control-raptor-apex-wireless-p-pc-ps3-swith-android-negro--det--0418394"
+    },
+    {
+        "grupo": "GAMEPAD\/ ACCESORIOS GAMER\/CONSOLA||GAMEPAD RAPTOR APEX RGB BLANCO PS3 PC",
+        "found": true,
+        "titulo": "Control inalámbrico Raptor Apex RGB blanco",
+        "specs": "• Tipo de producto: control (gamepad) inalámbrico\n• Modelo: Raptor Apex\n• Conexión: inalámbrica Bluetooth, alcance 8 m\n• Compatibilidad: PlayStation, PC, Nintendo Switch y Android (según el fabricante)\n• Iluminación RGB\n• Funciones: turbo y botones programables\n• Batería: 600 mAh, más de 10 h de uso continuo, carga en 3 h\n• Carga: USB-C, cable incluido\n• Color: blanco",
+        "fuente": "https:\/\/www.raptor-gaming.com.ar\/producto\/control-raptor-apex-wireless-white\/"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/PC\/USB||AURICULARES RAPTOR SHADOW CORE RGB 3.5MM",
+        "found": true,
+        "titulo": "Auriculares gamer Raptor Shadow Core RGB 3,5 mm negro",
+        "specs": "• Tipo de producto: auriculares gamer con cable y micrófono\n• Modelo: Raptor Shadow Core RGB (versión jack 3,5 mm)\n• Impedancia: 20 ohms ± 15%\n• Sensibilidad: 113 dB\n• Micrófono: omnidireccional, 100 Hz a 10 kHz\n• Conexión: plug 3,5 mm, cable de 2 m\n• Iluminación RGB\n• Peso: 275 g\n• Color: negro",
+        "fuente": "https:\/\/www.raptor-gaming.com.ar\/producto\/auricular-raptor-shadow-core-rgb-jack\/"
+    },
+    {
+        "grupo": "PILAS||PILA PHILCO LR41 192 1.5V",
+        "found": true,
+        "titulo": "Pila botón alcalina Philco LR41 (192) 1,5 V",
+        "specs": "• Tipo de producto: pila botón alcalina\n• Modelo: LR41, equivalente 192 \/ LR736 \/ VG3A\n• Tensión: 1,5 V\n• Medidas: 7,9 mm de diámetro × 3,6 mm de alto\n• Marca: Philco",
+        "fuente": "https:\/\/www.rapidonline.com\/gp-gppba192f035-alkaline-button-cell-192-lr41-card-of-10-18-0411"
+    },
+    {
+        "grupo": "CABLES\/AUDIO Y VIDEO||CABLE HDMI PREMIUM 2 MTS V2.1 8K UHD",
+        "found": true,
+        "titulo": "Cable HDMI 2.1 Premium 8K de 2 m",
+        "specs": "• Tipo de producto: cable HDMI macho a macho\n• Versión: HDMI 2.1\n• Resolución: hasta 8K UHD\n• Largo: 2 m\n• Marca: Kolke",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "FUNDAS\/ACCESORIOS||BRAZALETE TEKY 6.5\"",
+        "found": true,
+        "titulo": "Brazalete deportivo para celular Teky hasta 6,5\"",
+        "specs": "• Tipo de producto: brazalete deportivo porta celular\n• Compatibilidad: celulares de hasta 6,5\"\n• Color: negro\n• Marca: Teky",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "ADAPTADORES\/EXTRAS||ADAPTADOR TIPO C A AUX TEKY",
+        "found": true,
+        "titulo": "Adaptador USB-C a auxiliar 3,5 mm Teky",
+        "specs": "• Tipo de producto: adaptador de audio\n• Conectores: USB-C macho a jack auxiliar 3,5 mm hembra\n• Uso: conectar auriculares o cables auxiliares de 3,5 mm a un celular con puerto USB-C\n• Marca: Teky",
         "fuente": "redactada-desde-catalogo"
     }
 ]
