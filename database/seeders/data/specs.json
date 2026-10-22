@@ -9887,5 +9887,348 @@
         "titulo": "Mouse gamer Marvo Scorpion G920",
         "specs": "• Tipo: Mouse gamer con cable, diseño ergonómico para diestros\n• Sensor: Óptico Avago A3050\n• Resolución: 6 niveles ajustables, de 500 a 4000 DPI\n• Botones: 8 programables, incluye botón sniper\n• Tasa de reporte: 125 \/ 250 \/ 500 \/ 1000 Hz\n• Iluminación: RGB con 16 millones de colores\n• Switches: Vida útil de 10 millones de pulsaciones\n• Conexión: USB 2.0 con cable de 1,8 m\n• Compatibilidad: Windows XP o superior, con software de configuración",
         "fuente": "https:\/\/www.marvo.ro\/index.php?route=product\/product&product_id=103"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/SWITCH||SWITCH TP-LINK 8 PUERTOS SF1008D",
+        "found": true,
+        "titulo": "TP-Link TL-SF1008D",
+        "specs": "• Tipo de producto: switch de escritorio no administrable\n• Puertos: 8 RJ45 de 10\/100 Mbps con auto MDI\/MDIX\n• Instalación: plug and play, sin configuración\n• Ahorro de energía: Green Ethernet, hasta 60% menos consumo\n• Control de flujo: IEEE 802.3x\n• Funcionamiento: sin ventilador, silencioso\n• Alimentación: fuente externa 5 V \/ 0,6 A\n• Gabinete: plástico, de escritorio\n• Dimensiones: 134,5 × 79 × 22,5 mm",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/business-networking\/unmanaged-switch\/tl-sf1008d\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/ROUTER||ROUTER TP-LINK WA901ND 3 ANTENAS POE",
+        "found": true,
+        "titulo": "Access Point TP-Link TL-WA901ND 450 Mbps 3 Antenas",
+        "specs": "• Tipo de producto: punto de acceso inalámbrico N\n• Estándar Wi-Fi: IEEE 802.11n\/g\/b en banda 2.4 GHz\n• Velocidad: hasta 450 Mbps\n• Antenas: 3 omnidireccionales desmontables de 5 dBi (conector RP-SMA)\n• Puerto: 1 RJ45 Ethernet 10\/100 Mbps\n• Alimentación PoE: pasiva, datos y energía por cable Ethernet hasta 30 m (100 pies)\n• Modos de operación: Access Point, Cliente, Repetidor Universal\/WDS y Bridge\n• Frecuencia: 2.4 - 2.4835 GHz",
+        "fuente": "https:\/\/www.tp-link.com\/ar\/home-networking\/access-point\/tl-wa901nd\/"
+    },
+    {
+        "grupo": "MOUSE\/GAMERS||MOUSE LOGITECH G203 LIGHTSYNC NEGRO GAMER USB",
+        "found": true,
+        "titulo": "Mouse gamer Logitech G203 LIGHTSYNC RGB negro",
+        "specs": "• Tipo de producto: mouse gamer con cable\n• Modelo: Logitech G203 LIGHTSYNC\n• Sensor: óptico de nivel gamer\n• Resolución: 200 a 8.000 DPI, hasta 5 niveles guardados (software G HUB)\n• Botones: 6 programables\n• Iluminación: LIGHTSYNC RGB, 16,8 millones de colores\n• Frecuencia de respuesta USB: 1000 Hz (1 ms)\n• Microprocesador: ARM de 32 bits\n• Cable: USB, 2,1 m\n• Dimensiones: 116,6 × 62,1 × 38,2 mm\n• Peso: 85 g\n• Color: negro",
+        "fuente": "https:\/\/www.logitechg.com\/es-ar\/shop\/p\/g203-lightsync-rgb-gaming-mouse"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/BLUETOOTH||AURICULARES SKULLCANDY DIME GRIS S2DMW-P744",
+        "found": true,
+        "titulo": "Auriculares Skullcandy Dime True Wireless Gris",
+        "specs": "• Tipo: auriculares in-ear true wireless (TWS)\n• Bluetooth: 5.0\n• Drivers: 6 mm\n• Batería: hasta 3,5 h por carga + 8,5 h adicionales con el estuche (12 h totales)\n• Carga: estuche con cable micro-USB\n• Micrófono: en cada auricular (permite usar cada lado por separado)\n• Controles: botón físico por auricular (pistas, llamadas, volumen, asistente)\n• Resistencia: al agua y sudor\n• Incluye: estuche de carga y almohadillas S\/M\/L\n• Modelo: S2DMW-P744 (Chill Grey)",
+        "fuente": "https:\/\/www.bhphotovideo.com\/c\/product\/1647696-REG\/skullcandy_s2dmw_p744_dime_true_wireless_headphone.html"
+    },
+    {
+        "grupo": "PILAS||PILA PHILCO CR2032 LITHIO",
+        "found": true,
+        "titulo": "Pila botón Philco CR2032",
+        "specs": "• Tipo de producto: pila botón de litio\n• Modelo: CR2032\n• Voltaje nominal: 3 V\n• Química: litio - dióxido de manganeso\n• Medidas estándar CR2032: 20 mm de diámetro x 3,2 mm de alto\n• Usos típicos: relojes, controles remotos, llaves de auto, balanzas y placas madre de PC\n• Advertencia: mantener fuera del alcance de los niños (riesgo de ingestión)",
+        "fuente": null
+    },
+    {
+        "grupo": "PILAS||PILA PHILCO CR2025 LITHIO",
+        "found": true,
+        "titulo": "Pila botón Philco CR2025",
+        "specs": "• Tipo de producto: pila botón de litio\n• Modelo: CR2025\n• Voltaje nominal: 3 V\n• Química: litio - dióxido de manganeso\n• Medidas estándar CR2025: 20 mm de diámetro x 2,5 mm de alto\n• Usos típicos: relojes, controles remotos, llaves de auto y balanzas\n• Advertencia: mantener fuera del alcance de los niños (riesgo de ingestión)",
+        "fuente": null
+    },
+    {
+        "grupo": "SMARTPHONES\/VIDRIO TEMPLADO\/TABLET||VIDRIO TEMPLADO TABLET AIR 11 24",
+        "found": true,
+        "titulo": "Vidrio templado para iPad Air 11\" (2024)",
+        "specs": "• Tipo de producto: protector de pantalla de vidrio templado\n• Compatibilidad: iPad Air 11\" (2024)\n• Material: vidrio templado\n• Cobertura: superficie plana de la pantalla\n• Colocación: adhesivo de silicona, se puede quitar sin dejar residuo\n• Función: absorbe golpes y evita rayaduras en la pantalla original",
+        "fuente": null
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||TINTA EPSON 544 NEGRO 65ML",
+        "found": true,
+        "titulo": "Botella de Tinta Epson 544 Negro 65 ml",
+        "specs": "• Tipo de producto: Botella de tinta original\n• Marca: Epson\n• Modelo: T544120-AL (544)\n• Color: Negro\n• Contenido: 65 ml\n• Sistema: EcoTank, 4 colores\n• Compatible con EcoTank: L1250, L1350, L3110, L3150, L3210, L3250\n• También compatible con: L3310, L3350, L3352, L3560, L5190, L5290",
+        "fuente": "https:\/\/epson.com.ar\/Para-el-hogar\/Tintas\/Botellas-de-Tinta-Epson-T544\/i\/T544120-AL"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/PC\/PIN 3.5MM||AURICULARES LOGITECH H151 C MIC 3.5MM",
+        "found": true,
+        "titulo": "Auriculares con micrófono Logitech H151 3.5 mm",
+        "specs": "• Tipo de producto: Auriculares estéreo de vincha con micrófono\n• Marca: Logitech\n• Modelo: H151\n• Conexión: plug único de 3,5 mm (PC, tablet, smartphone)\n• Respuesta de frecuencia (auriculares): 20 Hz - 20 kHz\n• Impedancia: 22 ohmios\n• Sensibilidad (auriculares): 122 dB +\/-3 dB\n• Micrófono: bidireccional, giratorio, con supresión de ruido\n• Respuesta de frecuencia (micrófono): 100 Hz - 6,5 kHz\n• Controles: volumen y silencio integrados en el cable\n• Largo del cable: 1,8 m",
+        "fuente": "https:\/\/www.logitech.com\/es-ar\/shop\/p\/h151-stereo-headset"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/PC\/PIN 3.5MM||AURICULARES LOGITECH PRO GAMER",
+        "found": true,
+        "titulo": "Auriculares gamer Logitech G PRO Gaming Headset negro",
+        "specs": "• Tipo de producto: Auriculares gamer cableados con micrófono\n• Marca: Logitech G\n• Modelo: PRO Gaming Headset (981-000811)\n• Drivers: PRO-G de malla híbrida\n• Micrófono: condensador de calidad profesional con filtro anti-pop y cancelación de ruido\n• Conexión: cables analógicos desmontables con controles en línea\n• Almohadillas: cuero sintético premium + juego extra de microgamuza incluido\n• Compatibilidad: PC, Xbox One, PlayStation 4, Nintendo Switch y dispositivos móviles\n• Color: Negro",
+        "fuente": "https:\/\/news.logitech.com\/press-releases\/news-details\/2018\/Logitech-G-Launches-New-PRO-Gaming-Headset\/default.aspx"
+    },
+    {
+        "grupo": "MICROFONOS\/PC||MICROFONO JBL QUANTUM STREAM TALK PC PS5 Y MAC",
+        "found": true,
+        "titulo": "Micrófono JBL Quantum Stream Talk USB",
+        "specs": "• Tipo de producto: Micrófono condensador USB para streaming y gaming\n• Marca: JBL\n• Modelo: Quantum Stream Talk (JBLSTRMTALKBLKAM)\n• Cápsula: condensador electret de 6 mm\n• Patrón polar: supercardioide\n• Respuesta de frecuencia: 50 Hz - 12 kHz\n• Muestreo: 44,1 \/ 48 \/ 96 kHz, 16\/24 bits\n• Conexión: USB-C (5 V, 500 mA) + salida de auriculares de 3,5 mm\n• Controles: perilla multifunción (ganancia, volumen y silencio) y amortiguador en la base\n• Dimensiones con soporte: 10,5 x 10 x 18,5 cm\n• Peso: 146 g",
+        "fuente": "https:\/\/www.jbl.com.ar\/QUANTUM-STREAM-TALK.html"
+    },
+    {
+        "grupo": "PENDRIVE||PENDRIVE SANDISK WIRELESS STICK 16GB",
+        "found": true,
+        "titulo": "Pendrive inalámbrico SanDisk Connect Wireless Stick 16GB",
+        "specs": "• Tipo de producto: Pendrive con conexión inalámbrica Wi-Fi\n• Marca: SanDisk\n• Línea: Connect Wireless Stick\n• Modelo: SDWS4-016G\n• Capacidad: 16 GB\n• Interfaz: USB 2.0\n• Conectividad: Wi-Fi (para computadoras, teléfonos y tablets)\n• Dimensiones: aprox. 79 x 20 x 13 mm\n• Peso: aprox. 22 g\n• Color: Negro",
+        "fuente": "https:\/\/www.sabrepc.com\/SDWS4-016G-A46-SanDisk-S775300"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE RAZER GOLIATHUS COSMIC SMALL",
+        "found": true,
+        "titulo": "Pad mouse Razer Goliathus Speed Cosmic Edition Small",
+        "specs": "• Tipo de producto: Pad mouse gamer\n• Marca: Razer\n• Línea: Goliathus Speed Cosmic Edition\n• Modelo: RZ02-01910100-R3M1\n• Tamaño: Small\n• Superficie: Speed\n• Dimensiones: 270 x 215 mm\n• Espesor: 3 mm",
+        "fuente": "https:\/\/www.inet.se\/produkt\/6608131\/razer-goliathus-speed-cosmic-small"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE RAZER GOLIATHUS COSMIC SPEED LARGE",
+        "found": true,
+        "titulo": "Pad mouse Razer Goliathus Speed Cosmic Edition Large",
+        "specs": "• Tipo de producto: Pad mouse gamer\n• Marca: Razer\n• Línea: Goliathus Speed Cosmic Edition\n• Modelo: RZ02-01910300-R3M1\n• Tamaño: Large\n• Superficie: Speed\n• Dimensiones: 444 x 355 mm\n• Espesor: 3 mm",
+        "fuente": "https:\/\/www.inet.se\/produkt\/6608133\/razer-goliathus-speed-cosmic-large"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE RAZER FIREFLY CLOTH EDITION",
+        "found": true,
+        "titulo": "Pad mouse Razer Firefly Cloth Edition Chroma RGB",
+        "specs": "• Tipo de producto: Pad mouse gamer de tela con iluminación RGB\n• Marca: Razer\n• Modelo: Firefly Cloth Edition (RZ02-02000100-R3M1)\n• Superficie: tela con tratamiento texturizado, equilibrio velocidad\/control\n• Iluminación: Razer Chroma, 16,8 millones de colores, en bordes izquierdo, derecho e inferior\n• Software: Razer Synapse, sincroniza con dispositivos Chroma\n• Base: goma antideslizante\n• Conexión: USB, cable de aprox. 2,1 m\n• Dimensiones: 355 x 255 x 4 mm\n• Peso: 475 g",
+        "fuente": "https:\/\/www.gdm.or.jp\/pressrelease\/2016\/1122\/186483"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE RAZER GOLIATHUS SMALL CONTROL",
+        "found": true,
+        "titulo": "Pad mouse Razer Goliathus Control Edition Small",
+        "specs": "• Tipo de producto: Pad mouse gamer\n• Marca: Razer\n• Línea: Goliathus Control Edition\n• Modelo: RZ02-01070500-R3M1\n• Tamaño: Small\n• Material: tela\n• Dimensiones: 270 x 215 mm\n• Espesor: 3 mm",
+        "fuente": "https:\/\/www.inet.se\/produkt\/6606764\/razer-goliathus-small-control"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE RAZER GOLIATHUS MEDIUM CONTROL",
+        "found": true,
+        "titulo": "Pad mouse Razer Goliathus Control Medium",
+        "specs": "• Tipo de producto: Mouse pad gamer de tela\n• Modelo: Razer Goliathus Control Edition (RZ02-01070600-R3M1)\n• Tamaño: Medium\n• Dimensiones: 355 x 254 mm\n• Espesor: 3 mm\n• Superficie: tejido de textura marcada, orientado al control\n• Base: goma antideslizante\n• Bordes: marco cosido anti-deshilachado\n• Diseño: de tela, flexible y portátil",
+        "fuente": "https:\/\/www.topachat.com\/pages\/detail2_cat_est_gaming_puis_rubrique_est_wg_pctap_puis_ref_est_in10074915.html"
+    },
+    {
+        "grupo": "PADMOUSE||PAD MOUSE RAZER GOLIATHUS LARGE CONTROL",
+        "found": true,
+        "titulo": "Pad mouse Razer Goliathus Control Large",
+        "specs": "• Tipo de producto: Mouse pad gamer de tela\n• Modelo: Razer Goliathus Control Edition (RZ02-01070700-R3M1)\n• Tamaño: Large\n• Dimensiones: 444 x 355 mm\n• Espesor: 3 mm\n• Superficie: tejido de textura marcada, orientado al control\n• Base: goma antideslizante\n• Bordes: marco cosido anti-deshilachado\n• Material: tela",
+        "fuente": "https:\/\/www.inet.se\/produkt\/6606766\/razer-goliathus-large-control"
+    },
+    {
+        "grupo": "TECLADOS\/INALAMBRICOS||TECLADO Y MOUSE GENIUS 8230 BT Y 2.4GHZ",
+        "found": true,
+        "titulo": "Combo teclado y mouse inalámbrico Genius SlimStar 8230 blanco",
+        "specs": "• Tipo de producto: Combo teclado y mouse inalámbrico\n• Modelo: Genius SlimStar 8230\n• Conectividad: modo dual Bluetooth 5.3 o receptor USB 2.4 GHz (no simultáneos)\n• Multidispositivo: hasta 3 equipos (2 por Bluetooth + 1 por 2.4 GHz)\n• Alcance: hasta 10 metros\n• Teclado: perfil delgado, teclas tipo chiclet, 12 teclas de función (8 de audio, 4 de Internet), 9 teclas multimedia, tecla calculadora y tecla Copilot\n• Mouse: óptico, 1200 DPI, 3 botones con rueda de desplazamiento\n• Alimentación: 1 pila AA para el teclado y 1 pila AA para el mouse\n• Compatibilidad: Windows, macOS, ChromeOS; en Bluetooth también iPadOS 13.4+ y Android 7+\n• Dimensiones del teclado: 441 x 140,8 x 30,8 mm (452 g aprox.)\n• Color: blanco",
+        "fuente": "https:\/\/www.geniusnet.com\/en\/products\/view\/slimstar_8230"
+    },
+    {
+        "grupo": "MOUSE\/INALAMBRICOS||MOUSE LOGITECH M170 WIRELESS",
+        "found": true,
+        "titulo": "Mouse inalámbrico Logitech M170",
+        "specs": "• Tipo de producto: Mouse inalámbrico\n• Modelo: Logitech M170\n• Conexión: inalámbrica 2.4 GHz con receptor USB\n• Alcance inalámbrico: 10 metros\n• Sensor: óptico, 1000 DPI\n• Botones: 3 (clic izquierdo\/derecho y botón central)\n• Alimentación: 1 pila AA (incluida), hasta 12 meses de duración\n• Interruptor de encendido\/apagado: sí\n• Dimensiones: 97,7 x 61,5 x 35,2 mm\n• Peso: 69,3 g (con pila)\n• Compatibilidad: Windows 10\/11, macOS 10.8 o posterior, ChromeOS, Linux (kernel 2.6+)",
+        "fuente": "https:\/\/www.logitech.com\/en-us\/shop\/p\/m170-wireless-mouse"
+    },
+    {
+        "grupo": "ACCESORIOS VARIOS||PASTA TERMICA COOLER MASTER CRYOFUZE 5",
+        "found": true,
+        "titulo": "Pasta térmica Cooler Master CryoFuze 5",
+        "specs": "• Tipo de producto: Pasta térmica (thermal grease) para CPU\/GPU\n• Modelo: Cooler Master CryoFuze 5\n• Contenido: 3 g\n• Viscosidad: 100 Pa.s (22 °C)\n• Gravedad específica: 3,0 (25 °C)\n• Rango de estabilidad térmica: -50 °C a 240 °C\n• Incluye: espátula y limpiador de pasta",
+        "fuente": "https:\/\/www.coolermaster.com\/en-global\/products\/cryofuze-5\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/TONER||TONER GTC 150A HP M110W M111A",
+        "found": true,
+        "titulo": "Tóner alternativo GTC 150A (W1500A) para HP",
+        "specs": "• Tipo de producto: Tóner alternativo compatible (no original)\n• Marca: GTC\n• Modelo: W1500A (150A)\n• Color: negro\n• Rendimiento: 975 páginas (al 5% de cobertura)\n• Tecnología: láser\n• Compatible con: HP Laser M110, M111A, M111W, M141, MFP M141W, M15A y M28A\n• Viene cargado: sí",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/toner-alternativo-gtc-para-hp-w1500a-m110-m141-mfpm141w\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T133 CIAN P EPSON TX125",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo GTC T133 cian para Epson",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (no original)\n• Marca: GTC\n• Modelo: T133 (equivalente a Epson 133)\n• Color de tinta: cian\n• Capacidad: 13 ml\n• Recargable: no\n• Compatible con: Epson Stylus TX125, TX133, TX235W, TX420W y Stylus Office TX320F\n• Presentación: 1 unidad",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/cartucho-alternativo-gtc-para-epson-tx125-133\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T133M MAGENTA",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo GTC T133 magenta para Epson",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (no original)\n• Marca: GTC\n• Modelo: T133 (equivalente a Epson 133)\n• Color de tinta: magenta\n• Capacidad: 13 ml\n• Recargable: no\n• Compatible con: Epson Stylus TX125, TX133, TX235W, TX420W y Stylus Office TX320F\n• Presentación: 1 unidad",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/cartucho-alternativo-gtc-para-epson-tx125-133\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T133A",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo GTC T133 amarillo para Epson",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (no original)\n• Marca: GTC\n• Modelo: T133 (equivalente a Epson 133)\n• Color de tinta: amarillo\n• Capacidad: 13 ml\n• Recargable: no\n• Compatible con: Epson Stylus TX125, TX133, TX235W, TX420W y Stylus Office TX320F\n• Presentación: 1 unidad",
+        "fuente": "https:\/\/gtcshop.com.ar\/productos\/cartucho-alternativo-gtc-para-epson-tx125-133\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T297N P EPSON XP231",
+        "found": true,
+        "titulo": "Cartucho de tinta alternativo GTC T297N negro para Epson XP-231",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (no original)\n• Marca: GTC\n• Modelo: GT-T297N (equivalente a Epson 297)\n• Color de tinta: negro\n• Capacidad: 17 ml\n• Compatible con: Epson Expression XP-231 y XP-241\n• Presentación: 1 unidad",
+        "fuente": "https:\/\/electronicajck.com\/shop\/7612-gtc-gt-t297n-cartucho-alternativo-para-epson-xp231-241-t297-t296-negro-black-17ml-4076"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/PC\/PIN 3.5MM||AURICULARES EDIFIER K830 BLANCO C MIC",
+        "found": true,
+        "titulo": "Auriculares Edifier K830 con micrófono blanco",
+        "specs": "• Tipo de producto: Auriculares vincha para PC con micrófono\n• Modelo: Edifier K830\n• Respuesta de frecuencia: 20 Hz - 20 kHz\n• Impedancia: 32 Ω\n• Sensibilidad: 98 dB\n• Conector: 3.5 mm (ficha única)\n• Largo del cable: 2 m\n• Control en el cable: sí\n• Peso: 210 g\n• Color: blanco",
+        "fuente": "https:\/\/www.pchouse.com.bd\/edifier-k830-headphone"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/PIN 3.5MM||AURICULARES JBL T110 MANOS LIBRES",
+        "found": true,
+        "titulo": "Auriculares in-ear JBL Tune 110 con micrófono blanco",
+        "specs": "• Tipo de producto: Auriculares in-ear con cable y micrófono (manos libres)\n• Modelo: JBL Tune 110 (JBLT110WHTAM)\n• Driver: dinámico de 9 mm\n• Respuesta de frecuencia: 20 Hz - 20 kHz\n• Sensibilidad: 96 dB (1 kHz\/1 mW)\n• Impedancia: 16 Ω\n• Micrófono: sí, con control remoto de un botón\n• Conector: jack 3.5 mm\n• Cable: plano antienredos, 1,1 m aprox.\n• Peso: 12,7 g\n• Color: blanco",
+        "fuente": "https:\/\/www.hard-digital.com.ar\/producto\/6925281949814_auricular-jbl-tune-110-blanco-in-ear"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T195 6 7 NEGRO P EPSON XP 201 11",
+        "found": true,
+        "titulo": "Cartucho alternativo GTC T195\/T196\/T197 negro para Epson",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (compatible)\n• Marca: GTC\n• Modelo: T195 \/ T196 \/ T197\n• Color: Negro\n• Capacidad: 13 ml\n• Impresoras compatibles: Epson Expression XP-101, XP-201, XP-211, XP-401, XP-411",
+        "fuente": "https:\/\/ddr.com.ar\/producto\/cartucho-gtc-p-epson-t195-t196-t197-negro-13ml-xp101-xp201-xp401-xp211-xp411-2532\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T196 CIAN EPSON XP 201 211",
+        "found": true,
+        "titulo": "Cartucho alternativo GTC T196 cian para Epson",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (compatible)\n• Marca: GTC\n• Modelo: E-T196C \/ 195C\n• Color: Cian\n• Capacidad: 11,6 ml\n• Impresoras compatibles: Epson Expression XP-101, XP-201, XP-204, XP-211, XP-214, XP-401, XP-411, XP-702",
+        "fuente": "https:\/\/ddr.com.ar\/producto\/cartucho-alternativo-gtc-para-epson-e-t196c-195c-cyan-116ml-xp-101-xp-201-xp204-xp-211-xp214-xp-401-xp-411-xp-702-workf\/"
+    },
+    {
+        "grupo": "CONSUMIBLES\/CARTUCHOS\/ TINTAS||CARTUCHO GTC T196 MAGENTA P EPSON XP211",
+        "found": true,
+        "titulo": "Cartucho alternativo GTC T196 magenta para Epson",
+        "specs": "• Tipo de producto: Cartucho de tinta alternativo (compatible)\n• Marca: GTC\n• Modelo: E-T196M \/ 195M\n• Color: Magenta\n• Capacidad: 11,6 ml\n• Impresoras compatibles: Epson Expression XP-101, XP-201, XP-204, XP-211, XP-214, XP-401, XP-411, XP-702",
+        "fuente": "https:\/\/ddr.com.ar\/producto\/cartucho-alternativo-gtc-para-epson-e-t196m-195m-magenta-116ml-xp-101-xp-201-xp-204-xp-211-xp-214-xp-401-xp-411-xp-702\/"
+    },
+    {
+        "grupo": "PARLANTES\/PORTATIL||PARLANTE PORTATIL LENOVO K3 PRO",
+        "found": true,
+        "titulo": "Parlante portátil Bluetooth Lenovo thinkplus K3 Pro negro",
+        "specs": "• Tipo de producto: Parlante portátil Bluetooth\n• Marca: Lenovo (línea thinkplus)\n• Modelo: K3 Pro\n• Conectividad: Bluetooth 5.0\n• Alcance: 8 a 10 metros\n• Batería: 1200 mAh\n• Autonomía: 6 a 8 horas\n• Tiempo de carga: 3 horas\n• Micrófono incorporado para llamadas manos libres\n• Color: Negro",
+        "fuente": "https:\/\/www.elryan.com\/en\/lenovo-thinkplus-k3-pro-wireless-speaker-bluetooth-5-1200mah-black-2126608.html"
+    },
+    {
+        "grupo": "PENDRIVE||PENDRIVE HIKVISION M200 64GB USB 3.0 METALICO",
+        "found": true,
+        "titulo": "Pendrive Hikvision M200 64GB USB 3.0 metálico",
+        "specs": "• Tipo de producto: Pendrive (memoria USB)\n• Marca: Hikvision\n• Modelo: HS-USB-M200-64G\n• Capacidad: 64 GB\n• Interfaz: USB 3.0\n• Velocidad de lectura: hasta 80 MB\/s\n• Velocidad de escritura: hasta 25 MB\/s\n• Carcasa: metálica\n• Dimensiones: 38 x 12 x 5 mm\n• Peso: 8 g\n• Compatibilidad: Windows 11\/10\/8\/7, macOS 10.6 o superior, Linux 2.4 o superior",
+        "fuente": "https:\/\/www.comx-computers.co.za\/HS-USB-M200-64G-specifications-309198.htm"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/EXTENSOR DE RANGO||EXTENSOR DE RANGO MERCUSYS MW300RE 2.4GHZ 3 ANT",
+        "found": true,
+        "titulo": "Extensor de rango Wi-Fi Mercusys MW300RE N300",
+        "specs": "• Tipo de producto: Extensor de rango (repetidor) Wi-Fi\n• Marca: Mercusys\n• Modelo: MW300RE\n• Velocidad: hasta 300 Mbps\n• Estándares: IEEE 802.11n\/g\/b\n• Frecuencia: 2,4 GHz\n• Antenas: 3 externas (MIMO)\n• Botón: Reset\/WPS\n• Seguridad: WPA-PSK\/WPA2-PSK\n• Dimensiones: 101 x 74,8 x 75,8 mm",
+        "fuente": "https:\/\/www.mercusys.com\/es\/product\/details\/mw300re"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/EXTENSOR DE RANGO||ACCESS POINT TP-LINK TL-WA5210G OUTDOOR",
+        "found": true,
+        "titulo": "Access point exterior TP-Link TL-WA5210G 2,4 GHz 54 Mbps",
+        "specs": "• Tipo de producto: Access point \/ CPE inalámbrico para exterior\n• Marca: TP-Link\n• Modelo: TL-WA5210G\n• Frecuencia: 2,4 GHz\n• Velocidad: hasta 54 Mbps (802.11g)\n• Antena: direccional de doble polarización 12 dBi integrada\n• Apertura de haz: 60° horizontal \/ 30° vertical\n• Puertos: 1 RJ45 10\/100 con PoE pasivo, 1 conector RP-SMA para antena externa\n• Modos: AP, Cliente, WDS Bridge, Repetidor, AP Router (WISP Client)\n• Protección: ESD 15 kV, rayos 4000 V, terminal de puesta a tierra\n• Dimensiones: 265 x 120 x 83 mm",
+        "fuente": "https:\/\/www.tp-link.com\/es\/business-networking\/outdoor-radio\/tl-wa5210g\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/EXTENSOR DE RANGO||EXTENSOR DE RANGO TP-LINK WA850RE",
+        "found": true,
+        "titulo": "Extensor de rango Wi-Fi TP-Link TL-WA850RE N300",
+        "specs": "• Tipo de producto: Extensor de rango (repetidor) Wi-Fi\n• Marca: TP-Link\n• Modelo: TL-WA850RE\n• Velocidad: hasta 300 Mbps\n• Estándares: IEEE 802.11n\/g\/b\n• Frecuencia: 2,4 GHz\n• Puertos: 1 Ethernet 10\/100 Mbps (RJ45)\n• Botones: RE (extensor) y Reset\n• Modos: extensor de rango o punto de acceso\n• Seguridad: WEP, WPA-PSK\/WPA2-PSK\n• Alimentación: 100-240 V, enchufe directo a pared",
+        "fuente": "https:\/\/www.tp-link.com\/es\/home-networking\/range-extender\/tl-wa850re\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/ANTENA||ANTENA TP-LINK OUTDOOR CPE210 DIRECCIONAL",
+        "found": true,
+        "titulo": "CPE exterior TP-Link CPE210 2,4 GHz 300 Mbps 9 dBi",
+        "specs": "• Tipo de producto: CPE \/ antena inalámbrica direccional para exterior\n• Marca: TP-Link\n• Modelo: CPE210\n• Frecuencia: 2,4 GHz\n• Velocidad: hasta 300 Mbps (802.11b\/g\/n)\n• Antena: direccional 2x2 MIMO de doble polarización 9 dBi\n• Apertura de haz: 65° horizontal \/ 40° vertical\n• Puertos: 1 Ethernet 10\/100 Mbps blindado con entrada PoE pasivo\n• Alimentación: PoE pasivo 24 V (adaptador incluido)\n• Protección: IPX5\n• Dimensiones: 224 x 79 x 60 mm",
+        "fuente": "https:\/\/www.tp-link.com\/es\/business-networking\/outdoor-radio\/cpe210\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/EXTENSOR DE RANGO||EXTENSOR DE RANGO TP-LINK RE200 DUAL BAND",
+        "found": true,
+        "titulo": "Extensor de rango Wi-Fi TP-Link RE200 AC750 doble banda",
+        "specs": "• Tipo de producto: Extensor de rango (repetidor) Wi-Fi doble banda\n• Marca: TP-Link\n• Modelo: RE200 (AC750)\n• Velocidad: hasta 300 Mbps en 2,4 GHz + 433 Mbps en 5 GHz\n• Estándares: 802.11b\/g\/n (2,4 GHz) y 802.11a\/n\/ac (5 GHz)\n• Puertos: 1 Ethernet 10\/100 Mbps (RJ45)\n• Botones: RE (extensor) y Reset\n• Modos: extensor de rango o punto de acceso\n• Alimentación: 100-240 V, enchufe directo a pared",
+        "fuente": "https:\/\/www.tp-link.com\/es\/home-networking\/range-extender\/re200\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED TP-LINK T2U USB DUAL BAND",
+        "found": true,
+        "titulo": "Adaptador Wi-Fi USB TP-Link Archer T2U AC600 doble banda",
+        "specs": "• Tipo de producto: Adaptador de red Wi-Fi USB doble banda\n• Marca: TP-Link\n• Modelo: Archer T2U (AC600)\n• Velocidad: hasta 200 Mbps en 2,4 GHz + 433 Mbps en 5 GHz\n• Estándares: 802.11b\/g\/n (2,4 GHz) y 802.11a\/n\/ac (5 GHz)\n• Interfaz: USB 2.0\n• Seguridad: WEP, WPA\/WPA2, WPA-PSK\/WPA2-PSK\n• Sistemas operativos: Windows 11\/10\/8.1\/8\/7",
+        "fuente": "https:\/\/www.tp-link.com\/es\/home-networking\/adapter\/archer-t2u\/"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED TP-LINK T2U NANO AC600 DUAL BAND",
+        "found": true,
+        "titulo": "Adaptador Wi-Fi USB nano TP-Link Archer T2U Nano AC600 doble banda",
+        "specs": "• Tipo de producto: Adaptador de red Wi-Fi USB nano doble banda\n• Marca: TP-Link\n• Modelo: Archer T2U Nano (AC600)\n• Velocidad: hasta 200 Mbps en 2,4 GHz + 433 Mbps en 5 GHz\n• Estándares: 802.11ac\/a\/n\/g\/b\n• Interfaz: USB 2.0\n• Antena: omnidireccional\n• Dimensiones: 15 x 7,1 x 18,6 mm\n• Seguridad: WEP 64\/128 bits, WPA-PSK\/WPA2-PSK, 802.1x\n• Sistemas operativos: Windows 11\/10\/8.1\/8\/7\/XP, Mac OS X 10.9 a 10.13",
+        "fuente": "https:\/\/www.tp-link.com\/es\/home-networking\/adapter\/archer-t2u-nano\/"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE USB BASEUS IPHONE 1MT",
+        "found": true,
+        "titulo": "Cable USB a Lightning Baseus Cafule 2.4A 1 m",
+        "specs": "• Tipo de producto: Cable USB a Lightning para iPhone\n• Marca: Baseus\n• Línea: Cafule\n• Modelo: CALKLF-BG1\n• Conectores: USB \/ Lightning\n• Longitud: 1 m\n• Corriente máxima: 2.4 A\n• Materiales: exterior de nylon trenzado, puntas de aluminio\n• Color: gris y negro",
+        "fuente": "https:\/\/masterfoto.lv\/en\/kabeli\/49859-baseus-cafule-usb-lightning-cable-24a-1m-grayblack-calklfbg1.html"
+    },
+    {
+        "grupo": "TECLADOS\/GAMERS||TECLADO CORSAIR K70 PRO MINI WIRELESS MECANICO",
+        "found": true,
+        "titulo": "Teclado mecánico gamer Corsair K70 PRO MINI WIRELESS 60% RGB",
+        "specs": "• Tipo de producto: Teclado mecánico gamer inalámbrico 60%\n• Modelo: CH-9189014\n• Switches: CHERRY MX SPEED Silver, hot-swappable (compatibles con switches CHERRY MX o de 3 pines)\n• Conectividad: SLIPSTREAM WIRELESS (sub-1 ms), Bluetooth 4.2 y USB cableado\n• Polling rate: hasta 8.000 Hz por cable; 1.000 Hz por SLIPSTREAM\n• Batería: litio-polímero recargable, hasta 32 h con RGB y hasta 200 h con iluminación apagada\n• Teclas: PBT double-shot de 1,5 mm, rollover completo (NKRO)\n• Iluminación: RGB por tecla\n• Estructura: marco de aluminio, cable USB Type-C trenzado desmontable\n• Memoria interna: 8 MB, hasta 50 perfiles; compatible con iCUE\n• Compatibilidad: Windows 10\/11, macOS 10.15 o superior, Xbox y PlayStation",
+        "fuente": "https:\/\/www.corsair.com\/us\/en\/p\/keyboards\/ch-9189014-na\/k70-pro-mini-wireless-rgb-60-mechanical-gaming-keyboard-backlit-rgb-led-cherry-mx-speed-black-ch-9189014-na"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/PC\/PIN 3.5MM||AURICULARES THERMALTAKE CRONOS PULSE G100 RGB",
+        "found": true,
+        "titulo": "Auriculares gamer Thermaltake Tt eSPORTS Pulse G100 RGB",
+        "specs": "• Tipo de producto: Auriculares gamer over-ear con micrófono\n• Marca: Thermaltake (Tt eSPORTS)\n• Modelo: Pulse G100 RGB\n• Drivers: 53 mm de neodimio\n• Respuesta de frecuencia: 20 Hz a 20 kHz\n• Impedancia: 60 ohm\n• Sensibilidad: 103 dB ±3 dB\n• Micrófono: omnidireccional, 30 Hz a 16 kHz, sensibilidad -45 dB ±3 dB\n• Iluminación: RGB en los auriculares\n• Cable: 1,8 m\n• Conectores: 2 x plug 3.5 mm + 1 x USB",
+        "fuente": "https:\/\/www.funkykit.com\/reviews\/speakers-headsets\/thermaltake-tt-esports-pulse-g100-gaming-headset-review\/2\/"
+    },
+    {
+        "grupo": "CAMARAS\/WEBCAM||CAMARA IP TAPO C201 1080P WIFI MOVIMIENTO",
+        "found": true,
+        "titulo": "Cámara IP TP-Link Tapo C201 Wi-Fi 1080p Pan\/Tilt",
+        "specs": "• Tipo de producto: Cámara de seguridad IP Wi-Fi motorizada (pan\/tilt) para interior\n• Modelo: Tapo C201\n• Resolución: 1080p (1920 x 1080), hasta 30 fps\n• Lente: 4 mm f\/2.0, campo de visión diagonal de 88,3°\n• Movimiento: pan 340° y tilt 70° (cobertura 360°)\n• Visión nocturna: LED IR 850 nm hasta 12 m\n• Audio: bidireccional con micrófono y parlante, sirena de 93 dB\n• Detección: movimiento, personas y llanto de bebé\n• Almacenamiento: microSD hasta 512 GB o nube Tapo Care\n• Conectividad: Wi-Fi 802.11 b\/g\/n 2.4 GHz, soporta RTSP y ONVIF\n• Alimentación: adaptador 9 V 0,6 A",
+        "fuente": "https:\/\/www.tp-link.com\/us\/home-networking\/cloud-camera\/tapo-c201\/"
+    },
+    {
+        "grupo": "ADAPTADORES\/AUDIO Y VIDEO||ADAPTADOR TPLINK TIPO C A HDMI UA520C 4K",
+        "found": true,
+        "titulo": "Adaptador USB-C a HDMI TP-Link UA520C 4K 60Hz",
+        "specs": "• Tipo de producto: Adaptador USB Type-C a HDMI\n• Marca: TP-Link\n• Modelo: UA520C\n• Conectores: 1 x USB Type-C (entrada), 1 x HDMI (salida)\n• Resolución máxima: 4K a 60 Hz\n• Requisito: puerto USB-C con DP Alt Mode\n• Instalación: plug and play, sin drivers\n• Construcción: carcasa de aleación de aluminio y cable trenzado de 100 mm\n• Compatibilidad: Windows, macOS, iPadOS, iOS, Android, Linux y Chrome OS\n• Dimensiones: 49,7 x 22,5 x 10,5 mm",
+        "fuente": "https:\/\/www.tp-link.com\/my\/home-networking\/adapter\/ua520c"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/PLACAS RED\/ BLUETOOTH\/ SONIDO\/ VIDEO||PLACA DE RED TP-LINK TX1U NANO AX300 WIFI 6",
+        "found": true,
+        "titulo": "Adaptador USB Wi-Fi 6 TP-Link Archer TX1U Nano AX300",
+        "specs": "• Tipo de producto: Adaptador de red inalámbrico USB nano Wi-Fi 6\n• Modelo: Archer TX1U Nano\n• Estándares: IEEE 802.11 b\/g\/n\/ax\n• Frecuencia: 2.4 GHz\n• Velocidad: hasta 287 Mbps (11ax)\n• Interfaz: USB 2.0\n• Antena: 1 interna\n• Tecnologías: MU-MIMO, OFDMA, modo punto de acceso (hotspot)\n• Seguridad: WEP, WPA-PSK\/WPA2-PSK\n• Sistemas operativos: Windows 11\/10\/7 y Linux (kernel 3.10 o superior); driver interno precargado\n• Dimensiones: 17,5 x 15,8 x 7,1 mm",
+        "fuente": "https:\/\/www.tp-link.com\/in\/home-networking\/adapter\/archer-tx1u-nano\/"
+    },
+    {
+        "grupo": "AURICULARES\/VINCHA\/PC\/PIN 3.5MM||AURICULARES RAZER BLACKSHARK X V2 PS5",
+        "found": true,
+        "titulo": "Auriculares gamer Razer BlackShark V2 X para PlayStation blanco",
+        "specs": "• Tipo de producto: Auriculares gamer cableados over-ear con micrófono\n• Modelo: Razer BlackShark V2 X para PlayStation\n• Drivers: Razer TriForce de 50 mm\n• Respuesta de frecuencia: 12 Hz a 28 kHz\n• Impedancia: 32 ohm (1 kHz)\n• Sensibilidad: 100 dB (1 kHz)\n• Micrófono: Razer HyperClear cardioide flexible\n• Conexión: jack 3.5 mm\n• Peso: 240 g\n• Compatibilidad: PS5, PS4, PC, Mac, Xbox, Nintendo Switch y dispositivos con 3.5 mm\n• Color: blanco",
+        "fuente": "https:\/\/www.jbhifi.business\/razer-blackshark-v2-x-wired-console-esports-headset-for-playstation-black-746029"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/ESTABILIZADORES||ESTABILIZADOR KELYX 1200 VA 6 BOCAS",
+        "found": true,
+        "titulo": "Estabilizador de tensión Kelyx K2206-AR 1200 VA 6 tomas",
+        "specs": "• Tipo de producto: Estabilizador de tensión\n• Marca: Kelyx\n• Modelo: K2206-AR\n• Potencia: 1200 VA \/ 600 W\n• Tensión de entrada: 150 V a 290 V\n• Tensión de salida: 180 V a 270 V\n• Tomas: 6 (enchufe estándar argentino)\n• Protección contra sobretensiones (surge): sí\n• Retardo de reconexión: 2\/10\/30 segundos\n• Cable: 1 m, con botón de encendido\n• Medidas: 9 x 9,3 x 19,6 cm",
+        "fuente": "https:\/\/www.kelyx.com.ar\/estabilizador-kelyx-6-tomas-max-600w-150-270v-surge-protection-1mt--det--0417773"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/ESTABILIZADORES||PROLONGADOR KELYX 4 TOMAS 1.5 M",
+        "found": true,
+        "titulo": "Prolongador Kelyx SL9104 4 tomas con protección 1,5 m blanco",
+        "specs": "• Tipo de producto: Prolongador \/ zapatilla eléctrica\n• Marca: Kelyx\n• Modelo: SL9104\n• Tomas: 4\n• Características nominales: 10 A, 250 V~ (uso en 220 V)\n• Potencia máxima: 2200 W\n• Protección: sí\n• Largo del cable: 1,5 m\n• Índice de protección: IP20\n• Medidas: 24,3 x 4,4 x 2,6 cm\n• Color: blanco",
+        "fuente": "https:\/\/www.kelyx.com.ar\/prolongador-kelyx-4-tomas-220v-c-proteccion-1-5mts--det--0417776"
     }
 ]
