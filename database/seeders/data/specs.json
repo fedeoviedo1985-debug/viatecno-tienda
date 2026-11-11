@@ -10286,5 +10286,131 @@
         "titulo": "Soporte para auto USAMS ZJ085 para rejilla de ventilación",
         "specs": "• Tipo de producto: soporte de celular para auto\n• Marca: USAMS\n• Modelo: ZJ085\n• Montaje: rejilla de ventilación; compatible con la mayoría de las rejillas estándar\n• Sujeción: agarre universal, apto para muchos modelos de celular\n• Uso: se coloca y se retira con una sola mano\n• Color: negro",
         "fuente": "https:\/\/arvutitark.ee\/en\/smart-devices\/telefoni-umbrised\/usams-car-holder-zj085-black-1562584"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||ADAPTADOR OTG TIPO C 3.0",
+        "found": true,
+        "titulo": "Adaptador OTG USB-C 3.0",
+        "specs": "• Tipo de producto: adaptador OTG\n• Conector al equipo: USB-C\n• Estándar: USB 3.0\n• Uso: conectar pendrives, mouse o teclados a un celular o tablet con USB-C\n• Requisito: el equipo debe ser compatible con OTG",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "CONECTIVIDAD\/STREAM TV||AMAZON FIRE TV STICK 4K SELECT",
+        "found": true,
+        "titulo": "Amazon Fire TV Stick 4K Select",
+        "specs": "• Tipo de producto: reproductor de streaming para TV\n• Resolución: 4K\n• HDR: HDR10+, HDR10 y HLG (no es compatible con Dolby Vision)\n• Audio: transmite Dolby al equipo de sonido, no lo decodifica\n• Wi-Fi: Wi-Fi 5\n• Bluetooth: 5.0\n• Memoria: 1 GB de RAM y 8 GB de almacenamiento\n• Sistema operativo: Vega OS; las apps se instalan solo desde la Amazon Appstore\n• Control remoto: Alexa Voice Remote\n• Alimentación: puerto micro USB",
+        "fuente": "https:\/\/www.aftvnews.com\/amazon-announces-fire-tv-stick-4k-select-the-first-non-android-based-fire-tv-running-vega-os\/"
+    },
+    {
+        "grupo": "AURICULARES\/IN-EAR\/BLUETOOTH||AURICULARES XIAOMI REDMI BUDS 8 ACTIVE",
+        "found": true,
+        "titulo": "Xiaomi Redmi Buds 8 Active",
+        "specs": "• Tipo de producto: auriculares in-ear inalámbricos (TWS)\n• Modelo: M2537E1\n• Bluetooth: 5.4 (BLE, HFP, A2DP, AVRCP), alcance 10 m\n• Respuesta de frecuencia: 20 Hz a 20 kHz; impedancia 32 Ω\n• Batería: 37 mAh por auricular y 475 mAh el estuche\n• Autonomía: 7 horas por carga y 37 horas con el estuche\n• Puerto de carga: USB-C\n• Resistencia: IP54 (solo los auriculares)\n• Peso: 3,8 g cada auricular; 35,6 g en total con el estuche\n• Incluye: auriculares, estuche de carga y manual\n• Colores disponibles: negro y blanco",
+        "fuente": "https:\/\/www.mi.com\/es\/product\/redmi-buds-8-active\/specs\/"
+    },
+    {
+        "grupo": "||BOLSO 15.6\" GRIS C BOLSILLO",
+        "found": true,
+        "titulo": "Bolso para notebook 15,6\" gris con bolsillo",
+        "specs": "• Tipo de producto: bolso para notebook\n• Tamaño: 15,6 pulgadas\n• Bolsillo adicional\n• Color: gris",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "||BOLSO 15.6\" NEGRO C BOLSILLO",
+        "found": true,
+        "titulo": "Bolso para notebook 15,6\" negro con bolsillo",
+        "specs": "• Tipo de producto: bolso para notebook\n• Tamaño: 15,6 pulgadas\n• Bolsillo adicional\n• Color: negro",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "CABLES\/CELULAR||CABLE CARGADOR P MI BAND 8",
+        "found": true,
+        "titulo": "Cable cargador para Xiaomi Mi Band 8",
+        "specs": "• Tipo de producto: cable de carga para pulsera de actividad\n• Compatibilidad: Xiaomi Mi Band 8",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "ADAPTADORES\/AUDIO Y VIDEO||CAPTURADORA DE VIDEO HDMI 4K",
+        "found": true,
+        "titulo": "Capturadora de video HDMI 4K Kolke",
+        "specs": "• Tipo de producto: capturadora de video\n• Entrada: HDMI\n• Resolución indicada: 4K\n• Marca: Kolke",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "CARGADORES\/FUENTES\/CELULARES\/TABLETS||CARGADOR GENERICO TIPO C 65W",
+        "found": true,
+        "titulo": "Cargador USB-C 65 W",
+        "specs": "• Tipo de producto: cargador de pared\n• Salida: USB-C\n• Potencia: 65 W\n• Marca: genérico",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "ADAPTADORES\/AUDIO Y VIDEO||CONVERSOR HDMI A RCA ACTIVO 1080P",
+        "found": true,
+        "titulo": "Conversor HDMI a RCA activo 1080p",
+        "specs": "• Tipo de producto: conversor de video activo\n• Entrada: HDMI\n• Salida: RCA\n• Resolución: 1080p\n• Uso: conectar equipos con HDMI a televisores o monitores con entrada RCA",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "FUNDAS\/NOTEBOOK\/SOBRES||FUNDA P NOTEBOOK 13\" NEGRA NEOPRENE",
+        "found": true,
+        "titulo": "Funda para notebook 13\" de neoprene negra",
+        "specs": "• Tipo de producto: funda para notebook\n• Tamaño: 13 pulgadas\n• Material: neoprene\n• Color: negro",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "HUB\/SWITCH\/USB||HUB TIPO C HDTV 5 EN 1 HDMI USB 3.0 RJ45",
+        "found": true,
+        "titulo": "Hub USB-C 5 en 1 con HDMI, USB 3.0 y RJ45",
+        "specs": "• Tipo de producto: hub USB-C 5 en 1\n• Conexión al equipo: USB-C\n• Puertos: incluye HDMI, USB 3.0 y RJ45 (red por cable)",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "LECTORES DE MEMORIA||LECTOR DE MEMORIAS USB 4 EN 1",
+        "found": true,
+        "titulo": "Lector de memorias USB 4 en 1",
+        "specs": "• Tipo de producto: lector de tarjetas de memoria\n• Conexión: USB\n• Formatos: 4 en 1",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "MEMORIAS||MEMORIA DERLER MICROSD 64GB C10 U3 V30",
+        "found": true,
+        "titulo": "Tarjeta microSD Derler 64 GB Clase 10 U3 V30",
+        "specs": "• Tipo de producto: tarjeta de memoria microSD\n• Marca: Derler\n• Capacidad: 64 GB\n• Clase de velocidad: Clase 10, U3 y V30\n• V30: escritura sostenida mínima de 30 MB\/s, apta para grabar video",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "MEMORIAS||MEMORIA DERLER MICROSD 128GB C10 U3 V30",
+        "found": true,
+        "titulo": "Tarjeta microSD Derler 128 GB Clase 10 U3 V30",
+        "specs": "• Tipo de producto: tarjeta de memoria microSD\n• Marca: Derler\n• Capacidad: 128 GB\n• Clase de velocidad: Clase 10, U3 y V30\n• V30: escritura sostenida mínima de 30 MB\/s, apta para grabar video",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "MEMORIAS||MEMORIA DERLER MICROSD 256GB C10 U3 V30",
+        "found": true,
+        "titulo": "Tarjeta microSD Derler 256 GB Clase 10 U3 V30",
+        "specs": "• Tipo de producto: tarjeta de memoria microSD\n• Marca: Derler\n• Capacidad: 256 GB\n• Clase de velocidad: Clase 10, U3 y V30\n• V30: escritura sostenida mínima de 30 MB\/s, apta para grabar video",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "SMARTPHONES\/FUNDAS\/TPU ACRILICO||TPU SILKY TRANSPARENTE 1MM MO SIGNATU",
+        "found": true,
+        "titulo": "Funda TPU Silky transparente 1 mm",
+        "specs": "• Tipo de producto: funda de TPU transparente\n• Línea: Silky\n• Espesor: 1 mm\n• Ventaja: deja a la vista el color y el diseño original del equipo\n• Color: transparente",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "SMARTPHONES\/VIDRIO TEMPLADO\/111D||VIDRIO CAMARA BRITNEY",
+        "found": true,
+        "titulo": "Protector de cámara de vidrio templado Britney",
+        "specs": "• Tipo de producto: protector de cámara de vidrio templado\n• Material: vidrio templado\n• Aplicación: protege el módulo de cámara del celular\n• Variante: Britney",
+        "fuente": "redactada-desde-catalogo"
+    },
+    {
+        "grupo": "SMARTPHONES\/VIDRIO TEMPLADO\/111D||VIDRIO CAMARA KROMO",
+        "found": true,
+        "titulo": "Protector de cámara de vidrio templado Kromo",
+        "specs": "• Tipo de producto: protector de cámara de vidrio templado\n• Material: vidrio templado\n• Aplicación: protege el módulo de cámara del celular\n• Variante: Kromo",
+        "fuente": "redactada-desde-catalogo"
     }
 ]
