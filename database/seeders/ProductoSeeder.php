@@ -12,7 +12,7 @@ use Illuminate\Database\Seeder;
 class ProductoSeeder extends Seeder
 {
     /** Categorías cuyos artículos NUEVOS entran ocultos (activo=false) hasta tener foto. */
-    public const NUEVOS_OCULTOS = ['fundas', 'vidrios'];
+    public const NUEVOS_OCULTOS = ['fundas', 'vidrios', 'agendas'];
 
     public function run(): void
     {
@@ -93,7 +93,7 @@ class ProductoSeeder extends Seeder
                 $existente->fill($datos)->save();
                 $actualizados++;
             } else {
-                // Fundas y vidrios NUEVOS entran OCULTOS: se publican a mano desde el panel
+                // Fundas, vidrios y agendas NUEVOS entran OCULTOS: se publican a mano desde el panel
                 // cuando se verifica el stock y se carga la foto (decisión Federico 05/12/2026).
                 // El resto de los rubros entra activo como siempre.
                 $activo = ! in_array($datos['categoria'] ?? '', self::NUEVOS_OCULTOS, true);

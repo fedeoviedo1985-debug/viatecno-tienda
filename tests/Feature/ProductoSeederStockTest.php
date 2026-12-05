@@ -100,6 +100,11 @@ class ProductoSeederStockTest extends TestCase
         $this->assertFalse((bool) $p->activo);
     }
 
+    public function test_reglas_de_ocultos_incluyen_agendas(): void
+    {
+        $this->assertSame(['fundas', 'vidrios', 'agendas'], ProductoSeeder::NUEVOS_OCULTOS);
+    }
+
     public function test_funda_existente_activa_no_se_oculta_en_el_sync(): void
     {
         $p = $this->prod('A1');
