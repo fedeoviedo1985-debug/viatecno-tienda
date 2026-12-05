@@ -19,7 +19,7 @@ class Categoria
         'smartwatch' => ['label' => 'Smartwatch',           'icono' => '⌚', 'patrones' => ['SMART WATCH', 'SMARTWATCH']],
         'agendas_tablet' => ['label' => 'Agendas Tablet',  'icono' => '📲', 'patrones' => []], // asignada por regla especial (AGENDA + TABLET)
         'agendas'    => ['label' => 'Agendas',              'icono' => '📒', 'patrones' => ['AGENDA']],
-        'fundas'     => ['label' => 'Fundas y Covers',     'icono' => '📱', 'patrones' => ['CASE', 'COVER', 'MAGSAFE', 'PANAL', 'ARMOR', 'TPU', 'FUNDA', 'BUMPER']],
+        'fundas'     => ['label' => 'Fundas y Covers',     'icono' => '📱', 'patrones' => ['CASE', 'COVER', 'MAGSAFE', 'PANAL', 'ARMOR', 'TPU', 'FUNDA', 'BUMPER', 'BORDE DIAMANTE']],
         'cables'     => ['label' => 'Cables',                'icono' => '🔌', 'patrones' => ['CABLE']],
         'adaptadores' => ['label' => 'Adaptadores',          'icono' => '🔗', 'patrones' => ['CONECTOR', 'OTG', 'ADAPTADOR', 'ADAPT', 'DIVISOR']],
         'cargadores' => ['label' => 'Cargadores',           'icono' => '⚡', 'patrones' => ['CARGADOR', 'WALLBOX', 'POWER BANK']],
@@ -134,10 +134,26 @@ class Categoria
         return self::SUBCATEGORIAS[$categoria][$clave]['label'] ?? ($clave === 'otras' ? 'Otras' : ucfirst($clave));
     }
 
+    /**
+     * Rubros de Tango que se clasifican por nombre EXACTO, antes que los patrones.
+     * "TABLETS" y "TABLETS/VARIOS" solo tienen fundas y siliconas para tablet (verificado
+     * 05/12/2026), pero el patrón TABLET los mandaba a computación. Las tablets reales
+     * están en "TABLET" (singular) y en subrubros de marca (TABLETS/SAMSUNG…), que siguen
+     * yendo a computación.
+     */
+    public const RUBROS_EXACTOS = [
+        'TABLETS'        => 'fundas',
+        'TABLETS/VARIOS' => 'fundas',
+    ];
+
     /** Devuelve la clave de categoria para un rubro dado. */
     public static function de(string $rubro): string
     {
         $r = mb_strtoupper(trim($rubro));
+
+        if (isset(self::RUBROS_EXACTOS[$r])) {
+            return self::RUBROS_EXACTOS[$r];
+        }
 
         // Agendas de TABLET = categoría propia (una agenda de teléfono no es lo mismo
         // que una de tablet). Regla especial: requiere AMBOS términos.
