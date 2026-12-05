@@ -9,6 +9,13 @@
 #     Un mismo campo puede traer VARIOS paths separados por ";".
 #
 # Solo se exportan articulos con precio > 0 en lista 1 (sin precio no se puede vender).
+#
+# ESCALAS de Tango (USA_ESC): un articulo BASE ('B', codigo de 7 caracteres, ej. FUTESOP) es la
+# plantilla; Tango genera los articulos reales ('S', ej. FUTESOPG75RS = base + modelo + color,
+# ID_STA11_BASE apunta a la base). Muchos 'S' NO tienen precio propio: heredan el de la base.
+#   - 'S' sin precio propio en lista 1 -> se usa el precio de su BASE (si tiene precio propio, gana).
+#   - 'B' NO se exporta: es una plantilla sin stock, no un producto vendible.
+# (Verificado 05/12/2026: 1.525 articulos 'S' solo tenian precio en la base y no llegaban a la web.)
 # El flag de disponibilidad se deriva del stock (>0 = STOCK); Via Tecno no usa GENERADOR.
 $ErrorActionPreference = "Stop"
 
@@ -31,10 +38,13 @@ SELECT s.ID_STA11 AS id,
        LTRIM(RTRIM(s.DESCRIPCIO)) AS desc1,
        LTRIM(RTRIM(ISNULL(s.DESC_ADIC, ''))) AS desc2,
        LTRIM(RTRIM(ISNULL(s.COD_BARRA, ''))) AS cod_barra,
-       p.PRECIO AS precio,
+       ISNULL(p.PRECIO, pb.PRECIO) AS precio,
        CASE WHEN s.FECHA_ALTA > '1900-01-01' THEN CONVERT(varchar(10), s.FECHA_ALTA, 23) END AS alta
 FROM STA11 s
-JOIN GVA17 p ON p.ID_STA11 = s.ID_STA11 AND p.NRO_DE_LIS = 1 AND p.PRECIO > 0
+LEFT JOIN GVA17 p  ON p.ID_STA11  = s.ID_STA11      AND p.NRO_DE_LIS  = 1 AND p.PRECIO  > 0
+LEFT JOIN GVA17 pb ON pb.ID_STA11 = s.ID_STA11_BASE AND pb.NRO_DE_LIS = 1 AND pb.PRECIO > 0
+WHERE ISNULL(s.USA_ESC, 'N') <> 'B'
+  AND (p.ID_STA11 IS NOT NULL OR pb.ID_STA11 IS NOT NULL)
 "@
 
 # Stock del deposito de la sucursal (3). El 93 (roturas/devoluciones) NO se publica.

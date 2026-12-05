@@ -90,4 +90,32 @@ class ProductoSeederStockTest extends TestCase
         $this->assertSame('disponible', Producto::where('codigo', 'B1')->first()->disponibilidad);
         $this->assertSame('disponible', Producto::where('codigo', 'C1')->first()->disponibilidad);
     }
+
+    public function test_funda_nueva_entra_oculta_hasta_tener_foto(): void
+    {
+        $this->sync([$this->row('FUTESOPG75RS')]);
+
+        $p = Producto::where('codigo', 'FUTESOPG75RS')->first();
+        $this->assertSame('fundas', $p->categoria);
+        $this->assertFalse((bool) $p->activo);
+    }
+
+    public function test_funda_existente_activa_no_se_oculta_en_el_sync(): void
+    {
+        $p = $this->prod('A1');
+
+        $this->sync([$this->row('A1')]);
+
+        $this->assertTrue((bool) $p->fresh()->activo);
+    }
+
+    public function test_articulo_nuevo_de_otro_rubro_entra_activo(): void
+    {
+        $this->sync([['codigo' => 'AUJBL1', 'descripcion' => 'AURICULAR BLUETOOTH JBL TUNE 520BT NEGRO',
+            'rubro' => 'AUDIO/AURICULARES', 'precio_pesos' => 50000, 'stock' => 3, 'flag' => 'STOCK']]);
+
+        $p = Producto::where('codigo', 'AUJBL1')->first();
+        $this->assertNotContains($p->categoria, \Database\Seeders\ProductoSeeder::NUEVOS_OCULTOS);
+        $this->assertTrue((bool) $p->activo);
+    }
 }
