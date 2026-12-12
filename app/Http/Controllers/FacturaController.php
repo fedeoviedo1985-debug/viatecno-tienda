@@ -18,9 +18,14 @@ class FacturaController extends Controller
         return $this->servir($factura);
     }
 
-    /** Staff (gestión): cualquier factura. */
+    /** Staff (gestión): Dev/CEO cualquiera; el vendedor solo las de SUS clientes (mismo aislamiento del panel). */
     public function gestion(Factura $factura): Response
     {
+        $user = Auth::guard('staff')->user();
+        if ($user && ! $user->veTodo()) {
+            abort_unless($factura->pedido?->cliente?->cod_vended === $user->cod_vended, 403);
+        }
+
         return $this->servir($factura);
     }
 
