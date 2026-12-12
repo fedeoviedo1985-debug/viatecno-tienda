@@ -69,6 +69,12 @@ class ProductoSeeder extends Seeder
                 'ingresado_at'   => ($p['ingresado_at'] ?? null) ?: null,
             ];
 
+            // Alícuota de IVA de Tango (STA11.COD_IVA): la usa la factura ARCA. Si el export es
+            // viejo y no la trae, no se toca (default 21).
+            if (isset($p['iva']) && in_array((float) $p['iva'], [0.0, 10.5, 21.0, 27.0], true)) {
+                $datos['iva_porcentaje'] = (float) $p['iva'];
+            }
+
             // Marca del PRODUCTO clasificada en Tango (JBL, LOGITECH…): gana sobre la
             // heurística por descripción, pensada para marcas de teléfono en fundas.
             if (! empty($p['marca'])) {

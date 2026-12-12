@@ -15,7 +15,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function register(): void
     {
-        //
+        // Factura electrónica: cliente real de WSFEv1 (en tests se reemplaza por un doble).
+        $this->app->bind(\App\Support\Arca\ClienteWsfe::class, \App\Support\Arca\Wsfe::class);
     }
 
     /**

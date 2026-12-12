@@ -482,6 +482,34 @@ class Pedido extends Model
         'recibido'   => 'Recibido',
     ];
 
+    protected static function booted(): void
+    {
+        // Factura electrónica: al pasar a PAGADO (webhook de MP o marcado a mano en el panel)
+        // se deja la factura pendiente; `arca:emitir` pide el CAE. Nunca rompe el cobro.
+        static::updated(function (Pedido $pedido) {
+            if ($pedido->wasChanged('pagado_at') && $pedido->pagado_at && ! $pedido->getOriginal('pagado_at')) {
+                try {
+                    \App\Support\Arca\Facturador::crearParaPedido($pedido);
+                } catch (\Throwable $e) {
+                    \Illuminate\Support\Facades\Log::error('ARCA: no se pudo crear la factura del pedido', [
+                        'pedido' => $pedido->numero, 'error' => $e->getMessage(),
+                    ]);
+                }
+            }
+        });
+    }
+
+    public function facturas(): HasMany
+    {
+        return $this->hasMany(Factura::class);
+    }
+
+    /** Factura B vigente (del entorno configurado), si existe. */
+    public function factura(): ?Factura
+    {
+        return $this->facturas->where('entorno', config('arca.entorno'))->where('tipo_cbte', Factura::FACTURA_B)->first();
+    }
+
     public function lineas(): HasMany
     {
         return $this->hasMany(PedidoLinea::class);

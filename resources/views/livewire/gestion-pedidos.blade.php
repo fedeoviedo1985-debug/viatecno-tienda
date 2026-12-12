@@ -134,6 +134,22 @@
                         </div>
                     @endif
 
+                    {{-- Factura electrónica ARCA --}}
+                    @if ($fac = $pedido->factura())
+                        <div class="mt-2 rounded-xl px-3 py-2 text-xs {{ $fac->emitida() ? 'bg-green-50 text-green-800' : (in_array($fac->estado, ['error', 'rechazada']) ? 'bg-red-50 text-red-800' : 'bg-amber-50 text-amber-800') }}">
+                            @if ($fac->emitida())
+                                <strong>{{ $fac->tipoLabel() }} {{ $fac->numeroFormateado() }}</strong> · CAE {{ $fac->cae }}
+                                @if ($fac->entorno !== 'produccion')<span class="font-bold">(PRUEBA)</span>@endif
+                                · <a href="{{ route('gestion.factura.pdf', $fac) }}" target="_blank" class="underline font-bold">Ver PDF</a>
+                            @elseif ($fac->estado === 'pendiente')
+                                <strong>Factura:</strong> pendiente de emisión (se emite sola en el próximo minuto)
+                            @else
+                                <strong>Factura {{ $fac->estado === 'rechazada' ? 'RECHAZADA por ARCA' : 'con error' }}</strong> ({{ $fac->intentos }} intento/s): {{ \Illuminate\Support\Str::limit($fac->ultimo_error, 200) }}
+                                <button type="button" wire:click="reintentarFactura({{ $fac->id }})" class="ml-1 underline font-bold">Reintentar</button>
+                            @endif
+                        </div>
+                    @endif
+
                     {{-- Método de pago + nota del cliente (circuito de compra) --}}
                     @if ($pedido->metodo_pago || $pedido->nota)
                         <div class="mt-2 rounded-xl bg-gray-50 px-3 py-2 text-xs text-gray-600">

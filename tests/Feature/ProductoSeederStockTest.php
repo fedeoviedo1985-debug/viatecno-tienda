@@ -100,6 +100,15 @@ class ProductoSeederStockTest extends TestCase
         $this->assertFalse((bool) $p->activo);
     }
 
+    public function test_sync_guarda_la_alicuota_de_iva_de_tango(): void
+    {
+        $this->sync([$this->row('MOUSE1') + ['iva' => 10.5], $this->row('CABLE1') + ['iva' => 21], $this->row('VIEJO1')]);
+
+        $this->assertEquals(10.5, Producto::where('codigo', 'MOUSE1')->value('iva_porcentaje'));
+        $this->assertEquals(21, Producto::where('codigo', 'CABLE1')->value('iva_porcentaje'));
+        $this->assertEquals(21, Producto::where('codigo', 'VIEJO1')->value('iva_porcentaje'));   // export sin el dato: default
+    }
+
     public function test_reglas_de_ocultos_incluyen_agendas(): void
     {
         $this->assertSame(['fundas', 'vidrios', 'agendas'], ProductoSeeder::NUEVOS_OCULTOS);

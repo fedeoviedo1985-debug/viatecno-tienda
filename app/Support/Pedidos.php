@@ -151,6 +151,7 @@ class Pedidos
                         'precio_usd'   => $p->precioVigenteUsd(),
                         'precio_pesos' => $precio,
                         'subtotal'     => $subtotal,
+                        'iva_porcentaje' => $p->iva_porcentaje ?? 21,   // alícuota de Tango, para la factura ARCA
                     ]);
                     $total += $subtotal;
                     $unidades += $cant;

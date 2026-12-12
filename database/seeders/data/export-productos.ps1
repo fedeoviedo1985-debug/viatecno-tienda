@@ -39,6 +39,7 @@ SELECT s.ID_STA11 AS id,
        LTRIM(RTRIM(ISNULL(s.DESC_ADIC, ''))) AS desc2,
        LTRIM(RTRIM(ISNULL(s.COD_BARRA, ''))) AS cod_barra,
        ISNULL(p.PRECIO, pb.PRECIO) AS precio,
+       ISNULL(s.COD_IVA, 1) AS cod_iva,
        CASE WHEN s.FECHA_ALTA > '1900-01-01' THEN CONVERT(varchar(10), s.FECHA_ALTA, 23) END AS alta
 FROM STA11 s
 LEFT JOIN GVA17 p  ON p.ID_STA11  = s.ID_STA11      AND p.NRO_DE_LIS  = 1 AND p.PRECIO  > 0
@@ -112,6 +113,7 @@ foreach ($row in $arts.Rows) {
         marca        = $rm[1]                        # marca del PRODUCTO (JBL, LOGITECH...)
         cod_barra    = [string]$row["cod_barra"]
         precio_pesos = [double]$row["precio"]        # PESOS, IVA INCLUIDO (lista 1)
+        iva          = $(switch ([int]$row["cod_iva"]) { 2 { 10.5 } 3 { 0 } default { 21 } })   # alicuota Tango (GVA41): 1=21, 2=10.5, 3=0
         stock        = $st
         flag         = $(if ($st -gt 0) { "STOCK" } else { "N" })
         ingresado_at = $(if ($row["alta"] -isnot [System.DBNull]) { [string]$row["alta"] } else { $null })

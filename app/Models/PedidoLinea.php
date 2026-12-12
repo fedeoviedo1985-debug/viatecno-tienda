@@ -9,7 +9,7 @@ class PedidoLinea extends Model
 {
     protected $fillable = [
         'pedido_id', 'codigo', 'codigo_stock', 'descripcion', 'variante', 'rubro', 'color',
-        'cantidad', 'cant_marcas', 'cant_tecnocel', 'precio_usd', 'precio_pesos', 'subtotal',
+        'cantidad', 'cant_marcas', 'cant_tecnocel', 'precio_usd', 'precio_pesos', 'subtotal', 'iva_porcentaje',
     ];
 
     protected function casts(): array
@@ -17,6 +17,7 @@ class PedidoLinea extends Model
         return [
             'cantidad' => 'integer', 'cant_marcas' => 'integer', 'cant_tecnocel' => 'integer',
             'precio_usd' => 'decimal:4', 'precio_pesos' => 'integer', 'subtotal' => 'integer',
+            'iva_porcentaje' => 'decimal:2',
         ];
     }
 

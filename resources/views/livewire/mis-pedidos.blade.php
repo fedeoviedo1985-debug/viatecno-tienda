@@ -96,6 +96,9 @@
                     @if ($pedido->metodo_pago || $pedido->nota || $pedido->envio_metodo)
                         <div class="mt-3 rounded-xl bg-gray-50 px-4 py-2.5 text-xs text-gray-600">
                             @if ($pedido->metodo_pago)<span><strong>Pago:</strong> {{ $pedido->metodoPagoLabel() }}</span>@endif
+                            @if (($fac = $pedido->factura()) && $fac->emitida())
+                                <span class="ml-2"><strong>Factura:</strong> <a href="{{ route('factura.cliente', $fac) }}" target="_blank" class="underline font-bold">{{ $fac->letra() }} {{ $fac->numeroFormateado() }} (PDF)</a></span>
+                            @endif
                             @if ($pedido->envio_metodo)
                                 <span class="ml-2"><strong>Entrega:</strong> {{ \App\Support\Envios::label($pedido->envio_metodo) }}@if ($pedido->envio_costo > 0) (${{ number_format($pedido->envio_costo, 0, ',', '.') }})@endif</span>
                             @endif

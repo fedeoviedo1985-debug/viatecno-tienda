@@ -18,7 +18,7 @@ class Producto extends Model
 
     protected $fillable = [
         'codigo', 'codigo_facturacion', 'descripcion', 'nombre_comercial', 'descripcion_tecnica', 'spec_fuente', 'specs_manual', 'rubro', 'categoria', 'subcategoria', 'marca', 'grupo', 'color', 'foto',
-        'precio_usd', 'precio_pesos', 'precio_oferta_usd', 'precio_oferta_pesos', 'precio_fijado', 'costo_usd', 'stock', 'reservado', 'disponibilidad', 'disp_fijada', 'activo', 'web_only', 'destacado', 'nuevo', 'oferta', 'ingresado_at', 'repuesto_at', 'orden',
+        'precio_usd', 'precio_pesos', 'precio_oferta_usd', 'precio_oferta_pesos', 'precio_fijado', 'costo_usd', 'stock', 'reservado', 'disponibilidad', 'disp_fijada', 'activo', 'web_only', 'destacado', 'nuevo', 'oferta', 'ingresado_at', 'repuesto_at', 'orden', 'iva_porcentaje',
     ];
 
     /**

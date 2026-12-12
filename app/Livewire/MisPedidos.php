@@ -218,6 +218,7 @@ class MisPedidos extends Component
         $cliente = Auth::user();
 
         $pedidos = Pedido::where('cliente_id', $cliente->id)
+            ->with('facturas')
             ->withCount('lineas')
             ->latest()
             ->get();

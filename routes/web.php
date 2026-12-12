@@ -120,6 +120,7 @@ Route::middleware('auth')->group(function () {
     // --- Cuenta corriente del cliente (la suya propia) ---
     Route::view('/mi-cuenta', 'mi-cuenta')->name('mi-cuenta');
     Route::get('/comprobante/{venta}/pdf', [ComprobanteController::class, 'cliente'])->name('comprobante.cliente');
+    Route::get('/factura/{factura}/pdf', [\App\Http\Controllers\FacturaController::class, 'cliente'])->name('factura.cliente');
 
     Route::post('/logout', function () {
         Auth::logout();
@@ -163,6 +164,7 @@ Route::prefix('gestion')->group(function () {
         Route::get('/pedido/{pedido}/editar', fn (\App\Models\Pedido $pedido) => view('gestion.pedido-editar', ['pedido' => $pedido]))->name('gestion.pedido.editar');
         Route::get('/pedido/{pedido}/tango', fn (\App\Models\Pedido $pedido) => view('gestion.pedido-tango', ['pedido' => $pedido]))->name('gestion.pedido.tango');
         Route::get('/comprobante/{venta}/pdf', [ComprobanteController::class, 'descargar'])->name('gestion.comprobante.pdf');
+        Route::get('/factura/{factura}/pdf', [\App\Http\Controllers\FacturaController::class, 'gestion'])->name('gestion.factura.pdf');
 
         // Dev y CEO: dashboard ejecutivo + comisiones (blindado al vendedor).
         Route::middleware('rol:dev,ceo')->group(function () {

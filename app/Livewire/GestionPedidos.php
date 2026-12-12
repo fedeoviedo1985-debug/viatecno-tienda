@@ -190,6 +190,22 @@ class GestionPedidos extends Component
         $this->dispatch('guardado');
     }
 
+    /**
+     * Factura ARCA: vuelve a poner en cola una factura con error o rechazada. NO llama a ARCA
+     * desde la web: la emite `arca:emitir` (scheduler, usuario del sistema dueño del certificado)
+     * en el próximo minuto. Se conserva el número reservado para la recuperación anti-duplicado.
+     */
+    public function reintentarFactura(int $facturaId): void
+    {
+        $factura = \App\Models\Factura::with('pedido.cliente')->findOrFail($facturaId);
+        abort_unless($this->puedeOperar($factura->pedido), 403);
+
+        if (in_array($factura->estado, ['error', 'rechazada'], true)) {
+            $factura->update(['estado' => 'pendiente', 'intentos' => 0]);
+        }
+        $this->dispatch('guardado');
+    }
+
     /** Marca/desmarca un pedido como PAGADO (Dev/CEO o el vendedor del cliente). */
     public function togglePagado(int $pedidoId): void
     {
@@ -215,7 +231,7 @@ class GestionPedidos extends Component
     {
         $user = Auth::guard('staff')->user();
 
-        $q = Pedido::with(['cliente', 'retenciones'])->withCount('lineas')->latest();
+        $q = Pedido::with(['cliente', 'retenciones', 'facturas'])->withCount('lineas')->latest();
 
         // Aislamiento: el vendedor solo ve los pedidos de sus clientes.
         if ($user && ! $user->veTodo()) {
