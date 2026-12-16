@@ -43,7 +43,10 @@ class Envios
     /** ¿El costo de este método se coordina aparte (no se cobra en el checkout)? */
     public static function aCoordinar(string $metodo): bool
     {
-        return $metodo === 'interior';
+        // Domicilio MdP: por ahora el cliente le paga al repartidor (decisión Federico 16/12/2026),
+        // así que la web no lo cobra ni lo factura. Se revierte desde el panel.
+        return $metodo === 'interior'
+            || ($metodo === 'domicilio' && Ajustes::bool('envio_domicilio_a_coordinar', false));
     }
 
     /**
@@ -82,6 +85,9 @@ class Envios
     /** Aclaración que se muestra bajo el método en el checkout (o null si no hay). */
     public static function aclaracion(string $metodo): ?string
     {
+        if ($metodo === 'domicilio' && self::aCoordinar('domicilio')) {
+            return trim((string) Ajustes::get('envio_domicilio_texto', '')) ?: null;
+        }
         if ($metodo === 'domicilio' && Ajustes::bool('envio_gratis_activo', false)) {
             $desde = (int) preg_replace('/\D/', '', (string) Ajustes::get('envio_gratis_monto', ''));
             if ($desde > 0) {

@@ -44,6 +44,8 @@ class AjusteSeeder extends Seeder
         // --- Envíos ---
         ['envio_domicilio_activo', 'bool', 'envios', 'Envío a domicilio', '1', 'Con costo según zona / código postal.'],
         ['envio_domicilio_costo', 'text', 'envios', 'Costo del envío a domicilio ($)', '', 'Costo fijo v1 (zonas por CP más adelante). Vacío = $0.'],
+        ['envio_domicilio_a_coordinar', 'bool', 'envios', 'Envío a domicilio: lo paga el cliente al repartidor', '1', 'Prendido = la web NO cobra el envío (no entra en el pago ni en la factura); el cliente le paga al repartidor. Apagado = se cobra el costo de abajo en el checkout.'],
+        ['envio_domicilio_texto', 'textarea', 'envios', 'Envío a domicilio · aclaración', 'El envío lo abonás al repartidor al recibir. Te contactamos por WhatsApp para coordinar.', 'Lo que ve el cliente al elegir envío a domicilio cuando lo paga al repartidor.'],
         ['envio_retiro_activo', 'bool', 'envios', 'Retiro en local', '1', 'El cliente retira en el local.'],
         ['envio_gratis_activo', 'bool', 'envios', 'Envío gratis desde un monto', '0', 'Activá y completá el monto de abajo.'],
         ['envio_gratis_monto', 'text', 'envios', 'Monto para envío gratis ($)', '', 'Desde este total de compra el envío es gratis.'],

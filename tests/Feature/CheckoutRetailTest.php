@@ -122,6 +122,26 @@ class CheckoutRetailTest extends TestCase
         $this->assertSame('A coordinar', \App\Support\Envios::etiquetaCosto('interior', 20000));
     }
 
+    public function test_domicilio_pagado_al_repartidor_no_se_cobra_ni_factura(): void
+    {
+        $this->ajuste('envio_domicilio_costo', '5000');
+        $this->ajuste('envio_domicilio_a_coordinar', '1');
+        $this->ajuste('envio_domicilio_texto', 'Lo abonás al repartidor.');
+        $this->clienteConCarrito();
+
+        Livewire::test(CarritoPedido::class)
+            ->set('envioMetodo', 'domicilio')
+            ->assertSee('Lo abonás al repartidor.')
+            ->set('envioDireccion', 'Av. Colón 1234, Mar del Plata')
+            ->call('confirmar');
+
+        $p = Pedido::first();
+        $this->assertSame('domicilio', $p->envio_metodo);
+        $this->assertSame(0, $p->envio_costo);
+        $this->assertSame(20000, $p->total);
+        $this->assertSame('A coordinar', \App\Support\Envios::etiquetaCosto('domicilio', 20000));
+    }
+
     public function test_retiro_en_local_no_suma_costo(): void
     {
         $this->ajuste('envio_domicilio_costo', '3500');
