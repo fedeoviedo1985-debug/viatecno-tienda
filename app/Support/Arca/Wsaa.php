@@ -55,8 +55,8 @@ class Wsaa
             file_put_contents($entrada, $tra);
             $ok = openssl_pkcs7_sign(
                 $entrada, $salida,
-                'file://' . str_replace('\', '/', realpath($cert)),
-                ['file://' . str_replace('\', '/', realpath($key)), (string) config('arca.passphrase')],
+                'file://' . str_replace(DIRECTORY_SEPARATOR, '/', realpath($cert)),
+                ['file://' . str_replace(DIRECTORY_SEPARATOR, '/', realpath($key)), (string) config('arca.passphrase')],
                 [], ! PKCS7_DETACHED
             );
             if (! $ok) {
@@ -91,7 +91,7 @@ class Wsaa
 
     private function rutaTa(): string
     {
-        return rtrim((string) config('arca.ta_dir'), '/\') . '/ta-' . config('arca.entorno') . '-' . $this->servicio . '.json';
+        return rtrim((string) config('arca.ta_dir'), '/' . DIRECTORY_SEPARATOR) . '/ta-' . config('arca.entorno') . '-' . $this->servicio . '.json';
     }
 
     private function leerTa(): ?array

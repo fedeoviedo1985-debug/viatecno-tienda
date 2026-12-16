@@ -242,6 +242,13 @@ class FacturaArcaTest extends TestCase
         $this->assertStringStartsWith('data:image/png;base64,', FacturaPdf::qr($f));
     }
 
+    /** Los clientes reales (no el doble) tienen que al menos cargar: un error de sintaxis ahí no lo ve ningún otro test. */
+    public function test_clientes_reales_de_arca_cargan(): void
+    {
+        $this->assertInstanceOf(\App\Support\Arca\Wsaa::class, new \App\Support\Arca\Wsaa('wsfe'));
+        $this->assertInstanceOf(ClienteWsfe::class, new \App\Support\Arca\Wsfe);
+    }
+
     public function test_cliente_solo_descarga_sus_facturas(): void
     {
         $f = Facturador::emitir($this->pagar($this->pedido([[1000, 21]])));
