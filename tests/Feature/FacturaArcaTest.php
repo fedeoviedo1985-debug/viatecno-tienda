@@ -242,6 +242,16 @@ class FacturaArcaTest extends TestCase
         $this->assertStringStartsWith('data:image/png;base64,', FacturaPdf::qr($f));
     }
 
+    public function test_datos_del_emisor_salen_de_config(): void
+    {
+        config(['arca.emisor' => ['domicilio' => 'San Luis 1709, Mar del Plata', 'iibb' => '30715452134', 'inicio' => '01/12/2016']]);
+        $e = FacturaPdf::emisor();
+
+        $this->assertSame('San Luis 1709, Mar del Plata', $e['domicilio']);
+        $this->assertSame('30715452134', $e['iibb']);
+        $this->assertSame('01/12/2016', $e['inicio']);
+    }
+
     /** Los clientes reales (no el doble) tienen que al menos cargar: un error de sintaxis ahí no lo ve ningún otro test. */
     public function test_clientes_reales_de_arca_cargan(): void
     {

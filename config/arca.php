@@ -20,6 +20,13 @@ return [
     // Dato de la contadora (16/12/2026): 10 millones. Se actualiza por .env sin tocar código.
     'monto_identificacion' => (int) env('ARCA_MONTO_IDENTIFICACION', 10000000),
 
+    // Datos del emisor que exige el comprobante impreso (no van a ARCA, solo al PDF).
+    'emisor' => [
+        'domicilio' => env('ARCA_DOMICILIO', ''),
+        'iibb'      => env('ARCA_IIBB', ''),
+        'inicio'    => env('ARCA_INICIO_ACTIVIDADES', ''),
+    ],
+
     'cert'       => env('ARCA_CERT', storage_path('app/private/arca/certificado.crt')),
     'key'        => env('ARCA_KEY', storage_path('app/private/arca/clave.key')),
     'passphrase' => env('ARCA_KEY_PASS', ''),

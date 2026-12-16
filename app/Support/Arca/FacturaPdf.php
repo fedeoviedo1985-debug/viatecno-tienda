@@ -36,9 +36,10 @@ class FacturaPdf
         return [
             'razon_social' => Ajustes::get('empresa_razon_social', 'VIA MI FLOR NATAL SRL'),
             'cuit'         => (string) config('arca.cuit'),
-            'domicilio'    => env('ARCA_DOMICILIO') ?: Ajustes::get('empresa_direccion', ''),
-            'iibb'         => env('ARCA_IIBB', ''),
-            'inicio'       => env('ARCA_INICIO_ACTIVIDADES', ''),
+            // Vía config (no env()): con config:cache en producción env() devuelve null.
+            'domicilio'    => config('arca.emisor.domicilio') ?: Ajustes::get('empresa_direccion', ''),
+            'iibb'         => (string) config('arca.emisor.iibb'),
+            'inicio'       => (string) config('arca.emisor.inicio'),
             'condicion'    => 'IVA Responsable Inscripto',
         ];
     }
