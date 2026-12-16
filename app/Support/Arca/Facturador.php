@@ -51,8 +51,10 @@ class Facturador
             'entorno'     => $entorno,
             'tipo_cbte'   => Factura::FACTURA_B,
             'pto_vta'     => (int) config('arca.pto_vta'),
-            'doc_tipo'    => 99,
-            'doc_nro'     => '0',
+            // Consumidor final: anónimo (99/0) salvo que el pedido traiga DNI (obligatorio desde
+            // config arca.monto_identificacion; se pide en el checkout).
+            'doc_tipo'    => $pedido->dni ? 96 : 99,
+            'doc_nro'     => $pedido->dni ?: '0',
             'condicion_iva_receptor' => 5,
             'imp_total'   => $imp['total'],
             'imp_neto'    => $imp['neto'],

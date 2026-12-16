@@ -141,6 +141,17 @@
             @endif
         </div>
 
+        {{-- DNI: ARCA exige identificar al comprador desde cierto monto (config arca.monto_identificacion). --}}
+        @if ($pideDni)
+            <div class="mt-3 rounded-2xl bg-white ring-1 ring-gray-200 p-4">
+                <label for="dni" class="block text-sm font-semibold text-tinta">DNI del comprador</label>
+                <p class="text-xs text-gray-500 mb-2">Por normativa de ARCA, en compras de este monto la factura tiene que llevar tu DNI.</p>
+                <input id="dni" type="text" inputmode="numeric" wire:model="dni" maxlength="11" placeholder="Ej.: 30123456" autocomplete="off"
+                       class="w-full sm:w-56 rounded-xl border-2 border-gray-200 px-3 py-2.5 text-sm outline-none focus:border-marca-400">
+                @error('dni') <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror
+            </div>
+        @endif
+
         {{-- Resumen --}}
         <div class="mt-3 rounded-2xl bg-marca-50 ring-1 ring-marca-100 p-5">
             @if ($resumen['descuento'] > 0 || $resumen['envio_gratis'])

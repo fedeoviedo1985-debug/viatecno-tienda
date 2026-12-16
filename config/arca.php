@@ -16,6 +16,10 @@ return [
     'cuit'    => preg_replace('/\D/', '', (string) env('ARCA_CUIT', '')),
     'pto_vta' => (int) env('ARCA_PTO_VTA', 0),
 
+    // Desde este total (IVA incluido) ARCA exige identificar al consumidor final (DNI).
+    // Dato de la contadora (16/12/2026): 10 millones. Se actualiza por .env sin tocar código.
+    'monto_identificacion' => (int) env('ARCA_MONTO_IDENTIFICACION', 10000000),
+
     'cert'       => env('ARCA_CERT', storage_path('app/private/arca/certificado.crt')),
     'key'        => env('ARCA_KEY', storage_path('app/private/arca/clave.key')),
     'passphrase' => env('ARCA_KEY_PASS', ''),

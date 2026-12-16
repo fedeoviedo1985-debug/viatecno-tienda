@@ -24,6 +24,9 @@ class CarritoPedido extends Component
     public string $envioDireccion = '';
     public string $envioCp = '';
 
+    /** DNI: solo se pide cuando el total llega al monto de identificación de ARCA. */
+    public string $dni = '';
+
     /** Aceptación del cartel de condiciones (obligatoria cuando las reservas están activas). */
     public bool $aceptaCondiciones = false;
 
@@ -95,6 +98,14 @@ class CarritoPedido extends Component
             return;
         }
 
+        // DNI: obligatorio desde el monto de identificación de ARCA (se revalida en Pedidos::confirmar).
+        $resumen = \App\Support\Carrito::resumen();
+        $totalEstimado = (int) $resumen['total'] + \App\Support\Envios::costo($this->envioMetodo, (int) $resumen['subtotal'], (bool) $resumen['envio_gratis']);
+        if (Pedidos::requiereDni($totalEstimado) && Pedidos::normalizarDni($this->dni) === null) {
+            $this->addError('dni', 'Para compras de este monto necesitamos tu DNI (7 u 8 números) para la factura.');
+            return;
+        }
+
         // Con reservas activas, exigir la aceptación de las condiciones antes de enviar.
         if (\App\Support\Reservas::activo() && ! $this->aceptaCondiciones) {
             $this->addError('aceptaCondiciones', 'Para enviar tu pedido, primero leé y aceptá las condiciones.');
@@ -106,6 +117,7 @@ class CarritoPedido extends Component
                 'metodo'    => $this->envioMetodo,
                 'direccion' => $this->envioDireccion,
                 'cp'        => $this->envioCp,
+                'dni'       => $this->dni,
             ]);
         } catch (\App\Exceptions\StockInsuficiente $e) {
             // Otro cliente reservó algún artículo entre que armó el carrito y lo envió.
@@ -197,6 +209,7 @@ class CarritoPedido extends Component
             'envioMetodos' => \App\Support\Envios::metodos(),
             'envioCosto'   => $envioCosto,
             'totalConEnvio' => (int) $resumen['total'] + $envioCosto,
+            'pideDni'       => Pedidos::requiereDni((int) $resumen['total'] + $envioCosto),
             'saldoPendiente' => Auth::check() ? \App\Support\CuentaCorriente::saldo(Auth::user()->cod_client) : 0,
             'monedaSaldo' => Auth::check() ? \App\Support\CuentaCorriente::moneda(Auth::user()->cod_client) : 'ARS',
             'reservasActivas' => \App\Support\Reservas::activo(),

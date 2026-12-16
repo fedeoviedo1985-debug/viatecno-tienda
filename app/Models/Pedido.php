@@ -15,7 +15,7 @@ class Pedido extends Model
     protected $fillable = [
         'numero', 'cliente_id', 'cod_client', 'razon_social', 'localidad', 'dolar',
         'total', 'unidades', 'estado', 'metodo_pago', 'nota', 'armado_inicio_at', 'armado_fin_at',
-        'envio_metodo', 'envio_costo', 'envio_direccion', 'envio_cp',
+        'envio_metodo', 'envio_costo', 'dni', 'envio_direccion', 'envio_cp',
         'mp_preference_id', 'mp_init_point', 'mp_payment_id', 'mp_status',
         'finalizado_at', 'stock_liberado_at', 'condiciones_aceptadas_at', 'condiciones_version',
         'guia', 'transporte', 'guia_foto', 'enviado_at', 'recibido_at', 'recibido_por',

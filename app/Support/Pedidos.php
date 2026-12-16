@@ -23,6 +23,22 @@ class Pedidos
      *
      * @throws StockInsuficiente
      */
+    /** ¿Un pedido de este total (IVA incluido) exige identificar al comprador ante ARCA? */
+    public static function requiereDni(int $total): bool
+    {
+        $umbral = (int) config('arca.monto_identificacion');
+
+        return $umbral > 0 && $total >= $umbral;
+    }
+
+    /** DNI válido (7 u 8 dígitos) o null. Acepta puntos/espacios. */
+    public static function normalizarDni(string $dni): ?string
+    {
+        $d = preg_replace('/\D/', '', $dni);
+
+        return preg_match('/^\d{7,8}$/', $d) ? $d : null;
+    }
+
     public static function confirmar(Cliente $cliente, string $metodoPago = 'transferencia', string $nota = '', bool $aceptaCondiciones = false, array $envio = []): ?Pedido
     {
         $lineas = Carrito::lineas();
@@ -35,6 +51,8 @@ class Pedidos
         $envioMetodo = Envios::esValido($envio['metodo'] ?? '') ? $envio['metodo'] : 'retiro';
         $envioDireccion = mb_substr(trim($envio['direccion'] ?? ''), 0, 255) ?: null;
         $envioCp = mb_substr(trim($envio['cp'] ?? ''), 0, 10) ?: null;
+        // DNI del comprador (solo dígitos). Obligatorio desde el monto de identificación de ARCA.
+        $dni = self::normalizarDni($envio['dni'] ?? '');
         if (Envios::requiereDireccion($envioMetodo) && $envioDireccion === null) {
             $envioMetodo = 'retiro';   // sin dirección no hay entrega (la UI ya lo exige)
         }
@@ -80,7 +98,7 @@ class Pedidos
         }
 
         try {
-            $pedido = DB::transaction(function () use ($cliente, $lineas, $dolar, $resumen, $metodoPago, $nota, $reservasOn, $condVersion, $envioMetodo, $envioDireccion, $envioCp) {
+            $pedido = DB::transaction(function () use ($cliente, $lineas, $dolar, $resumen, $metodoPago, $nota, $reservasOn, $condVersion, $envioMetodo, $envioDireccion, $envioCp, $dni) {
                 // Reserva ATÓMICA del stock al ENVIAR (el lock de fila serializa a los clientes
                 // concurrentes: gana el rápido). Orden por código → sin deadlocks entre pedidos
                 // que comparten artículos. Si a algún renglón no le alcanza, abortamos el pedido
@@ -162,6 +180,14 @@ class Pedidos
                 $cuponEnvioGratis = $cupon ? (bool) $resumen['envio_gratis'] : false;
                 $envioCosto = Envios::costo($envioMetodo, $total, $cuponEnvioGratis);
 
+                // ARCA: desde el monto de identificación la factura lleva el DNI. Se valida ACÁ
+                // (con el total real congelado) y no solo en el front; la excepción revierte todo.
+                if ($dni === null && self::requiereDni(max(0, $total - $descuento) + $envioCosto)) {
+                    throw \Illuminate\Validation\ValidationException::withMessages([
+                        'dni' => 'Para compras de este monto necesitamos tu DNI para la factura.',
+                    ]);
+                }
+
                 $pedido->update([
                     'total'                 => max(0, $total - $descuento) + $envioCosto,
                     'unidades'              => $unidades,
@@ -173,6 +199,7 @@ class Pedidos
                     'envio_costo'           => $envioCosto,
                     'envio_direccion'       => $envioDireccion,
                     'envio_cp'              => $envioCp,
+                    'dni'                   => $dni,
                 ]);
 
                 Carrito::vaciar();

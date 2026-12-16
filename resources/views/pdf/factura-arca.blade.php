@@ -57,7 +57,7 @@
 
 <table class="caja" style="margin-top:6px;">
     <tr>
-        <td><b>Cliente:</b> {{ $p->razon_social ?: 'Consumidor Final' }}</td>
+        <td><b>Cliente:</b> {{ $p->razon_social ?: 'Consumidor Final' }}@if ((int) $f->doc_tipo === 96) &nbsp; <b>DNI:</b> {{ $f->doc_nro }}@endif</td>
         <td><b>Condición frente al IVA:</b> Consumidor Final</td>
     </tr>
     <tr>
